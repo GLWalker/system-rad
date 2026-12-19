@@ -1,0 +1,17 @@
+The Discovery of X-Rays — approved V3
+
+Film, poster, and English captions are System Rad media for the
+noncommercial WSFive radiographic sciences journal. The System Rad code
+license does not govern the film or its archival reproduction. The film
+is configured separately from the plugin.
+
+Shot 09: Hand mit Ringen, Wilhelm Conrad Röntgen, 22 December 1895.
+Credit: Wellcome Library, London, V0029523. Restored reproduction via
+Wikimedia Commons, restoration by Yann Forget. The exact Commons
+rendition is marked public domain.
+https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg
+
+Scientific Narrator: Kokoro v1.0, bm_george. The model and ONNX
+distribution identify Apache 2.0 as their model license.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX

@@ -1,0 +1,412 @@
+{
+  "categories": {
+    "target": "X-ray production",
+    "filter": "Beam filtration",
+    "shield": "Radiation shielding",
+    "conductor": "Electrical conductors",
+    "electromagnetic": "Electromagnetic equipment",
+    "tissue": "Biological tissue and bone",
+    "contrast": "Contrast media",
+    "detector": "Image receptors and detectors",
+    "nuclear": "Radioactivity and nuclear medicine",
+    "equipment": "Imaging equipment"
+  },
+  "contexts": {
+    "routine": "Routine diagnostic radiography",
+    "specialized": "Specialized diagnostic imaging",
+    "historical": "Historical application",
+    "adjacent": "Adjacent imaging discipline",
+    "nuclear": "Nuclear medicine"
+  },
+  "materialTypes": {
+    "element": "Elemental material",
+    "compound": "Compound",
+    "alloy": "Alloy",
+    "isotope": "Radioisotope",
+    "assembly": "Assembly of materials"
+  },
+  "records": [
+    {
+      "elements": [
+        74
+      ],
+      "category": "target",
+      "context": "routine",
+      "type": "element",
+      "material": "Tungsten target",
+      "explanation": "Electrons decelerating in the anode produce bremsstrahlung. Electrons filling inner-shell vacancies can produce characteristic X-rays.",
+      "property": "Tungsten combines a high atomic number with a high melting point.",
+      "sources": [
+        "iaea-targets"
+      ]
+    },
+    {
+      "elements": [
+        74,
+        75
+      ],
+      "category": "target",
+      "context": "routine",
+      "type": "alloy",
+      "material": "Tungsten–rhenium focal track",
+      "explanation": "Some rotating anodes use this alloy where the electron beam strikes.",
+      "property": "Adding rhenium improves track ductility and helps limit surface cracking under repeated heating.",
+      "sources": [
+        "iaea-alloy"
+      ]
+    },
+    {
+      "elements": [
+        74
+      ],
+      "category": "target",
+      "context": "routine",
+      "type": "element",
+      "material": "Tungsten cathode filament",
+      "explanation": "The heated filament supplies electrons for the X-ray tube.",
+      "property": "At high temperature, tungsten can release electrons by thermionic emission.",
+      "sources": [
+        "iaea-filament"
+      ]
+    },
+    {
+      "elements": [
+        42
+      ],
+      "category": "target",
+      "context": "specialized",
+      "type": "element",
+      "material": "Molybdenum mammography target",
+      "explanation": "Some mammography systems use molybdenum to shape the spectrum produced at the anode.",
+      "property": "Its characteristic emission contributes strongly to the spectrum at mammography energies.",
+      "sources": [
+        "iaea-targets",
+        "iaea-mammo"
+      ]
+    },
+    {
+      "elements": [
+        45
+      ],
+      "category": "target",
+      "context": "specialized",
+      "type": "element",
+      "material": "Rhodium mammography target",
+      "explanation": "Some mammography systems use a rhodium target to obtain a different spectrum from molybdenum.",
+      "property": "Its characteristic lines lie at higher photon energies than those of molybdenum.",
+      "sources": [
+        "iaea-targets",
+        "iaea-mammo"
+      ]
+    },
+    {
+      "elements": [
+        13
+      ],
+      "category": "filter",
+      "context": "routine",
+      "type": "element",
+      "material": "Aluminum filter",
+      "explanation": "Aluminum is used to remove part of the low-energy component of a diagnostic beam.",
+      "property": "Lower-energy photons are generally attenuated more readily, increasing the mean energy of the transmitted beam.",
+      "sources": [
+        "iaea-filtration"
+      ]
+    },
+    {
+      "elements": [
+        29
+      ],
+      "category": "filter",
+      "context": "specialized",
+      "type": "element",
+      "material": "Copper added filter",
+      "explanation": "Some systems use added copper filtration to shape the X-ray spectrum.",
+      "property": "Copper attenuates lower-energy photons and can be combined with aluminum.",
+      "sources": [
+        "iaea-filtration"
+      ]
+    },
+    {
+      "elements": [
+        42
+      ],
+      "category": "filter",
+      "context": "specialized",
+      "type": "element",
+      "material": "Molybdenum mammography filter",
+      "explanation": "A molybdenum filter can shape the spectrum from a molybdenum target.",
+      "property": "The K absorption edge contributes to selective attenuation across the spectrum.",
+      "sources": [
+        "iaea-mammo"
+      ]
+    },
+    {
+      "elements": [
+        45
+      ],
+      "category": "filter",
+      "context": "specialized",
+      "type": "element",
+      "material": "Rhodium mammography filter",
+      "explanation": "Some mammography target and filter combinations use rhodium filtration.",
+      "property": "The K absorption edge helps shape the band of transmitted photon energies.",
+      "sources": [
+        "iaea-mammo"
+      ]
+    },
+    {
+      "elements": [
+        82
+      ],
+      "category": "shield",
+      "context": "routine",
+      "type": "element",
+      "material": "Lead sheet in protective barriers",
+      "explanation": "Lead-containing barriers can reduce exposure to stray X-rays around imaging equipment.",
+      "property": "Lead has a high density and atomic number, so a thin sheet can attenuate X-rays strongly.",
+      "sources": [
+        "iaea-shielding"
+      ]
+    },
+    {
+      "elements": [
+        29
+      ],
+      "category": "conductor",
+      "context": "routine",
+      "type": "element",
+      "material": "Copper bars in the induction rotor",
+      "explanation": "Induced currents flow through copper bars connected at the ends of the rotor.",
+      "property": "Copper is conductive, providing a low-resistance current path.",
+      "sources": [
+        "iaea-rotor"
+      ]
+    },
+    {
+      "elements": [
+        29,
+        26
+      ],
+      "category": "electromagnetic",
+      "context": "routine",
+      "type": "assembly",
+      "material": "Copper rotor bars and iron core",
+      "explanation": "The induction motor drives the rotating anode in supported X-ray tube designs.",
+      "property": "Induced current in the bars interacts with the stator field, and the iron core provides a magnetic path.",
+      "sources": [
+        "iaea-rotor",
+        "bushberg-rotor"
+      ]
+    },
+    {
+      "elements": [
+        20,
+        15
+      ],
+      "category": "tissue",
+      "context": "routine",
+      "type": "compound",
+      "material": "Carbonated hydroxyapatite in bone",
+      "explanation": "Calcium and phosphorus are constituents of the mineral phase of bone.",
+      "property": "Mineral content contributes to the greater X-ray attenuation of bone compared with nearby soft tissues.",
+      "sources": [
+        "bone-mineral",
+        "bone-attenuation"
+      ]
+    },
+    {
+      "elements": [
+        53
+      ],
+      "category": "contrast",
+      "context": "specialized",
+      "type": "compound",
+      "material": "Iodinated contrast compounds",
+      "explanation": "Iodine-containing molecules improve the visibility of selected structures in X-ray imaging and CT.",
+      "property": "Iodine increases X-ray attenuation relative to surrounding tissue.",
+      "sources": [
+        "clinical-contrast",
+        "fda-iodine"
+      ]
+    },
+    {
+      "elements": [
+        56
+      ],
+      "category": "contrast",
+      "context": "specialized",
+      "type": "compound",
+      "material": "Barium sulfate",
+      "explanation": "Barium sulfate helps outline parts of the gastrointestinal tract in X-ray and fluoroscopic examinations.",
+      "property": "The compound attenuates transmitted X-rays where it coats or fills the tract.",
+      "sources": [
+        "clinical-contrast"
+      ]
+    },
+    {
+      "elements": [
+        55,
+        53,
+        81
+      ],
+      "category": "detector",
+      "context": "routine",
+      "type": "compound",
+      "material": "Thallium-activated cesium iodide (CsI:Tl)",
+      "explanation": "An indirect detector uses this scintillator to convert X-rays to light before readout.",
+      "property": "Columnar CsI:Tl can guide light toward the photosensor and limit lateral spread.",
+      "sources": [
+        "iaea-digital",
+        "detector-review"
+      ]
+    },
+    {
+      "elements": [
+        64,
+        65
+      ],
+      "category": "detector",
+      "context": "routine",
+      "type": "compound",
+      "material": "Terbium-activated gadolinium oxysulfide (Gd₂O₂S:Tb)",
+      "explanation": "Gadolinium oxysulfide is used in some scintillating receptors and has also been used in intensifying screens.",
+      "property": "The gadolinium-containing phosphor absorbs X-rays and the terbium activator contributes visible light.",
+      "sources": [
+        "iaea-screens",
+        "detector-review"
+      ]
+    },
+    {
+      "elements": [
+        34
+      ],
+      "category": "detector",
+      "context": "specialized",
+      "type": "element",
+      "material": "Amorphous selenium",
+      "explanation": "Some direct-conversion flat panels, including mammography systems, collect charge from X-ray interactions in selenium.",
+      "property": "Amorphous selenium is a photoconductor and produces charge carriers directly when it absorbs X-rays.",
+      "sources": [
+        "iaea-direct",
+        "detector-review"
+      ]
+    },
+    {
+      "elements": [
+        14
+      ],
+      "category": "detector",
+      "context": "routine",
+      "type": "element",
+      "material": "Amorphous silicon readout",
+      "explanation": "In some indirect detectors silicon photodiodes pick up light from a separate scintillator.",
+      "property": "Light generates electrical charge in the photodiode for pixel readout.",
+      "sources": [
+        "iaea-digital",
+        "detector-review"
+      ]
+    },
+    {
+      "elements": [
+        20,
+        74
+      ],
+      "category": "detector",
+      "context": "historical",
+      "type": "compound",
+      "material": "Calcium tungstate (CaWO₄)",
+      "explanation": "Early screen-film radiography used calcium tungstate intensifying screens.",
+      "property": "The phosphor converts X-ray energy into light that exposes film.",
+      "sources": [
+        "iaea-screens"
+      ]
+    },
+    {
+      "elements": [
+        56,
+        78
+      ],
+      "category": "detector",
+      "context": "historical",
+      "type": "compound",
+      "material": "Barium platinocyanide",
+      "explanation": "The fluorescence of this screen was part of Röntgen’s discovery of X-rays.",
+      "property": "The compound emits visible light when excited by X-rays.",
+      "sources": [
+        "historic-screen"
+      ]
+    },
+    {
+      "elements": [
+        64
+      ],
+      "category": "contrast",
+      "context": "adjacent",
+      "type": "compound",
+      "material": "Gadolinium-based MRI contrast compounds",
+      "explanation": "These compounds enhance selected MRI images by changing the magnetic behavior of nearby water protons.",
+      "property": "The gadolinium ion is paramagnetic and is contained in a chelate.",
+      "sources": [
+        "clinical-contrast",
+        "fda-gadolinium"
+      ]
+    },
+    {
+      "elements": [
+        43
+      ],
+      "category": "nuclear",
+      "context": "nuclear",
+      "type": "isotope",
+      "material": "Technetium-99m in radiopharmaceuticals",
+      "explanation": "A gamma camera detects photons emitted by technetium-99m in scintigraphy and SPECT.",
+      "property": "Its gamma emission supports external detection. Each tracer’s distribution depends on its chemical form.",
+      "sources": [
+        "iaea-tc"
+      ]
+    },
+    {
+      "elements": [
+        6
+      ],
+      "category": "equipment",
+      "context": "specialized",
+      "type": "assembly",
+      "material": "Carbon-fiber tabletop",
+      "explanation": "Interventional fluoroscopy tables often use carbon-fiber composite tabletops.",
+      "property": "The material can support the patient while limiting attenuation in the imaging field.",
+      "sources": [
+        "iaea-tabletop"
+      ]
+    },
+    {
+      "elements": [
+        14
+      ],
+      "category": "equipment",
+      "context": "historical",
+      "type": "element",
+      "material": "Silicon rectifier junctions",
+      "explanation": "Solid-state silicon rectifiers are documented in historical high-voltage X-ray circuits.",
+      "property": "A rectifier conducts preferentially in one direction, helping convert alternating voltage to one polarity.",
+      "sources": [
+        "aapm-rectifier"
+      ]
+    },
+    {
+      "elements": [
+        26
+      ],
+      "category": "electromagnetic",
+      "context": "historical",
+      "type": "assembly",
+      "material": "Iron core in an X-ray autotransformer",
+      "explanation": "Conventional X-ray circuits used an autotransformer for voltage adjustment.",
+      "property": "The ferromagnetic iron core guides the magnetic flux linked with the winding.",
+      "sources": [
+        "aapm-transformer"
+      ]
+    }
+  ]
+}

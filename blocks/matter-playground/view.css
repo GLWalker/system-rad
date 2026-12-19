@@ -1,0 +1,593 @@
+.sr-matter {
+	--sr-matter-line: var(--wp--preset--color--border-color, currentColor);
+	background-color: var(--wp--preset--color--base, Canvas);
+	color: var(--wp--preset--color--contrast, CanvasText);
+	font-family: var(--wp--preset--font-family--body, inherit);
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--border-radius-xl, 1rem);
+	box-shadow: var(--wp--preset--shadow--md, none);
+	container: sr-matter / inline-size;
+}
+
+.sr-matter [hidden] {
+	display: none;
+}
+
+.sr-matter-header {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--30, 0.75rem);
+	padding: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--30, 0.75rem);
+	border-radius: inherit;
+	border-end-start-radius: 0;
+	border-end-end-radius: 0;
+	background-color: var(--wp--preset--color--secondary-bg, Canvas);
+	color: var(--wp--preset--color--secondary-color, CanvasText);
+}
+
+.sr-matter-header h2 {
+	margin: 0;
+	color: inherit;
+	font-family: var(--wp--preset--font-family--heading, inherit);
+	font-size: clamp(1.25rem, 2.6cqi, 1.75rem);
+	line-height: 1.2;
+}
+
+.sr-matter-toolbar-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--wp--preset--spacing--10, 0.25rem);
+}
+
+.sr-matter-stage {
+	padding: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--30, 0.75rem);
+	border-block: 1px solid var(--sr-matter-line);
+	background-color: var(--wp--preset--color--base, Canvas);
+	background-image: var(--wp--preset--gradient--pattern-120, none);
+	box-shadow: var(--wp--preset--shadow--inset, none);
+}
+
+.sr-matter-instrument {
+	--sr-matter-base: var(--wp--preset--color--base, Canvas);
+	--sr-matter-ink: var(--wp--preset--color--contrast, CanvasText);
+	--sr-matter-secondary: var(--wp--preset--color--secondary-bg, Canvas);
+	--sr-matter-tertiary: var(--wp--preset--color--tertiary-bg, Canvas);
+	--sr-matter-particle-accent: var(--wp--preset--color--info, currentColor);
+	position: relative;
+	max-inline-size: 84rem;
+	margin-inline: auto;
+	color: var(--sr-matter-ink);
+}
+
+.sr-matter-scene {
+	display: block;
+	inline-size: 100%;
+	height: auto;
+	aspect-ratio: 430 / 280;
+	pointer-events: none;
+}
+
+.sr-matter-scale {
+	font-family: var(--wp--preset--font-family--monospace, monospace);
+	font-size: 15px;
+	font-weight: 700;
+	text-anchor: middle;
+	fill: currentColor;
+}
+
+.sr-matter-scale path {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 0.8;
+}
+
+.sr-matter-scale .sr-matter-scale-outside {
+	stroke-dasharray: 4 4;
+	opacity: 0.45;
+}
+
+.sr-matter-scale .sr-matter-scale-travel {
+	stroke-width: 2;
+}
+
+.sr-matter-metal-light {
+	stop-color: color-mix(in srgb, var(--sr-matter-tertiary) 70%, currentColor);
+}
+
+.sr-matter-metal-mid {
+	stop-color: var(--sr-matter-tertiary);
+}
+
+.sr-matter-metal-dark {
+	stop-color: color-mix(in srgb, var(--sr-matter-base) 70%, var(--sr-matter-tertiary));
+}
+
+.sr-matter-housing,
+.sr-matter-end-cap,
+.sr-matter-guide-collar,
+.sr-matter-piston,
+.sr-matter-rod {
+	stroke: color-mix(in srgb, currentColor 62%, var(--sr-matter-base));
+	stroke-width: 0.85;
+}
+
+.sr-matter-housing {
+	stroke-width: 1.25;
+}
+
+.sr-matter-bezel {
+	fill: var(--sr-matter-base);
+	stroke: color-mix(in srgb, var(--sr-matter-base) 46%, currentColor);
+	stroke-width: 1;
+}
+
+.sr-matter-viewport {
+	fill: var(--sr-matter-secondary);
+}
+
+.sr-matter-rim,
+.sr-matter-seam,
+.sr-matter-glint {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 0.8;
+	opacity: 0.35;
+}
+
+.sr-matter-seam {
+	stroke-width: 0.5;
+	opacity: 0.7;
+}
+
+.sr-matter-chamber {
+	fill: var(--sr-matter-base);
+	stroke: currentColor;
+	stroke-width: 1.2;
+}
+
+.sr-matter-glass-top {
+	stop-color: color-mix(in srgb, var(--sr-matter-particle-accent) 17%, var(--sr-matter-secondary));
+	stop-opacity: 0.65;
+}
+
+.sr-matter-glass-center {
+	stop-color: var(--sr-matter-particle-accent);
+	stop-opacity: 0.055;
+}
+
+.sr-matter-glass-bottom {
+	stop-color: var(--sr-matter-particle-accent);
+	stop-opacity: 0.17;
+}
+
+.sr-matter-guide {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 0.95;
+	stroke-dasharray: 3 4;
+	opacity: 0.53;
+}
+
+.sr-matter[data-sr-phase="solid"] .sr-matter-instrument {
+	--sr-matter-particle-accent: var(--wp--preset--color--contrast, currentColor);
+}
+
+.sr-matter[data-sr-phase="liquid"] .sr-matter-instrument {
+	--sr-matter-particle-accent: var(--wp--preset--color--primary, currentColor);
+}
+
+.sr-matter-particle-highlight {
+	stop-color: color-mix(in srgb, currentColor 90%, var(--sr-matter-particle-accent));
+}
+
+.sr-matter-particle-core {
+	stop-color: color-mix(in srgb, currentColor 56%, var(--sr-matter-particle-accent));
+}
+
+.sr-matter-particle-edge {
+	stop-color: var(--sr-matter-particle-accent);
+}
+
+.sr-matter-particles circle {
+	stroke: currentColor;
+	stroke-width: 0.6;
+}
+
+.sr-matter-cursor {
+	fill: currentColor;
+}
+
+.sr-matter-piston-seal {
+	stroke: color-mix(in srgb, var(--sr-matter-base) 82%, currentColor);
+	stroke-width: 1.4;
+}
+
+.sr-matter-piston {
+	stroke: color-mix(in srgb, var(--sr-matter-secondary) 62%, currentColor);
+}
+
+.sr-matter-piston-face {
+	fill: none;
+	stroke: color-mix(in srgb, currentColor 64%, var(--sr-matter-tertiary));
+	stroke-width: 1px;
+}
+
+.sr-matter-grip {
+	fill: color-mix(in srgb, var(--wp--preset--color--primary, Canvas) 90%, var(--sr-matter-base));
+	stroke: currentColor;
+	stroke-width: 1.35;
+}
+
+.sr-matter-knurl,
+.sr-matter-grip-mark {
+	fill: none;
+	stroke: var(--wp--preset--color--primary-text, CanvasText);
+	stroke-width: 1.4;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.sr-matter-knurl {
+	opacity: 0.48;
+	stroke-width: 0.75;
+}
+
+.sr-matter-drag-target {
+	position: absolute;
+	inset-block-start: 55.714%;
+	left: clamp(22px, var(--sr-matter-grip-center, 92%), calc(100% - 22px));
+	width: max(44px, 8%);
+	height: max(44px, 24%);
+	transform: translate(-50%, -50%);
+	touch-action: none;
+	cursor: ew-resize;
+}
+
+.sr-matter-drag-target[data-sr-dragging] {
+	cursor: grabbing;
+}
+
+.sr-matter-instrument:has(.sr-matter-drag-target:is(:hover, [data-sr-dragging])) .sr-matter-grip {
+	stroke-width: 2.3;
+}
+
+.sr-matter-metrics {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--20, 0.5rem);
+	margin: 0;
+	padding: var(--wp--preset--spacing--20, 0.5rem);
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--border-radius-lg, 0.5rem);
+	background-color: var(--wp--preset--color--secondary-bg, Canvas);
+	font-size: 0.8em;
+	line-height: 1.3;
+}
+
+.sr-matter-metrics > div {
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-row: span 3;
+	row-gap: var(--wp--preset--spacing--10, 0.25rem);
+	min-inline-size: 0;
+	padding: var(--wp--preset--spacing--20, 0.5rem);
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--border-radius, 0.375rem);
+	background-color: var(--wp--preset--color--base, Canvas);
+	color: var(--wp--preset--color--contrast, CanvasText);
+}
+
+.sr-matter-metrics dt {
+	font-family: var(--wp--preset--font-family--monospace, monospace);
+	overflow-wrap: anywhere;
+}
+
+.sr-matter-metrics dd {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--monospace, monospace);
+	font-size: clamp(1.25rem, 2.6cqi, 2rem);
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	line-height: 1.1;
+}
+
+.sr-matter-metrics > .sr-matter-measurement {
+	background-color: var(--wp--preset--color--tertiary-bg, Canvas);
+	color: var(--wp--preset--color--tertiary-color, CanvasText);
+}
+
+.sr-matter:has([data-sr-dragging], [data-sr-width]:focus-visible, [data-sr-width]:active) .sr-matter-measurement {
+	border-color: currentColor;
+}
+
+.sr-matter-metrics .sr-matter-metric-note {
+	font: inherit;
+	overflow-wrap: anywhere;
+}
+
+.sr-matter-metric-note progress {
+	display: block;
+	appearance: none;
+	inline-size: 100%;
+	block-size: 0.26rem;
+	margin-block-end: var(--wp--preset--spacing--10, 0.25rem);
+	border: 0;
+	border-radius: var(--wp--custom--border-radius-pill, 50rem);
+	background: color-mix(in srgb, currentColor 18%, transparent);
+	color: color-mix(in srgb, var(--wp--preset--color--info, currentColor) 55%, currentColor);
+}
+
+.sr-matter-metric-note progress::-webkit-progress-bar {
+	border-radius: inherit;
+	background: transparent;
+}
+
+.sr-matter-metric-note progress::-webkit-progress-value {
+	border-radius: inherit;
+	background: currentColor;
+}
+
+.sr-matter-metric-note progress::-moz-progress-bar {
+	border-radius: inherit;
+	background: currentColor;
+}
+
+.sr-matter-baseline,
+.sr-matter-model-note {
+	margin: 0;
+	font-size: 0.8em;
+	line-height: 1.35;
+}
+
+.sr-matter-baseline {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15em 0.8em;
+}
+
+.sr-matter-controls {
+	display: grid;
+	gap: var(--wp--preset--spacing--10, 0.25rem);
+	padding: var(--wp--preset--spacing--10, 0.25rem) var(--wp--preset--spacing--20, 0.5rem);
+}
+
+.sr-matter-state-control {
+	min-inline-size: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	flex: 0 1 19rem;
+}
+
+.sr-matter-states,
+.sr-matter-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--10, 0.25rem);
+}
+
+.sr-matter-states {
+	padding: var(--wp--preset--spacing--10, 0.25rem);
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--border-radius-lg, 0.5rem);
+	background-color: var(--wp--preset--color--base, Canvas);
+	box-shadow: var(--wp--preset--shadow--inset, none);
+}
+
+.sr-matter-states label {
+	position: relative;
+	flex: 1 1 auto;
+	text-align: center;
+}
+
+.sr-matter-states input,
+.sr-matter-state-control legend,
+.sr-matter-announcement,
+.sr-matter-hint {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.sr-matter-states span,
+.sr-matter-actions button,
+.sr-matter-details summary {
+	display: flex;
+	box-sizing: border-box;
+	min-block-size: 44px;
+	align-items: center;
+	justify-content: center;
+	gap: var(--wp--preset--spacing--10, 0.25rem);
+	padding: 0.35em 0.8em;
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--btn-border-radius, 0.375rem);
+	background-color: var(--wp--preset--color--tertiary-bg, Canvas);
+	color: var(--wp--preset--color--tertiary-color, CanvasText);
+	font: inherit;
+	font-family: var(--wp--preset--font-family--button, inherit);
+	font-size: 0.85em;
+	cursor: pointer;
+}
+
+.sr-matter-states input:checked + span,
+.sr-matter-actions button[aria-pressed="true"],
+.sr-matter-details[open] summary {
+	border-color: currentColor;
+	background-color: var(--wp--preset--color--primary, Canvas);
+	color: var(--wp--preset--color--primary-text, CanvasText);
+	box-shadow: inset 0 -2px currentColor;
+	font-weight: 700;
+}
+
+.sr-matter-width {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	align-items: center;
+	gap: var(--wp--preset--spacing--20, 0.5rem);
+	font-size: 0.85em;
+	font-weight: 650;
+}
+
+.sr-matter-width > span {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.15em 0.45em;
+}
+
+.sr-matter-width output {
+	font-family: var(--wp--preset--font-family--monospace, monospace);
+	font-variant-numeric: tabular-nums;
+}
+
+.sr-matter-width input {
+	box-sizing: border-box;
+	display: block;
+	width: 100%;
+	min-height: 44px;
+	margin: 0;
+	accent-color: var(--wp--preset--color--contrast, currentColor);
+	cursor: pointer;
+}
+
+.sr-matter :is(button, summary, input[type="range"]):focus-visible,
+.sr-matter-states input:focus-visible + span {
+	outline: var(--wp--custom--focus-ring-width, 2px) solid var(--wp--preset--color--contrast, CanvasText);
+	outline-offset: var(--wp--custom--focus-ring-offset, 2px);
+}
+
+.sr-matter-observation {
+	display: grid;
+	gap: var(--wp--preset--spacing--10, 0.25rem);
+	margin: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--30, 0.75rem);
+	padding-inline-start: var(--wp--preset--spacing--20, 0.5rem);
+	border-inline-start: 2px solid var(--sr-matter-line);
+	font-size: 0.9em;
+}
+
+.sr-matter-observation p,
+.sr-matter-info :is(h3, p) {
+	margin: 0;
+}
+
+.sr-matter-observation [data-sr-mass] {
+	font-size: 0.9em;
+}
+
+.sr-matter-model-note,
+.sr-matter > [data-sr-fallback] {
+	margin: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--30, 0.75rem);
+}
+
+.sr-matter-details summary {
+	list-style: none;
+}
+
+.sr-matter-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.sr-matter-details summary::before {
+	content: "";
+	inline-size: 0.42em;
+	block-size: 0.42em;
+	margin-inline-end: 0.15em;
+	border-inline-end: 1px solid currentColor;
+	border-block-end: 1px solid currentColor;
+	transform: translateY(-0.12em) rotate(45deg);
+}
+
+.sr-matter-info {
+	position: absolute;
+	inset-block-start: 100%;
+	inset-inline-end: var(--wp--preset--spacing--20, 0.5rem);
+	box-sizing: border-box;
+	inline-size: min(31rem, calc(100% - 2 * var(--wp--preset--spacing--20, 0.5rem)));
+	padding: var(--wp--preset--spacing--30, 0.75rem);
+	border: 1px solid var(--sr-matter-line);
+	border-radius: var(--wp--custom--border-radius-lg, 0.5rem);
+	background-color: var(--wp--preset--color--tertiary-bg, Canvas);
+	color: var(--wp--preset--color--tertiary-color, CanvasText);
+	box-shadow: var(--wp--preset--shadow--lg, none);
+	font-size: 0.9em;
+}
+
+.sr-matter-info h3 {
+	color: inherit;
+	font-size: 1.1em;
+}
+
+.sr-matter-info p {
+	margin-block-start: var(--wp--preset--spacing--20, 0.5rem);
+}
+
+@container sr-matter (min-width: 48rem) {
+	.sr-matter-scene {
+		/* Compress the housing vertically. Keep plotted centers in model coordinates. */
+		--sr-matter-glyph-correction: calc(280 / 150);
+		aspect-ratio: 430 / 150;
+	}
+
+	.sr-matter-scale text,
+	.sr-matter-particles circle,
+	.sr-matter-grip-detail {
+		transform-box: fill-box;
+		transform-origin: center;
+		transform: scaleY(var(--sr-matter-glyph-correction));
+	}
+
+	.sr-matter-scale {
+		font-size: clamp(5px, calc(10px - 0.35cqi), 8px);
+	}
+
+	.sr-matter-particles circle {
+		r: 3.4px;
+		stroke-width: 0.45;
+	}
+
+	.sr-matter-controls {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+		align-items: center;
+		gap: var(--wp--preset--spacing--30, 0.75rem);
+	}
+}
+
+@container sr-matter (max-width: 32rem) {
+	.sr-matter-header,
+	.sr-matter-stage {
+		padding-inline: var(--wp--preset--spacing--20, 0.5rem);
+	}
+
+	.sr-matter-state-control {
+		flex-basis: 100%;
+	}
+
+	.sr-matter-scale {
+		font-size: 18px;
+	}
+
+	.sr-matter-grip-detail {
+		transform-box: fill-box;
+		transform-origin: center;
+		transform: scale(1.28);
+	}
+
+	.sr-matter-particles circle {
+		r: 4.8px;
+	}
+}
+
+@container sr-matter (max-width: 17rem) {
+	.sr-matter-metrics {
+		grid-template-columns: 1fr;
+	}
+}

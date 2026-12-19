@@ -1,0 +1,314 @@
+.sr-atomic {
+	--sr-atomic-base: var(--wp--preset--color--base, Canvas);
+	--sr-atomic-panel: var(--wp--preset--color--secondary-bg, Canvas);
+	--sr-atomic-control: var(--wp--preset--color--tertiary-bg, Canvas);
+	--sr-atomic-ink: var(--wp--preset--color--contrast, CanvasText);
+	--sr-atomic-line: var(--wp--preset--color--border-color, currentColor);
+	--sr-atomic-muted: color-mix(in srgb, var(--sr-atomic-ink) 74%, var(--sr-atomic-base));
+	--sr-atomic-accent: var(--wp--preset--color--info, LinkText);
+	--sr-atomic-pad: var(--wp--preset--spacing--30, 1rem);
+	--sr-atomic-gap: var(--wp--preset--spacing--20, .5rem);
+	--sr-atomic-radius: var(--wp--custom--border-radius-lg, .5rem);
+	--sr-atomic-proton: #c88153;
+	--sr-atomic-neutron: #788c9e;
+	--sr-atomic-electron: #52bcd5;
+	container: sr-atomic / inline-size;
+	inline-size: 100%;
+	color: var(--sr-atomic-ink);
+	background: var(--sr-atomic-base);
+	border: 1px solid var(--sr-atomic-line);
+	border-radius: var(--wp--custom--border-radius-xl, 1rem);
+	box-shadow: var(--wp--preset--shadow--md, none);
+	font-family: var(--wp--preset--font-family--body, inherit);
+}
+
+.sr-atomic [hidden] { display: none !important; }
+.sr-atomic :is(h2, h3, h4, p, dl, dd) { margin: 0; }
+.sr-atomic :is(h2, h3) {
+	font-family: var(--wp--preset--font-family--heading, inherit);
+	line-height: 1.12;
+}
+
+.sr-atomic :is(button, input[type="search"], select) {
+	min-block-size: 44px;
+	box-sizing: border-box;
+	border: 1px solid var(--sr-atomic-line);
+	border-radius: var(--sr-atomic-radius);
+	background: var(--sr-atomic-control);
+	color: inherit;
+	padding: 0 var(--sr-atomic-gap);
+	font: inherit;
+}
+
+.sr-atomic :is(button, select) { cursor: pointer; }
+.sr-atomic :focus-visible {
+	outline: var(--wp--custom--focus-ring-width, 2px) solid var(--sr-atomic-ink);
+	outline-offset: var(--wp--custom--focus-ring-offset, 2px);
+}
+
+.sr-atomic__toolbar {
+	--sr-atomic-info-width: 7.25rem;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 15rem) var(--sr-atomic-info-width);
+	gap: var(--sr-atomic-gap);
+	padding: var(--sr-atomic-pad);
+	background: var(--sr-atomic-panel);
+	border-block-end: 1px solid var(--sr-atomic-line);
+	border-radius: inherit;
+	border-end-start-radius: 0;
+	border-end-end-radius: 0;
+}
+
+.sr-atomic__toolbar h2 { grid-area: 1 / 1; align-self: start; align-content: center; min-block-size: 44px; font-size: clamp(1.4rem, 3cqi, 2rem); }
+.sr-atomic__search { grid-area: 1 / 2; z-index: 1; align-self: start; display: flex; gap: var(--sr-atomic-gap); }
+.sr-atomic__search label { flex: 1; min-inline-size: 0; }
+.sr-atomic__search input { inline-size: 100%; }
+.sr-atomic__info-toggle { grid-area: 1 / 3; align-self: start; }
+.sr-atomic__info { grid-column: 1 / -1; min-inline-size: 0; padding-block-start: var(--sr-atomic-gap); border-block-start: 1px solid var(--sr-atomic-line); font-size: var(--wp--preset--font-size--small, .875rem); }
+.sr-atomic__info p + p { margin-block-start: var(--sr-atomic-gap); }
+
+.sr-atomic__table-pane,
+.sr-atomic__inspection { padding: var(--sr-atomic-pad); }
+
+.sr-atomic :is(.sr-atomic__caption, .sr-atomic__search-status, .sr-atomic__hint, .sr-atomic__shell-note) {
+	font-size: var(--wp--preset--font-size--small, .875rem);
+	color: var(--sr-atomic-muted);
+}
+
+.sr-atomic__scroll {
+	overflow-x: auto;
+	overscroll-behavior-inline: contain;
+	scrollbar-color: var(--sr-atomic-muted) var(--sr-atomic-panel);
+	margin-block-start: var(--sr-atomic-gap);
+}
+.sr-atomic__scroll-hint { display: none; }
+.sr-atomic__exploration,
+.sr-atomic__modes,
+.sr-atomic__exploration [data-application-filter] {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--sr-atomic-gap);
+}
+.sr-atomic__exploration { margin-block-start: var(--sr-atomic-gap); }
+.sr-atomic__exploration select { max-inline-size: 100%; }
+.sr-atomic__modes button[aria-pressed="true"] {
+	font-weight: 700;
+	box-shadow: inset 0 -3px var(--sr-atomic-ink);
+}
+.sr-atomic .sr-atomic__relevance-status {
+	margin-block-start: var(--sr-atomic-gap);
+	font-size: var(--wp--preset--font-size--small, .875rem);
+}
+.sr-atomic__grid {
+	display: grid;
+	grid-template-columns: 1.25rem repeat(18, minmax(0, 1fr));
+	grid-template-rows: 1.5rem repeat(9, 3.5rem);
+	gap: 3px;
+	padding: 3px;
+	background-image: linear-gradient(transparent, color-mix(in srgb, var(--sr-atomic-panel) 55%, transparent));
+}
+
+.sr-atomic :is(.sr-atomic__series-marker, .sr-atomic__series-label) {
+	align-content: center;
+	color: var(--sr-atomic-muted);
+	font: .7rem var(--wp--preset--font-family--monospace, monospace);
+}
+.sr-atomic__series-marker { text-align: center; }
+.sr-atomic__series-label { padding-inline-end: .25rem; text-align: end; }
+
+.sr-atomic__axis {
+	display: grid;
+	place-items: center;
+	border-radius: var(--sr-atomic-radius);
+	color: var(--sr-atomic-muted);
+	font: .75rem var(--wp--preset--font-family--monospace, monospace);
+}
+
+.sr-atomic__axis.is-active {
+	background: var(--sr-atomic-control);
+	color: var(--sr-atomic-ink);
+	font-weight: 700;
+}
+
+.sr-atomic button.sr-atomic__tile {
+	position: relative;
+	display: grid;
+	min-inline-size: 0;
+	grid-template-rows: .7rem minmax(0, 1fr) 1.4rem;
+	padding: .13rem .18rem;
+	border-radius: 0;
+	text-align: center;
+	border-block-start: 2px solid var(--sr-atomic-family, var(--sr-atomic-line));
+	background: color-mix(in srgb, var(--sr-atomic-family, var(--sr-atomic-line)) 10%, var(--sr-atomic-panel));
+}
+
+.sr-atomic [data-class="nonmetal"] { --sr-atomic-family: var(--wp--preset--color--info, #52bcd5); }
+.sr-atomic [data-class="alkali"] { --sr-atomic-family: var(--wp--preset--color--danger, #b6505d); }
+.sr-atomic [data-class="alkaline-earth"] { --sr-atomic-family: var(--wp--preset--color--warning, #c88153); }
+.sr-atomic [data-class="transition"] { --sr-atomic-family: var(--wp--preset--color--primary, #5676b9); }
+.sr-atomic [data-class="post-transition"] { --sr-atomic-family: var(--wp--preset--color--success, #4e9f83); }
+.sr-atomic [data-class="halogen"] { --sr-atomic-family: var(--wp--preset--color--secondary, #989ac0); }
+.sr-atomic [data-class="metalloid"] { --sr-atomic-family: color-mix(in srgb, var(--sr-atomic-ink) 25%, #8d8540); }
+.sr-atomic [data-class="noble-gas"] { --sr-atomic-family: color-mix(in srgb, var(--sr-atomic-accent) 30%, #a27bc0); }
+.sr-atomic [data-class="lanthanide"] { --sr-atomic-family: color-mix(in srgb, var(--sr-atomic-accent) 25%, #5d9b83); }
+.sr-atomic [data-class="actinide"] { --sr-atomic-family: color-mix(in srgb, var(--sr-atomic-accent) 35%, #b77b92); }
+.sr-atomic__tile small { justify-self: start; font-size: .65rem; line-height: 1; }
+.sr-atomic__tile strong { align-self: center; font-size: 1.15rem; line-height: 1; }
+.sr-atomic__tile span {
+	min-inline-size: 0;
+	align-self: center;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	font-size: .65rem;
+	line-height: 1.1;
+	letter-spacing: normal;
+}
+.sr-atomic__tile.is-relevant::after {
+	content: "";
+	position: absolute;
+	inset-block-start: .3rem;
+	inset-inline-end: .32rem;
+	inline-size: .34rem;
+	block-size: .34rem;
+	border: 1px solid currentColor;
+	transform: rotate(45deg);
+}
+.sr-atomic .sr-atomic__tile:disabled { cursor: default; }
+.sr-atomic .sr-atomic__tile:is(:hover, .is-match) { border-color: var(--sr-atomic-accent); }
+.sr-atomic .sr-atomic__tile[aria-pressed="true"] {
+	border-color: var(--sr-atomic-ink);
+	box-shadow: inset 0 0 0 1px var(--sr-atomic-ink);
+	background-color: color-mix(in srgb, var(--sr-atomic-accent) 22%, var(--sr-atomic-panel));
+}
+.sr-atomic .sr-atomic__tile.is-relevant {
+	background-color: color-mix(in srgb, var(--sr-atomic-accent) 46%, var(--sr-atomic-panel));
+	border-block-start-color: var(--sr-atomic-family);
+}
+.sr-atomic .sr-atomic__families {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .25rem var(--sr-atomic-gap);
+	margin: var(--sr-atomic-gap) 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: var(--wp--preset--font-size--small, .875rem);
+}
+.sr-atomic__families li {
+	padding-inline: .35rem;
+	border-inline-start: 3px solid var(--sr-atomic-family, var(--sr-atomic-line));
+	background-color: color-mix(in srgb, var(--sr-atomic-family, var(--sr-atomic-line)) 10%, var(--sr-atomic-panel));
+}
+
+.sr-atomic__inspection {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+	gap: var(--sr-atomic-pad);
+	align-items: start;
+	border-block-start: 1px solid var(--sr-atomic-line);
+}
+
+.sr-atomic__facts {
+	min-inline-size: 0;
+	background: var(--sr-atomic-panel);
+	border: 1px solid var(--sr-atomic-line);
+	border-radius: var(--sr-atomic-radius);
+	padding: var(--sr-atomic-pad);
+}
+
+.sr-atomic__identity {
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	gap: var(--sr-atomic-gap);
+	align-items: center;
+}
+
+.sr-atomic__identity h3 { font-size: clamp(1.4rem, 3cqi, 2rem); }
+.sr-atomic__identity [data-detail="symbol"] { font-size: 2.6rem; font-weight: 700; line-height: 1; }
+.sr-atomic__identity [data-detail="classification"] { font-size: .85rem; color: var(--sr-atomic-muted); }
+.sr-atomic__identity [data-detail="number"] { align-self: start; font: .85rem var(--wp--preset--font-family--monospace, monospace); }
+.sr-atomic__properties { margin-block-start: var(--sr-atomic-pad) !important; }
+.sr-atomic__properties > div {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: var(--sr-atomic-gap);
+	padding-block: var(--sr-atomic-gap);
+	border-block-start: 1px solid var(--sr-atomic-line);
+	font-size: var(--wp--preset--font-size--small, .875rem);
+}
+
+.sr-atomic__properties dt { color: var(--sr-atomic-muted); }
+.sr-atomic__properties dd { overflow-wrap: anywhere; }
+.sr-atomic__application {
+	margin-block-start: var(--sr-atomic-gap);
+	padding: var(--sr-atomic-gap);
+	border-inline-start: 2px solid var(--sr-atomic-accent);
+	font-size: var(--wp--preset--font-size--small, .875rem);
+}
+
+.sr-atomic__element-details:has(details) { margin-block-start: var(--sr-atomic-gap); }
+.sr-atomic__element-details .wp-block-details { inline-size: 100%; box-sizing: border-box; }
+.sr-atomic__element-details [data-education="sources"] { margin-block-start: var(--sr-atomic-gap); }
+.sr-atomic [data-education] li + li { margin-block-start: .6em; }
+.sr-atomic [data-education] li p + p { margin-block-start: .25em; }
+.sr-atomic__viewer { min-inline-size: 0; }
+.sr-atomic__instrument {
+	position: relative;
+	border-radius: var(--sr-atomic-radius);
+	border: 1px solid var(--sr-atomic-line);
+	background: radial-gradient(ellipse, var(--sr-atomic-panel), var(--sr-atomic-base));
+}
+
+.sr-atomic__instrument canvas {
+	display: block;
+	inline-size: 100%;
+	aspect-ratio: 3 / 2;
+	block-size: auto;
+	touch-action: none;
+	cursor: grab;
+}
+
+.sr-atomic__instrument canvas:active { cursor: grabbing; }
+.sr-atomic .sr-atomic__hint { margin-block-start: var(--sr-atomic-gap); }
+
+.sr-atomic__legend,
+.sr-atomic__controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--sr-atomic-gap);
+	margin-block: var(--sr-atomic-gap);
+	font-size: var(--wp--preset--font-size--small, .875rem);
+}
+
+.sr-atomic__legend span::before {
+	content: "";
+	display: inline-block;
+	inline-size: .65em;
+	block-size: .65em;
+	margin-inline-end: .35em;
+	border-radius: 50%;
+	background: var(--particle);
+}
+
+.sr-atomic__legend [data-particle="proton"] { --particle: var(--sr-atomic-proton); }
+.sr-atomic__legend [data-particle="neutron"] { --particle: var(--sr-atomic-neutron); }
+.sr-atomic__legend [data-particle="electron"] { --particle: var(--sr-atomic-electron); }
+.sr-atomic__controls label { display: inline-flex; gap: var(--sr-atomic-gap); align-items: center; }
+.sr-atomic__controls input[type="range"] { inline-size: 5.5rem; }
+.sr-atomic__checkbox { min-block-size: 44px; }
+.sr-atomic__shell-note { min-block-size: 1.4em; }
+
+@container sr-atomic (max-width: 46rem) {
+	.sr-atomic__grid { min-inline-size: 62rem; }
+	.sr-atomic__scroll-hint { display: inline; }
+	.sr-atomic__inspection { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container sr-atomic (max-width: 36rem) {
+	.sr-atomic__toolbar { grid-template-columns: minmax(0, 1fr) var(--sr-atomic-info-width); }
+	.sr-atomic__toolbar h2 { grid-area: 1 / 1 / 2 / -1; }
+	.sr-atomic__search { grid-area: 2 / 1; }
+	.sr-atomic__info-toggle { grid-area: 2 / 2; }
+}

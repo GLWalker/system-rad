@@ -1,0 +1,166 @@
+{
+	"iupac-table": {
+		"label": "IUPAC periodic table",
+		"url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+	},
+	"acs-families": {
+		"label": "ACS element families",
+		"url": "https://www.acs.org/explore/periodictable.html"
+	},
+	"ciaaw-weights": {
+		"label": "CIAAW standard atomic weights",
+		"url": "https://ciaaw.org/abridged-atomic-weights.htm"
+	},
+	"ciaaw-isotopes": {
+		"label": "CIAAW isotope abundances",
+		"url": "https://ciaaw.org/isotopic-abundances.htm"
+	},
+	"iupac-nuclides": {
+		"label": "IUPAC representative nuclides",
+		"url": "https://iupac.qmul.ac.uk/AtWt/index.html"
+	},
+	"nist-asd": {
+		"label": "NIST Atomic Spectra Database",
+		"url": "https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Hs+i&units=1&at_num_out=on&el_name_out=on&shells_out=on&level_out=on&biblio=on"
+	},
+	"lawrencium": {
+		"label": "Sato et al. on lawrencium",
+		"url": "https://www.nature.com/articles/nature14342"
+	},
+	"superheavy-config": {
+		"label": "Schädel on superheavy configurations",
+		"url": "https://doi.org/10.1524/ract.2012.1965"
+	},
+	"iaea-targets": {
+		"label": "IAEA Diagnostic Radiology Physics · anode materials",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=123"
+	},
+	"iaea-alloy": {
+		"label": "IAEA Diagnostic Radiology Physics · anode thermal properties",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=127"
+	},
+	"iaea-filament": {
+		"label": "IAEA Diagnostic Radiology Physics · X-ray tube components",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=120"
+	},
+	"iaea-filtration": {
+		"label": "IAEA Diagnostic Radiology Physics · beam filtration",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=138"
+	},
+	"iaea-rotor": {
+		"label": "IAEA Diagnostic Radiology Physics · rotating-anode motor",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=126"
+	},
+	"iaea-mammo": {
+		"label": "IAEA Diagnostic Radiology Physics · mammographic spectra",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=243"
+	},
+	"iaea-screens": {
+		"label": "IAEA Diagnostic Radiology Physics · screen phosphors",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=184"
+	},
+	"iaea-direct": {
+		"label": "IAEA Diagnostic Radiology Physics · direct digital mammography",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=254"
+	},
+	"bushberg-rotor": {
+		"label": "Bushberg et al. · rotating-anode motor",
+		"url": "https://eprints.poltekkesadisutjipto.ac.id/id/eprint/2058/1/The%20Essential%20Physics%20for%20Medical%20Imaging%2C%20%203rd%20ed..pdf#page=193"
+	},
+	"iaea-shielding": {
+		"label": "IAEA · Radiation Protection in Diagnostic Radiology",
+		"url": "https://www-ns.iaea.org/tech-areas/communication-networks/orpnet/documents/Diagnostic-Radiology.pdf"
+	},
+	"iaea-digital": {
+		"label": "IAEA · Digital Mammography, digital detector section",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1482_web.pdf#page=22"
+	},
+	"detector-review": {
+		"label": "Indrajit et al. · Digital radiography detectors",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2747436/"
+	},
+	"bone-mineral": {
+		"label": "Mechanism of Bone Mineralization",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6280711/"
+	},
+	"bone-attenuation": {
+		"label": "IAEA · Dual Energy X Ray Absorptiometry, §4.1",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf#page=28"
+	},
+	"clinical-contrast": {
+		"label": "ACR and RSNA · Contrast Materials",
+		"url": "https://www.radiologyinfo.org/en/info/safety-contrast"
+	},
+	"fda-iodine": {
+		"label": "FDA · Iodinated Contrast Media",
+		"url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/iodinated-contrast-media-icm"
+	},
+	"fda-gadolinium": {
+		"label": "FDA · Gadopiclenol mechanism of action",
+		"url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/216986s006lbl.pdf#page=11"
+	},
+	"historic-screen": {
+		"label": "ORAU Museum · Barium Platinocyanide",
+		"url": "https://www.orau.org/health-physics-museum/collection/radiology/fluoroscopy/robert-woods-barium-platinocyanide.html"
+	},
+	"iaea-tc": {
+		"label": "IAEA · Guided Intraoperative Scintigraphic Tumour Targeting, technetium-99m",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1648web-19833477.pdf#page=51"
+	},
+	"nist-w-edge": {
+		"label": "NIST · Tungsten X-ray mass attenuation",
+		"url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z74.html"
+	},
+	"lbl-binding-method": {
+		"label": "LBNL · X-Ray Data Booklet, Section 1.1 and footnotes",
+		"url": "https://xdb.lbl.gov/Section1/Sec_1-1.html"
+	},
+	"lbl-binding-a": {
+		"label": "LBNL · X-Ray Data Booklet, Table 1-1 (H–Ag)",
+		"url": "https://xdb.lbl.gov/Section1/Table_1-1a.htm"
+	},
+	"lbl-binding-b": {
+		"label": "LBNL · X-Ray Data Booklet, Table 1-1 (Cd–Yb)",
+		"url": "https://xdb.lbl.gov/Section1/Table_1-1b.htm"
+	},
+	"lbl-binding-c": {
+		"label": "LBNL · X-Ray Data Booklet, Table 1-1 (Lu–U)",
+		"url": "https://xdb.lbl.gov/Section1/Table_1-1c.htm"
+	},
+	"nndc-terms": {
+		"label": "NNDC NuDat glossary · isotopes and isotones",
+		"url": "https://www.nndc.bnl.gov/nudat3/guide/glossary.html"
+	},
+	"norm-decay": {
+		"label": "Health Canada · naturally occurring radionuclides and decay chains",
+		"url": "https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/canadian-guidelines-management-naturally-occurring-radioactive-materials.html"
+	},
+	"hko-halflife": {
+		"label": "Hong Kong Observatory · radionuclide half-lives",
+		"url": "https://www.weather.gov.hk/en/education/radiation/ionizing-radiation/00310-glossary-on-radiation-terminology-and-radiation-reference-materials.html"
+	},
+	"volta-pile": {
+		"label": "Smithsonian · Voltaic pile",
+		"url": "https://americanhistory.si.edu/collections/object/nmah_703289"
+	},
+	"magnet-history": {
+		"label": "University of Birmingham · history of permanent magnetic materials",
+		"url": "https://www.birmingham.ac.uk/Documents/college-eps/metallurgy/research/Magnetic-Materials-Background/Magnetic-Materials-Background-1-History.pdf#page=2"
+	},
+	"alnico": {
+		"label": "UC Berkeley E3S Center · examples of magnetic materials",
+		"url": "https://e3s-center.berkeley.edu/wp-content/uploads/2020/08/Theme-IV-eBook_FINAL.pdf#page=5"
+	},
+	"iaea-tabletop": {
+		"label": "IAEA · Paediatric Radiology, tabletop materials",
+		"url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1609_web.pdf#page=74"
+	},
+	"aapm-rectifier": {
+		"label": "AAPM · X-ray apparatus and solid-state rectifiers",
+		"url": "https://w3.aapm.org/pubs/documents/DiagnosticRadiology.pdf#page=148"
+	},
+	"aapm-transformer": {
+		"label": "AAPM · X-ray power supplies and transformers",
+		"url": "https://w3.aapm.org/pubs/documents/DiagnosticRadiology.pdf#page=142"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/atomic-laboratory",
+	"version": "0.3.1",
+	"title": "Atomic Laboratory",
+	"category": "widgets",
+	"icon": "editor-table",
+	"description": "Explore the periodic table and inspect neutral atoms in an interactive shell model.",
+	"textdomain": "system-rad",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}

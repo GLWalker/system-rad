@@ -1,0 +1,394 @@
+{
+  "quantity": "electron-binding-energy",
+  "unit": "eV",
+  "subshells": {
+    "K": "1s",
+    "L₁": "2s",
+    "L₂": "2p₁/₂",
+    "L₃": "2p₃/₂",
+    "M₁": "3s",
+    "M₂": "3p₁/₂",
+    "M₃": "3p₃/₂",
+    "M₄": "3d₃/₂",
+    "M₅": "3d₅/₂"
+  },
+  "notes": {
+    "*": "Photoemission compilation with corrections",
+    "†": "Core-level binding energy compilation for metals"
+  },
+  "elements": {
+    "13": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "1559.6"
+        },
+        "L₁": {
+          "energy": "117.8"
+        },
+        "L₂": {
+          "energy": "72.95"
+        },
+        "L₃": {
+          "energy": "72.55"
+        }
+      }
+    },
+    "26": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "7112"
+        },
+        "L₁": {
+          "energy": "844.6",
+          "note": "†"
+        },
+        "L₂": {
+          "energy": "719.9",
+          "note": "†"
+        },
+        "L₃": {
+          "energy": "706.8",
+          "note": "†"
+        },
+        "M₁": {
+          "energy": "91.3",
+          "note": "†"
+        },
+        "M₂": {
+          "energy": "52.7",
+          "note": "†"
+        },
+        "M₃": {
+          "energy": "52.7",
+          "note": "†"
+        }
+      }
+    },
+    "29": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "8979"
+        },
+        "L₁": {
+          "energy": "1096.7",
+          "note": "†"
+        },
+        "L₂": {
+          "energy": "952.3",
+          "note": "†"
+        },
+        "L₃": {
+          "energy": "932.7"
+        },
+        "M₁": {
+          "energy": "122.5",
+          "note": "†"
+        },
+        "M₂": {
+          "energy": "77.3",
+          "note": "†"
+        },
+        "M₃": {
+          "energy": "75.1",
+          "note": "†"
+        }
+      }
+    },
+    "34": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "12658"
+        },
+        "M₁": {
+          "energy": "229.6",
+          "note": "*"
+        },
+        "M₂": {
+          "energy": "166.5",
+          "note": "*"
+        },
+        "M₃": {
+          "energy": "160.7",
+          "note": "*"
+        },
+        "M₄": {
+          "energy": "55.5",
+          "note": "*"
+        },
+        "M₅": {
+          "energy": "54.6",
+          "note": "*"
+        }
+      }
+    },
+    "42": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "20000"
+        },
+        "L₁": {
+          "energy": "2866"
+        },
+        "L₂": {
+          "energy": "2625"
+        },
+        "L₃": {
+          "energy": "2520"
+        },
+        "M₁": {
+          "energy": "506.3",
+          "note": "†"
+        },
+        "M₂": {
+          "energy": "411.6",
+          "note": "†"
+        },
+        "M₃": {
+          "energy": "394.0",
+          "note": "†"
+        },
+        "M₄": {
+          "energy": "231.1",
+          "note": "†"
+        },
+        "M₅": {
+          "energy": "227.9",
+          "note": "†"
+        }
+      }
+    },
+    "45": {
+      "source": "lbl-binding-a",
+      "values": {
+        "K": {
+          "energy": "23220"
+        },
+        "L₁": {
+          "energy": "3412"
+        },
+        "L₂": {
+          "energy": "3146"
+        },
+        "L₃": {
+          "energy": "3004"
+        },
+        "M₁": {
+          "energy": "628.1",
+          "note": "†"
+        },
+        "M₂": {
+          "energy": "521.3",
+          "note": "†"
+        },
+        "M₃": {
+          "energy": "496.5",
+          "note": "†"
+        },
+        "M₄": {
+          "energy": "311.9",
+          "note": "†"
+        },
+        "M₅": {
+          "energy": "307.2",
+          "note": "†"
+        }
+      }
+    },
+    "53": {
+      "source": "lbl-binding-b",
+      "values": {
+        "K": {
+          "energy": "33169"
+        },
+        "L₁": {
+          "energy": "5188"
+        },
+        "L₂": {
+          "energy": "4852"
+        },
+        "L₃": {
+          "energy": "4557"
+        },
+        "M₁": {
+          "energy": "1072",
+          "note": "*"
+        },
+        "M₂": {
+          "energy": "931",
+          "note": "*"
+        },
+        "M₃": {
+          "energy": "875",
+          "note": "*"
+        },
+        "M₄": {
+          "energy": "630.8"
+        },
+        "M₅": {
+          "energy": "619.3"
+        }
+      }
+    },
+    "55": {
+      "source": "lbl-binding-b",
+      "values": {
+        "K": {
+          "energy": "35985"
+        },
+        "L₁": {
+          "energy": "5714"
+        },
+        "L₂": {
+          "energy": "5359"
+        },
+        "L₃": {
+          "energy": "5012"
+        },
+        "M₂": {
+          "energy": "1071",
+          "note": "*"
+        },
+        "M₃": {
+          "energy": "1003",
+          "note": "*"
+        },
+        "M₄": {
+          "energy": "740.5",
+          "note": "*"
+        },
+        "M₅": {
+          "energy": "726.6",
+          "note": "*"
+        }
+      }
+    },
+    "56": {
+      "source": "lbl-binding-b",
+      "values": {
+        "K": {
+          "energy": "37441"
+        },
+        "L₁": {
+          "energy": "5989"
+        },
+        "L₂": {
+          "energy": "5624"
+        },
+        "L₃": {
+          "energy": "5247"
+        },
+        "M₄": {
+          "energy": "795.7",
+          "note": "†"
+        },
+        "M₅": {
+          "energy": "780.5",
+          "note": "*"
+        }
+      }
+    },
+    "64": {
+      "source": "lbl-binding-b",
+      "values": {
+        "K": {
+          "energy": "50239"
+        },
+        "L₁": {
+          "energy": "8376"
+        },
+        "L₂": {
+          "energy": "7930"
+        },
+        "L₃": {
+          "energy": "7243"
+        },
+        "M₁": {
+          "energy": "1881"
+        },
+        "M₂": {
+          "energy": "1688"
+        },
+        "M₃": {
+          "energy": "1544"
+        },
+        "M₄": {
+          "energy": "1221.9",
+          "note": "*"
+        },
+        "M₅": {
+          "energy": "1189.6",
+          "note": "*"
+        }
+      }
+    },
+    "74": {
+      "source": "lbl-binding-c",
+      "values": {
+        "K": {
+          "energy": "69525"
+        },
+        "L₁": {
+          "energy": "12100"
+        },
+        "L₂": {
+          "energy": "11544"
+        },
+        "L₃": {
+          "energy": "10207"
+        },
+        "M₁": {
+          "energy": "2820"
+        },
+        "M₂": {
+          "energy": "2575"
+        },
+        "M₃": {
+          "energy": "2281"
+        },
+        "M₄": {
+          "energy": "1872"
+        },
+        "M₅": {
+          "energy": "1809"
+        }
+      }
+    },
+    "82": {
+      "source": "lbl-binding-c",
+      "values": {
+        "K": {
+          "energy": "88005"
+        },
+        "L₁": {
+          "energy": "15861"
+        },
+        "L₂": {
+          "energy": "15200"
+        },
+        "L₃": {
+          "energy": "13035"
+        },
+        "M₁": {
+          "energy": "3851"
+        },
+        "M₂": {
+          "energy": "3554"
+        },
+        "M₃": {
+          "energy": "3066"
+        },
+        "M₄": {
+          "energy": "2586"
+        },
+        "M₅": {
+          "energy": "2484"
+        }
+      }
+    }
+  }
+}

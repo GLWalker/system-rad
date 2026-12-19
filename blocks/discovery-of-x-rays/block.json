@@ -1,0 +1,21 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/discovery-of-x-rays",
+	"title": "Discovery of X-Rays",
+	"version": "0.2.0",
+	"category": "media",
+	"icon": "video-alt3",
+	"description": "Play the approved short film with English captions and archival image credits.",
+	"textdomain": "system-rad",
+	"attributes": {
+		"videoId": { "type": "integer", "default": 0 },
+		"videoUrl": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"editorScript": "file:./editor.js",
+	"style": ["wp-block-video", "wp-block-details"],
+	"render": "file:./render.php"
+}

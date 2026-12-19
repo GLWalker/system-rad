@@ -1,0 +1,21 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/energy-laboratory",
+	"version": "0.1.4",
+	"title": "Energy Laboratory",
+	"category": "widgets",
+	"icon": "performance",
+	"description": "Raise and release a sphere to explore energy as the ability to do work.",
+	"textdomain": "system-rad",
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}

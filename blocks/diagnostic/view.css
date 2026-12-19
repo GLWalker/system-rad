@@ -1,0 +1,8 @@
+.sr-diagnostic {
+	border: 1px solid currentColor;
+	padding: 1rem;
+}
+
+.sr-diagnostic > p {
+	margin-block: 0 0.5rem;
+}

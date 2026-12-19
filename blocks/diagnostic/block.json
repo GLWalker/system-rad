@@ -1,0 +1,16 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/diagnostic",
+	"version": "0.1.0",
+	"title": "System Rad Diagnostic",
+	"category": "widgets",
+	"description": "Checks System Rad block rendering and frontend assets.",
+	"textdomain": "system-rad",
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}

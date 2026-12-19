@@ -1,0 +1,76 @@
+{
+  "5": {
+    "text": "Boron-11 and carbon-12 are isotones. Their proton counts differ, and each nucleus contains six neutrons.",
+    "sources": [
+      "nndc-terms",
+      "ciaaw-isotopes"
+    ]
+  },
+  "6": {
+    "text": "Boron-11 and carbon-12 are isotones. Their proton counts differ, and each nucleus contains six neutrons.",
+    "sources": [
+      "nndc-terms",
+      "ciaaw-isotopes"
+    ]
+  },
+  "88": {
+    "text": "In the uranium-238 decay series, radium-226 emits an alpha particle and becomes radon-222. This changes the atomic number from 88 to 86.",
+    "sources": [
+      "norm-decay"
+    ]
+  },
+  "86": {
+    "text": "In the uranium-238 decay series, radium-226 emits an alpha particle and becomes radon-222. This changes the atomic number from 88 to 86.",
+    "sources": [
+      "norm-decay"
+    ]
+  },
+  "53": {
+    "text": "Iodine-131 has a physical half-life of about eight days. Over each half-life, the activity attributable to that nuclide falls to about half its previous value.",
+    "sources": [
+      "hko-halflife"
+    ]
+  },
+  "92": {
+    "text": "Uranium-235 and uranium-238 have very different half-lives, about 704 million and 4.5 billion years respectively. Half-life is a property of a particular isotope.",
+    "sources": [
+      "hko-halflife"
+    ]
+  },
+  "29": {
+    "text": "An early voltaic pile used zinc and copper disks separated by cloth soaked in salt water. The stack supplied electric current.",
+    "sources": [
+      "volta-pile"
+    ]
+  },
+  "30": {
+    "text": "An early voltaic pile used zinc and copper disks separated by cloth soaked in salt water. The stack supplied electric current.",
+    "sources": [
+      "volta-pile"
+    ]
+  },
+  "26": {
+    "text": "Lodestone is naturally magnetized magnetite, an iron oxide with formula Fe₃O₄.",
+    "sources": [
+      "magnet-history"
+    ]
+  },
+  "13": {
+    "text": "Alnico magnets are made from a family of iron-based alloys containing aluminum, nickel, and cobalt. The name combines the three alloying elements.",
+    "sources": [
+      "alnico"
+    ]
+  },
+  "27": {
+    "text": "Alnico magnets are made from a family of iron-based alloys containing aluminum, nickel, and cobalt. The name combines the three alloying elements.",
+    "sources": [
+      "alnico"
+    ]
+  },
+  "28": {
+    "text": "Alnico magnets are made from a family of iron-based alloys containing aluminum, nickel, and cobalt. The name combines the three alloying elements.",
+    "sources": [
+      "alnico"
+    ]
+  }
+}

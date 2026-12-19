@@ -1,0 +1,18 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/matter-playground",
+	"version": "0.1.9",
+	"title": "Matter Playground",
+	"category": "widgets",
+	"icon": "editor-table",
+	"description": "Explore how a fixed sample of matter behaves in a changing chamber.",
+	"textdomain": "system-rad",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}

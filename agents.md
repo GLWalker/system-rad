@@ -1,5 +1,11 @@
 # System Rad development and release workflow
 
+## Local project references
+
+- [WSFive Codex Master Handoff](docs/WSFive-CODEX-MASTER-HANDOFF.md) records the current engineering baseline, locked architecture, accepted milestones, and scientific foundations. Read it in full when resuming WSFive work. Its current-state section takes precedence over the historical appendices. Verify the baseline against the live source and confirm authorization for new milestones.
+- [Magnetism lab visual references](docs/magnetism-lab/) contains the eight Gemini mockups and their companion design rationale PDF. Use them for apparatus and layout reference. Derive experiment scope from the current handoff and scientific behavior from validated models.
+- Keep the handoff, mockups, and design rationale local. Exclude them from the Git staging checkout and installable ZIP.
+
 ## Approved Module Preservation
 
 Once a module is owner-approved, its validated scientific behavior, graphical composition, interaction architecture, and styling become the canonical reference. Future development must not redesign, refactor, or alter that module without explicit owner authorization. New modules should reuse proven techniques without forcing every experiment into the same layout.
@@ -12,13 +18,14 @@ Once a module is owner-approved, its validated scientific behavior, graphical co
 - Develop and test System Rad in the live DevKinsta plugin directory. Discover the site directory from the workspace.
 - Use the separate checkout at `git/system-rad/` under the DevKinsta public directory for Git operations. The remote is [GLWalker/system-rad](https://github.com/GLWalker/system-rad) and the push branch is `main`.
 - For an authorized push, preview the sync and update the staging checkout with the complete set of current publishable project changes, including deletions. Preserve the checkout's Git metadata. Review additions, modifications, and deletions before committing. Include eligible changes left from earlier tasks in the same push.
+- Use the existing `git/system-rad/` checkout and replace existing release artifacts at their established paths. Create a differently named checkout or ZIP only for a major change or when specifically instructed.
 - Include project agent files and documentation in GitHub. The repository is public. Keep credentials, trade secrets, restricted source material, local intake, backups, runtime data, and machine-specific files out of the checkout. Review documentation and new files for these exclusions before each push.
 - Put incoming code and task briefs in `import/`. Integrate approved material into the appropriate project location when assigned. Keep the intake directory local.
 - Whenever a source informs or supplies System Rad content, data, visuals, or implementation, record it in `README.md` under the relevant module or asset in the same change. Include its role, a direct public link where available, and applicable credit or reuse terms. Identify private references by title and role while keeping the files private.
 
 ## Installable distribution
 
-- Build `system-rad.zip` separately from the GitHub file set and keep it beside the staging checkout. Build and verify a clean archive before replacing the previous ZIP at that same name.
+- Build `system-rad.zip` separately from the GitHub file set and keep it beside the staging checkout. Build and verify a clean archive before overwriting the existing `system-rad.zip`.
 - Include an installable `system-rad/` root, required runtime code and assets, and the license and required third-party notices. At minimum, verify `system-rad.php`, `src/Autoloader.php`, and `src/Plugin.php` in the archive.
 - Exclude `docs/`, agent guidance, the development README, `import/`, Git metadata, backups, test and development tooling, secrets, and runtime data. Inspect the archive listing before replacing the existing artifact.
 - The current shared DevKinsta backup helper uses the staging tree as ZIP input and has theme-specific documentation filtering. Use separate checkout and archive filters for System Rad and verify both outputs before using a shared helper for this project.

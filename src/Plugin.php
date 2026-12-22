@@ -8,7 +8,7 @@ defined( 'ABSPATH' ) || exit;
 
 final class Plugin {
 	/** @var list<class-string<Module>> */
-	private const MODULES = array( DiagnosticModule::class, MatterPlaygroundModule::class, EnergyLaboratoryModule::class, AtomicLaboratoryModule::class, DiscoveryFilmModule::class );
+	private const MODULES = array( DiagnosticModule::class, MatterPlaygroundModule::class, EnergyLaboratoryModule::class, AtomicLaboratoryModule::class, DiscoveryFilmModule::class, MagneticFieldLaboratoryModule::class );
 
 	private static bool $booted = false;
 

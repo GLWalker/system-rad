@@ -2,7 +2,7 @@
 
 System Rad is a Physics-led WordPress plugin for radiographic sciences education. The numbered Physics journals determine the development sequence, beginning with Journal 01 — Structure of Matter. Radiographic Positioning is the second major instructional area. Applied Mathematics supports the Physics and Positioning lessons that use it.
 
-System Rad provides the Matter Playground, Energy Laboratory, Interactive Periodic Table, and Discovery of X-Rays film block. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
+System Rad provides the Matter Playground, Energy Laboratory, Interactive Periodic Table, Magnetic Field Laboratory, and Discovery of X-Rays film block. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
 
 ## Development and distribution
 
@@ -13,6 +13,14 @@ Use the local `import/` directory for incoming code and task briefs. Run source 
 ## Sources and credits
 
 When System Rad uses a source, record it here under the relevant module or asset. Include what it informed or supplied, a direct link when public, and applicable attribution or reuse terms. Identify private instructional references by title and role while keeping the source files private.
+
+### Magnetic Field Laboratory — Field Explorer
+
+- The *RAD145 Magnetism and Electromagnetism Journal Study Edition*, the published chapter export and the instructor’s Magnetism and Electromagnetism lectures informed terminology and the instructional scope. HQ-013-A informed the plugin and theme integration boundaries. The supplied Gemini *Electromagnetic Laboratories Visual Concepts* package informed the bench, compass, probe and console composition. The block uses original vector artwork and code.
+- Engel-Herbert and Hesjedal provide the analytical finite rectangular magnet reference. The evaluator implements the equivalent end-face surface integral using solid-angle and inverse hyperbolic sine terms. [Calculation of the magnetic stray field of a uniaxial magnetic domain](https://doi.org/10.1063/1.1883308)
+- OpenStax describes field-line direction, the closed-loop field and compass alignment. NIST supplies the flux-density unit relationships. [OpenStax, Magnetic Fields and Lines](https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines) · [NIST magnetic units](https://www.nist.gov/system/files/documents/pml/electromagnetics/magnetics/magnetic_units.pdf)
+
+The instrument samples the midplane of a uniformly magnetized 12 × 3.6 × 3 cm prism in air. The readout is dimensionless, normalized by μ₀Mref/(4π). It assumes no particular magnetization, Earth field, probe feedback, or magnetic material response. It excludes the bar and its surface. Field lines are finite, fixed-step midpoint traces of the same evaluator used for compass and probe readings. Their spacing is illustrative. The finite solution is verified against direct surface numerical integration and a far-field point-dipole benchmark.
 
 ### Interactive Periodic Table — Atomic Laboratory
 

@@ -114,11 +114,13 @@ export function traceField( seed, evaluate, contains, direction = 1, step = .001
 			break;
 		}
 		const slope = tangent( add( point, scale( start, .5 ) ) );
-		if ( ! slope ) {
+		// A step across a cancellation point can reverse the tangent and retrace forever.
+		if ( ! slope || start.x * slope.x + start.y * slope.y <= 0 ) {
 			break;
 		}
 		const next = add( point, slope );
-		if ( ! contains( next ) || ! evaluate( next ) ) {
+		const arrival = contains( next ) && tangent( next );
+		if ( ! arrival || slope.x * arrival.x + slope.y * arrival.y <= 0 ) {
 			break;
 		}
 		points.push( next );

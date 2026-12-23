@@ -9,6 +9,48 @@ defined( 'ABSPATH' ) || exit;
 
 $lab_id  = wp_unique_id( 'sr-magnetic-' );
 $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
+$draw_instruments = static function ( $instrument_id, $interaction ) {
+	?>
+				<defs>
+					<linearGradient id="<?php echo esc_attr( $instrument_id . '-brass' ); ?>" x2=".85" y2="1">
+						<stop stop-color="#faf0c2"/><stop offset=".28" stop-color="#af8a52"/><stop offset=".51" stop-color="#73532e"/><stop offset=".75" stop-color="#d9b979"/><stop offset="1" stop-color="#70512e"/>
+					</linearGradient>
+					<radialGradient id="<?php echo esc_attr( $instrument_id . '-dial' ); ?>" cx=".41" cy=".34" r=".68">
+						<stop stop-color="#fff8e5"/><stop offset=".75" stop-color="#efe8d5"/><stop offset="1" stop-color="#b8ad92"/>
+					</radialGradient>
+				</defs>
+				<g <?php if ( $interaction ) : ?>data-m2-object="compass" data-m2-drag="compass"<?php else : ?>data-mf-drag="compass"<?php endif; ?> transform="translate(271.5 144)">
+					<circle class="sr-magnetic__hit" r="47"/>
+					<circle class="sr-magnetic__shadow" cy="4" r="37"/>
+					<circle r="37" fill="url(#<?php echo esc_attr( $instrument_id . '-brass' ); ?>)" stroke="#62482d"/>
+					<circle r="31" fill="url(#<?php echo esc_attr( $instrument_id . '-dial' ); ?>)" stroke="#634b31"/>
+					<circle r="25" fill="none" stroke="#6e644f" stroke-dasharray="1 5.54" stroke-width="3"/>
+					<path d="M0-26v7M0 26v-7M-26 0h7M26 0h-7" stroke="#524731" stroke-width="2"/>
+					<g <?php if ( $interaction ) : ?>data-m2-needle<?php else : ?>data-mf-needle hidden<?php endif; ?>>
+						<path d="M0-5 23 0 0 5Z" fill="#9f382d"/>
+						<path d="M0-5L-23 0 0 5Z" fill="#4a5a64"/>
+					</g>
+					<circle r="3.4" fill="#634b31" stroke="#f1dcaf"/>
+				</g>
+				<g <?php if ( $interaction ) : ?>data-m2-object="probe" data-m2-drag="probe"<?php else : ?>data-mf-drag="probe"<?php endif; ?> transform="translate(538.5 151.5)">
+					<circle class="sr-magnetic__hit" r="45"/>
+					<path d="M17-16 45-44Q66-66 97-51L128-38" fill="none" stroke="#82735b" stroke-width="4" stroke-linecap="round"/>
+					<g transform="rotate(-45)">
+						<rect x="4" y="-8" width="48" height="16" rx="4" fill="url(#<?php echo esc_attr( $instrument_id . '-brass' ); ?>)" stroke="#58452b"/>
+						<rect x="22" y="-8" width="26" height="16" rx="3" fill="url(#<?php echo esc_attr( $instrument_id . '-steel' ); ?>)" stroke="#38414a"/>
+						<path d="M26-6v12m4-12v12m4-12v12m4-12v12m4-12v12" stroke="#33424e" opacity=".7"/>
+					</g>
+					<circle class="sr-magnetic__sample" r="6"/>
+					<path class="sr-magnetic__crosshair" d="M-11 0h22M0-11v22"/>
+				</g>
+	<?php
+};
+$experiments = array(
+	'explorer'    => __( 'Field Explorer', 'system-rad' ),
+	'interaction' => __( 'Magnetic Interaction', 'system-rad' ),
+	'domains'     => __( 'Magnetic Domains', 'system-rad' ),
+	'materials'   => __( 'Material Response', 'system-rad' ),
+);
 ?>
 <section <?php echo $wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped by WordPress. ?>
 	aria-labelledby="<?php echo esc_attr( $lab_id . '-title' ); ?>"
@@ -24,6 +66,12 @@ $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
 		</div>
 		<button type="button" data-mf-reset hidden><?php esc_html_e( 'Reset', 'system-rad' ); ?></button>
 	</header>
+	<div class="sr-magnetic__tabs" role="tablist" aria-label="<?php esc_attr_e( 'Magnetic experiments', 'system-rad' ); ?>" data-mf-tabs hidden>
+		<?php foreach ( $experiments as $mode => $label ) : ?>
+			<button type="button" role="tab" id="<?php echo esc_attr( "$lab_id-$mode-tab" ); ?>" aria-controls="<?php echo esc_attr( "$lab_id-$mode-panel" ); ?>" aria-selected="<?php echo 'explorer' === $mode ? 'true' : 'false'; ?>" tabindex="<?php echo 'explorer' === $mode ? '0' : '-1'; ?>" data-mode="<?php echo esc_attr( $mode ); ?>"><?php echo esc_html( $label ); ?></button>
+		<?php endforeach; ?>
+	</div>
+	<div data-mf-panel="explorer" id="<?php echo esc_attr( "$lab_id-explorer-panel" ); ?>">
 	<div class="sr-magnetic__bench">
 		<div class="sr-magnetic__workspace">
 			<svg class="sr-magnetic__stage" data-mf-stage viewBox="0 0 768 480" aria-hidden="true">
@@ -38,12 +86,6 @@ $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
 					<linearGradient id="<?php echo esc_attr( $lab_id . '-steel' ); ?>" x2="0" y2="1">
 						<stop stop-color="#e0e7eb"/><stop offset=".19" stop-color="#8497a5"/><stop offset=".71" stop-color="#566571"/><stop offset="1" stop-color="#33424e"/>
 					</linearGradient>
-					<linearGradient id="<?php echo esc_attr( $lab_id . '-brass' ); ?>" x2=".85" y2="1">
-						<stop stop-color="#faf0c2"/><stop offset=".28" stop-color="#af8a52"/><stop offset=".51" stop-color="#73532e"/><stop offset=".75" stop-color="#d9b979"/><stop offset="1" stop-color="#70512e"/>
-					</linearGradient>
-					<radialGradient id="<?php echo esc_attr( $lab_id . '-dial' ); ?>" cx=".41" cy=".34" r=".68">
-						<stop stop-color="#fff8e5"/><stop offset=".75" stop-color="#efe8d5"/><stop offset="1" stop-color="#b8ad92"/>
-					</radialGradient>
 				</defs>
 				<rect class="sr-magnetic__bezel" x="12" y="9" width="744" height="462" rx="19"/>
 				<rect class="sr-magnetic__bed" x="24" y="21" width="720" height="438" rx="11"/>
@@ -65,35 +107,12 @@ $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
 					<text class="sr-magnetic__pole" data-mf-n x="45" y="0" transform="rotate(180 45 0)">N</text>
 				</g>
 				<g data-mf-drag="rotate" transform="translate(384 240) rotate(180)" hidden>
-					<rect class="sr-magnetic__hit" x="-25" y="27" width="50" height="42"/>
+					<rect class="sr-magnetic__hit" x="-38" y="27" width="76" height="74"/>
 					<path d="M0 27V43" stroke="#ad956e" stroke-width="3"/>
 					<circle cy="49" r="11" fill="url(#<?php echo esc_attr( $lab_id . '-brass' ); ?>)" stroke="#3c3122"/>
 					<path d="M-5 50a5 5 0 1 1 8 3m0-4v4h4" fill="none" stroke="#30271d" stroke-width="1.5"/>
 				</g>
-				<g data-mf-drag="compass" transform="translate(271.5 144)">
-					<circle class="sr-magnetic__hit" r="47"/>
-					<circle class="sr-magnetic__shadow" cy="4" r="37"/>
-					<circle r="37" fill="url(#<?php echo esc_attr( $lab_id . '-brass' ); ?>)" stroke="#62482d"/>
-					<circle r="31" fill="url(#<?php echo esc_attr( $lab_id . '-dial' ); ?>)" stroke="#634b31"/>
-					<circle r="25" fill="none" stroke="#6e644f" stroke-dasharray="1 5.54" stroke-width="3"/>
-					<path d="M0-26v7M0 26v-7M-26 0h7M26 0h-7" stroke="#524731" stroke-width="2"/>
-					<g data-mf-needle hidden>
-						<path d="M0-5 23 0 0 5Z" fill="#9f382d"/>
-						<path d="M0-5L-23 0 0 5Z" fill="#4a5a64"/>
-					</g>
-					<circle r="3.4" fill="#634b31" stroke="#f1dcaf"/>
-				</g>
-				<g data-mf-drag="probe" transform="translate(538.5 151.5)">
-					<circle class="sr-magnetic__hit" r="45"/>
-					<path d="M17-16 45-44Q66-66 97-51L128-38" fill="none" stroke="#82735b" stroke-width="4" stroke-linecap="round"/>
-					<g transform="rotate(-45)">
-						<rect x="4" y="-8" width="48" height="16" rx="4" fill="url(#<?php echo esc_attr( $lab_id . '-brass' ); ?>)" stroke="#58452b"/>
-						<rect x="22" y="-8" width="26" height="16" rx="3" fill="url(#<?php echo esc_attr( $lab_id . '-steel' ); ?>)" stroke="#38414a"/>
-						<path d="M26-6v12m4-12v12m4-12v12m4-12v12m4-12v12" stroke="#33424e" opacity=".7"/>
-					</g>
-					<circle class="sr-magnetic__sample" r="6"/>
-					<path class="sr-magnetic__crosshair" d="M-11 0h22M0-11v22"/>
-				</g>
+				<?php $draw_instruments( $lab_id, false ); ?>
 			</svg>
 			<p class="sr-magnetic__legend"><?php esc_html_e( 'Arrows follow the external field from N to S. The crosshair marks the probe sample.', 'system-rad' ); ?></p>
 		</div>
@@ -107,8 +126,8 @@ $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
 			</dl>
 			<div data-mf-controls hidden>
 				<div class="sr-magnetic__sliders">
-					<label><?php esc_html_e( 'Magnet strength', 'system-rad' ); ?> <output data-mf-output="strength">100%</output><input type="range" data-mf-input="strength" min="0" max="200" value="100"></label>
-					<label><?php esc_html_e( 'North pole orientation', 'system-rad' ); ?> <output data-mf-output="angle">180°</output><input type="range" data-mf-input="angle" min="0" max="359" value="180"></label>
+					<label><?php esc_html_e( 'Magnet strength', 'system-rad' ); ?> <span aria-hidden="true" data-mf-output="strength">100%</span><input type="range" data-mf-input="strength" min="0" max="200" value="100"></label>
+					<label><?php esc_html_e( 'North pole orientation', 'system-rad' ); ?> <span aria-hidden="true" data-mf-output="angle">180°</span><input type="range" data-mf-input="angle" min="0" max="359" value="180"></label>
 				</div>
 				<fieldset class="sr-magnetic__toggles">
 					<legend><?php esc_html_e( 'Show on the bench', 'system-rad' ); ?></legend>
@@ -157,4 +176,6 @@ $wrapper = get_block_wrapper_attributes( array( 'class' => 'sr-magnetic' ) );
 			<p><?php esc_html_e( 'For calibrated flux density, 1 T equals 1,000 mT or 10,000 G. These conversions do not give absolute units to a relative reading.', 'system-rad' ); ?> <a href="https://www.nist.gov/system/files/documents/pml/electromagnetics/magnetics/magnetic_units.pdf"><?php esc_html_e( 'NIST unit reference', 'system-rad' ); ?></a></p>
 		</details>
 	</div>
+	</div>
+	<?php require __DIR__ . '/experiments.php'; ?>
 </section>

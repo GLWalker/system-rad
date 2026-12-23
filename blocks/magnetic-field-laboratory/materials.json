@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "openstax": "https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter",
+    "gsu": "https://www.hyperphysics.phy-astr.gsu.edu/hbase/Tables/magprop.html",
+    "crc": "https://fap.if.usp.br/~jhsevero/Fisica_Experimental_C_Semestral_2022/crc.pdf#page=812",
+    "be": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-17722219cccf51dafb042dd9df049751/pdf/GOVPUB-C13-17722219cccf51dafb042dd9df049751.pdf#page=53"
+  },
+  "records": {
+    "soft-iron": {"name":"Soft iron","form":"Representative soft ferromagnetic iron","elements":[26],"classification":"ferromagnetic","domainPreset":"soft","sources":["openstax"],"limitations":"Qualitative preset. Processing and sample geometry affect permeability and retention."},
+    "hard-magnet": {"name":"Hard magnet material","form":"Representative permanent-magnet material","classification":"ferromagnetic","domainPreset":"hard","sources":["openstax"],"limitations":"Qualitative preset. No alloy, grade or measured coercivity is assumed."},
+    "iron": {"name":"Iron","form":"Elemental solid Fe","elements":[26],"classification":"ferromagnetic","conditions":"Room temperature, below the Curie point. Purity and prior treatment affect the response.","sources":["openstax"]},
+    "cobalt": {"name":"Cobalt","form":"Elemental solid Co","elements":[27],"classification":"ferromagnetic","conditions":"Room temperature, below the Curie point. Purity and prior treatment affect the response.","sources":["openstax"]},
+    "nickel": {"name":"Nickel","form":"Elemental solid Ni","elements":[28],"classification":"ferromagnetic","conditions":"Room temperature, below the Curie point. Purity and prior treatment affect the response.","sources":["openstax"]},
+    "aluminum": {"name":"Aluminum","form":"Elemental solid Al","elements":[13],"classification":"paramagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["gsu"]},
+    "platinum": {"name":"Platinum","form":"Elemental solid Pt","elements":[78],"classification":"paramagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["gsu"]},
+    "bismuth": {"name":"Bismuth","form":"Elemental solid Bi","elements":[83],"classification":"diamagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["gsu"]},
+    "lead": {"name":"Lead","form":"Solid elemental lead (Pb), normal conducting state","elements":[82],"classification":"diamagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["gsu"]},
+    "water": {"name":"Water","form":"Liquid H₂O","elements":[1,8],"classification":"diamagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["gsu"]},
+    "beryllium": {"name":"Beryllium","form":"Elemental solid Be","elements":[4],"classification":"diamagnetic","conditions":"Room temperature, pure bulk sample in a weak field.","sources":["crc","be"],"limitations":"The CRC table reports a negative susceptibility. An older tabulation reports a positive sign. This comparison uses the CRC classification."},
+    "wood": {"name":"Wood","form":"Composition varies by species and moisture","classification":"practical","conditions":"Ordinary conditions. Inclusions and additives can change the response.","sources":["gsu"]},
+    "glass": {"name":"Glass","form":"Ordinary glass; composition varies","classification":"practical","conditions":"Ordinary conditions. Inclusions and additives can change the response.","sources":["gsu"]},
+    "rubber": {"name":"Rubber","form":"Ordinary unfilled rubber; composition varies","classification":"practical","conditions":"Ordinary conditions. Inclusions and additives can change the response.","sources":["gsu"]}
+  }
+}

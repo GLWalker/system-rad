@@ -1,3 +1,4 @@
+import { installExperiments } from './experiment-view.js';
 import { centimetres } from './field.js';
 import { fieldLines, initialState, observations, sourceFor } from './model.js';
 
@@ -72,6 +73,10 @@ function start( block ) {
 	}
 
 	function paint() {
+		if ( frame !== null ) {
+			cancelAnimationFrame( frame );
+			frame = null;
+		}
 		const source = sourceFor( state );
 		const transform = `${ position( screen( state.magnet ) ) } rotate(${ -state.angle })`;
 		handles.magnet.setAttribute( 'transform', transform );
@@ -227,7 +232,7 @@ function start( block ) {
 	stage.addEventListener( 'pointerup', finishDrag );
 	stage.addEventListener( 'pointercancel', finishDrag );
 	stage.addEventListener( 'lostpointercapture', finishDrag );
-	reset.addEventListener( 'click', () => {
+	function resetExplorer() {
 		if ( drag && stage.hasPointerCapture( drag.id ) ) {
 			stage.releasePointerCapture( drag.id );
 		}
@@ -237,7 +242,7 @@ function start( block ) {
 		syncInputs();
 		paint();
 		announce();
-	} );
+	}
 
 	reset.hidden = false;
 	find( 'controls' ).hidden = false;
@@ -246,6 +251,14 @@ function start( block ) {
 	needle.removeAttribute( 'hidden' );
 	syncInputs();
 	paint();
+	installExperiments( block, {
+		reset: resetExplorer,
+		leave() {
+			if ( frame !== null ) {
+				paint();
+			}
+		}
+	} );
 }
 
 document.querySelectorAll( '.sr-magnetic' ).forEach( start );

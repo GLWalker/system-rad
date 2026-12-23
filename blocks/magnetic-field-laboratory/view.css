@@ -1,4 +1,5 @@
 .sr-magnetic {
+	--sr-mf-gold: color-mix(in srgb, #c57910 68%, var(--sr-mf-ink));
 	--sr-mf-base: var(--wp--preset--color--base, Canvas);
 	--sr-mf-panel: var(--wp--preset--color--secondary-bg, Canvas);
 	--sr-mf-control: var(--wp--preset--color--tertiary-bg, Canvas);
@@ -101,8 +102,8 @@
 	stroke-linejoin: round;
 	vector-effect: non-scaling-stroke;
 }
-.sr-magnetic__field { stroke-width: 1.25; opacity: .8; }
-.sr-magnetic__arrows { stroke-width: 1.6; }
+.sr-magnetic__field { stroke-width: 1.4; opacity: .94; }
+.sr-magnetic__arrows { stroke-width: 1.9; }
 .sr-magnetic__shadow { fill: #111820; opacity: .32; }
 .sr-magnetic__pole {
 	fill: #fff;
@@ -156,8 +157,8 @@
 	gap: 0 .4rem;
 	font-size: .875rem;
 }
-.sr-magnetic__sliders output { font-family: var(--sr-mf-mono); font-variant-numeric: tabular-nums; }
-.sr-magnetic__sliders input { grid-column: 1 / -1; inline-size: 100%; min-block-size: 36px; margin: 0; }
+.sr-magnetic__sliders label > span { white-space: nowrap; font-family: var(--sr-mf-mono); font-variant-numeric: tabular-nums; }
+.sr-magnetic__sliders input { grid-column: 1 / -1; inline-size: 100%; min-block-size: 44px; margin: 0; }
 .sr-magnetic fieldset { min-inline-size: 0; margin: 0; padding: .3rem 0; border: 0; }
 .sr-magnetic__toggles legend { font-size: .78rem; color: var(--sr-mf-muted); padding: 0; }
 .sr-magnetic__toggles label {
@@ -185,10 +186,100 @@
 	white-space: nowrap;
 }
 
-@container sr-magnetic (max-width: 690px) {
+@container sr-magnetic (max-width: 780px) {
 	.sr-magnetic__bench { grid-template-columns: minmax(0, 1fr); }
-	.sr-magnetic__sliders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.sr-magnetic__readout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.sr-magnetic__sliders { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+	.sr-magnetic__readout { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 	.sr-magnetic__readout > :is(:first-child, :last-child) { grid-column: auto; }
-	.sr-magnetic__position fieldset { grid-template-columns: repeat(2, minmax(0, 8rem)); }
+	.sr-magnetic__position fieldset { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.sr-magnetic__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .35rem;
+	padding: var(--sr-mf-gap) var(--sr-mf-pad);
+	border-block-end: 1px solid var(--sr-mf-border);
+}
+.sr-magnetic__tabs [aria-selected="true"] {
+	background: var(--wp--preset--color--primary, var(--sr-mf-ink));
+	color: var(--wp--preset--color--primary-text, var(--sr-mf-base));
+	box-shadow: inset 0 -3px currentColor;
+}
+.sr-magnetic__tabs button { font-size: .86rem; }
+.sr-magnetic-m2__actions { display: flex; flex-wrap: wrap; gap: .35rem; }
+.sr-magnetic-m2__actions button { font-size: .86rem; }
+.sr-magnetic-m2__select { display: grid; gap: .3rem; font-size: .875rem; }
+.sr-magnetic-m2__select select {
+	width: 100%;
+	min-block-size: 44px;
+	border: 1px solid var(--sr-mf-border);
+	border-radius: var(--sr-mf-radius);
+	background: var(--sr-mf-control);
+	color: var(--sr-mf-ink);
+	font: inherit;
+}
+.sr-magnetic-m2__adjust { border-block-start: 1px solid var(--sr-mf-border); }
+.sr-magnetic [data-m2-drag] { touch-action: none; cursor: grab; }
+.sr-magnetic [data-m2-stage].is-dragging [data-m2-drag] { cursor: grabbing; }
+.sr-magnetic-m2__label { fill: var(--sr-mf-ink); text-anchor: middle; font: 700 24px var(--sr-mf-mono); }
+.sr-magnetic-m2__indicator,
+.sr-magnetic-m2__gradient,
+.sr-magnetic-m2__leader {
+	fill: none;
+	stroke-width: 4;
+	stroke-linecap: round;
+	pointer-events: none;
+}
+.sr-magnetic-m2__indicator { stroke: var(--sr-mf-gold); }
+.sr-magnetic-m2__gradient { stroke: var(--sr-mf-field); stroke-dasharray: 9 6; }
+.sr-magnetic-m2__leader { stroke: var(--sr-mf-muted); stroke-width: 2; }
+.sr-magnetic-m2__domain { fill: var(--sr-mf-control); stroke: var(--sr-mf-border); stroke-width: 2; }
+.sr-magnetic [data-mf-panel]:focus-visible { outline-offset: -3px; }
+
+@container sr-magnetic (min-width: 781px) {
+	.sr-magnetic [data-mf-panel="domains"] .sr-magnetic__readout > :last-child,
+	.sr-magnetic [data-mf-panel="materials"] .sr-magnetic__readout > :last-child { grid-column: auto; }
+}
+@container sr-magnetic (max-width: 780px) {
+	.sr-magnetic [data-mf-panel="domains"] .sr-magnetic__readout > :last-child,
+	.sr-magnetic [data-mf-panel="materials"] .sr-magnetic__readout > :last-child { grid-column: 1 / -1; }
+}
+
+.sr-magnetic [data-mf-panel="domains"] .sr-magnetic__stage {
+	max-inline-size: 44rem;
+	margin-inline: auto;
+}
+.sr-magnetic__loop {
+	margin: var(--sr-mf-gap) 0 0;
+	padding: var(--sr-mf-gap);
+	border: 1px solid var(--sr-mf-border);
+	border-radius: var(--sr-mf-radius);
+	text-align: center;
+	background: var(--sr-mf-panel);
+}
+.sr-magnetic__loop figcaption { font-size: .92rem; font-weight: 600; }
+.sr-magnetic__loop svg { display: block; width: 100%; max-width: 29rem; margin: .25rem auto; }
+.sr-magnetic__loop text { fill: var(--sr-mf-ink); font: 600 15px var(--sr-mf-mono); }
+.sr-magnetic__loop .sr-magnetic__axes { opacity: .65; stroke-dasharray: none; }
+.sr-magnetic__loop polyline { stroke: var(--sr-mf-field); stroke-width: 2.5; stroke-linejoin: round; }
+.sr-magnetic__loop circle { fill: var(--sr-mf-gold); stroke: var(--sr-mf-ink); }
+.sr-magnetic__loop .sr-magnetic__hint { min-height: 3em; }
+.sr-magnetic__tabs button { flex: 1 1 0; line-height: 1.25; }
+.sr-magnetic__sliders label { overflow-wrap: anywhere; }
+.sr-magnetic__readout dt { overflow-wrap: anywhere; }
+.sr-magnetic .sr-magnetic__notes summary { padding-block: .25rem; }
+.sr-magnetic [data-m2-indicators] { pointer-events: none; }
+@container sr-magnetic (max-width: 540px) {
+	.sr-magnetic__header { padding: var(--sr-mf-gap); }
+	.sr-magnetic__header > div { flex: 1 1 8rem; }
+	.sr-magnetic__header h2 { font-size: 1.06rem; }
+	.sr-magnetic__bench, .sr-magnetic__tabs { padding: var(--sr-mf-gap); }
+	.sr-magnetic__tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.sr-magnetic__tabs button { padding-inline: .2rem; overflow-wrap: anywhere; }
+	.sr-magnetic__sliders { grid-template-columns: minmax(0, 1fr); }
+	.sr-magnetic__loop text { font-size: 17px; }
+	.sr-magnetic__readout > div { padding: .4rem; }
+	.sr-magnetic__readout dd { font-size: .85rem; }
+	.sr-magnetic__position input { min-width: 0; }
 }

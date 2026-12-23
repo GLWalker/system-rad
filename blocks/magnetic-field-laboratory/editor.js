@@ -7,7 +7,7 @@
 				'div',
 				blockEditor.useBlockProps(),
 				element.createElement( 'strong', null, i18n.__( 'Magnetic Field Laboratory', 'system-rad' ) ),
-				element.createElement( 'p', null, i18n.__( 'Preview this page to map a bar magnet’s field with the Field Explorer.', 'system-rad' ) )
+				element.createElement( 'p', null, i18n.__( 'Preview this page to explore magnetic fields, forces, domains and material response.', 'system-rad' ) )
 			);
 		},
 		save: function () {

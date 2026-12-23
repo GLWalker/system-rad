@@ -1,11 +1,11 @@
 {
 	"apiVersion": 3,
 	"name": "system-rad/magnetic-field-laboratory",
-	"version": "0.1.0",
+	"version": "0.2.1",
 	"title": "Magnetic Field Laboratory",
 	"category": "widgets",
 	"icon": "performance",
-	"description": "Map the field of a bar magnet with a compass and magnetic probe.",
+	"description": "Explore magnetic fields, interaction, domains and material response.",
 	"textdomain": "system-rad",
 	"supports": { "html": false, "align": ["wide", "full"] },
 	"editorScript": "file:./editor.js",

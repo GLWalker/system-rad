@@ -4,7 +4,7 @@
 2. Upload `system-rad.zip`, install it, and activate System Rad.
 3. Insert the desired System Rad block in the WordPress editor and preview the page.
 
-System Rad includes Matter Playground, Energy Laboratory, the Interactive Periodic Table, and the Discovery of X-Rays film block.
+System Rad includes Matter Playground, Energy Laboratory, the Interactive Periodic Table, the Magnetic Field Laboratory, the Electromagnetic Induction Laboratory, and the Discovery of X-Rays film block.
 
 ## Configure Discovery of X-Rays
 

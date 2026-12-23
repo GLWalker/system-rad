@@ -2,8 +2,8 @@
 
 ## Local project references
 
-- [WSFive Codex Master Handoff](docs/WSFive-CODEX-MASTER-HANDOFF.md) records the current engineering baseline, locked architecture, accepted milestones, and scientific foundations. Read it in full when resuming WSFive work. Its current-state section takes precedence over the historical appendices. Verify the baseline against the live source and confirm authorization for new milestones.
-- [Magnetism lab visual references](docs/magnetism-lab/) contains the eight Gemini mockups and their companion design rationale PDF. Use them for apparatus and layout reference. Derive experiment scope from the current handoff and scientific behavior from validated models.
+- The local **WSFive Codex Master Handoff** in the plugin’s private documentation records the current engineering baseline, locked architecture, accepted milestones, and scientific foundations. Read it in full when resuming WSFive work. Its current-state section takes precedence over the historical appendices. Verify the baseline against the live source and confirm authorization for new milestones.
+- The local **Magnetism lab visual references** collection contains the eight Gemini mockups and their companion design rationale PDF. Use them for apparatus and layout reference. Derive experiment scope from the current handoff and scientific behavior from validated models.
 - Keep the handoff, mockups, and design rationale local. Exclude them from the Git staging checkout and installable ZIP.
 
 ## Approved Module Preservation

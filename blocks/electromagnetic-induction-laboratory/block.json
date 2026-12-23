@@ -1,0 +1,15 @@
+{
+	"apiVersion": 3,
+	"name": "system-rad/electromagnetic-induction-laboratory",
+	"version": "0.1.0",
+	"title": "Electromagnetic Induction Laboratory",
+	"category": "widgets",
+	"icon": "performance",
+	"description": "Investigate steady currents in a straight wire and a solenoid.",
+	"textdomain": "system-rad",
+	"supports": { "html": false, "align": ["wide", "full"] },
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js",
+	"viewStyle": "file:./view.css"
+}

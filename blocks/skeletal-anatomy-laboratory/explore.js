@@ -1,0 +1,350 @@
+import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js'
+
+import {practice} from './practice.js'
+const cache=new Map()
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
+const title=s=>s[0].toUpperCase()+s.slice(1)
+const views=['dorsal','palmar','radial','ulnar']
+const controls=(items,name)=>items.map(k=>'<button data-'+name+'="'+k+'" aria-pressed="false">'+title(k)+'</button>').join('')
+const ui='<div class="bar"><div><p class="over">Skeletal anatomy &nbsp; / &nbsp; Explore</p><h2 class="lab-title">Hand &amp; wrist</h2></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-close>Close</button><button data-jump>Find bone</button></div></div>'+
+'<div class="layout"><div class="work"><div class="strip"><div class="set" role="group" aria-label="Reference view">'+controls(views,'view')+'</div><button data-reset>Reset</button></div>'+
+'<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><button data-toggle>Isolate bone</button></div>'+
+'<div class="fallback" hidden><p>Static reference only. Use the directory for bone information.</p><button data-retry>Retry 3D</button> <button data-static>Static directory</button></div>'+
+'<div class="tools" role="group" aria-label="Camera controls"><button data-mode="rotate" aria-pressed="true">Rotate</button><button data-mode="pan" aria-pressed="false">Pan</button>'+
+['Left','Up','Down','Right'].map((x,i)=>'<button data-step="'+x+'" aria-label="Rotate '+x+'" title="Rotate '+x+'">'+'←↑↓→'[i]+'</button>').join('')+
+'<button data-zoom="-1" aria-label="Zoom out">−</button><button data-zoom="1" aria-label="Zoom in">+</button><button data-fit>Fit view</button></div>'+
+'<p class="guide quiet">Drag to rotate · Pinch or scroll to zoom · Shift + drag to pan · Tap a bone to inspect</p></div>'+
+'<aside class="teaching"><div class="info"><p class="over">Bone inspector</p><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p><button class="action" data-isolate disabled>Isolate bone</button></div>'+
+'<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count"></small><div class="bones"></div></div></aside>'+
+'<aside class="practice" hidden><div class="info"><p class="over scope"></p><div class="set"><button data-form="locate">Locate</button><button data-form="name">Name it</button></div>'+
+'<div class="task" hidden><h2 class="prompt" tabindex="-1"></h2><p class="method quiet"></p><div class="choices"></div></div>'+
+'<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Assisted retry</button></div>'+
+'<p class="note"></p><div class="commit"><button class="action" data-commit disabled>Submit answer</button><button data-skip>Skip item</button></div>'+
+'<button data-reading>Study by text</button></div></aside></div>'+
+'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model info &amp; anatomy data sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for private exploration. View changes move the camera only. No clinical projections, validated landmark points or surface boundaries. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied.</p><p class="credit"></p></details>'
+
+function check(data,side){
+ if(data.version!==1||data.side!==side||data.items.length!==29)throw Error('Invalid side')
+ const ids=new Set(),loc=new Set(),hash=data.items[0].sha
+ for(const i of data.items){
+  if(!i.id||ids.has(i.id)||i.sha!==hash||i.revision!=='trial.1'||loc.has(i.node)||!Number.isInteger(i.node)||i.node<0||i.node>=29||i.primitive!==0)throw Error('Invalid binding')
+  ids.add(i.id);loc.add(i.node)
+ }
+}
+export function mount(root,onClose,records){
+ root.innerHTML=ui
+ const $=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)]
+ const canvas=$('canvas'),image=$('img'),box=$('.stage'),search=$('input'),live=$('.status')
+ const stop=new AbortController(),pointers=new Map()
+ let generation=0,loadHandle,disposed=false,gpu,data,meshes,cam,saved,selected=null,side='right',view='dorsal',mode='rotate',pending=false,flat=false,lost=false
+ let timing={};let dirty=0,token=null,matrix=null,renderCount=0,colors,tapping=false,origin,listenCount=0
+ const listen=(el,type,fn,opts={})=>{el.addEventListener(type,fn,{...opts,signal:stop.signal});listenCount++}
+ let actionEpoch=0
+ const exercise=practice(root,()=>({data,side,meshes,matrix,cam,canvas,gpu,view,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed}),
+  (next,active)=>{
+   release();saved=null;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
+   if(active){$('.bones').replaceChildren();$('.info h2').textContent='';$('.info ul').replaceChildren();$('.limit').textContent='';$('.meta').textContent='';$('.selection strong').textContent='';$('.selection').hidden=true}
+   else{directory();inspector()}
+   cam=fit();paint()
+  },id=>{selected=id;paint()},msg=>{live.textContent=msg},records)
+ const press=(key,x)=>all('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(x===b.dataset[key])))
+ const current=()=>data?.items.find(i=>i.id===selected)
+ function palette(){
+  const get=k=>{
+   const swatch=document.createElement('span')
+   swatch.style.color='var('+k+')';root.append(swatch)
+   const css=getComputedStyle(swatch).color;swatch.remove()
+   const t=document.createElement('canvas').getContext('2d');t.fillStyle=css;t.fillRect(0,0,1,1)
+   return [...t.getImageData(0,0,1,1).data.slice(0,3)].map(x=>x/255)
+  }
+  const base=get('--bg'),ink=get('--ink')
+  colors={base,light:base.map((v,i)=>v*.88+ink[i]*.12),accent:get('--aqua')}
+  redraw()
+ }
+ function axes(){
+  if(!cam)return
+  const a=data.axes
+  const options=[['Radial','Ulnar',a.radial],['Distal','Proximal',a.distal],['Palmar','Dorsal',a.palmar]]
+  const describe=v=>{
+   const [pair,s]=options.map(o=>[o,dot(v,[o[2][0],o[2][2],-o[2][1]])]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))[0]
+   return (Math.abs(s)<.99?'≈ ':'')+pair[s>0?0:1]
+  }
+  $('.orient').textContent='↑ '+describe(cam.up)+'  ·  → '+describe(cam.r)
+  $('.badge').textContent=title(side)+' · '+(cam.rotated?'Oblique':title(view))+(saved?' · Isolated':'')
+  press('view',cam.rotated?null:view)
+ }
+ function paint(){
+  cancelAnimationFrame(dirty);dirty=0
+  if(disposed||!gpu||!cam||flat||lost||pending)return
+  matrix=gpu.draw(cam,selected,!!saved,colors);renderCount++;axes();exercise.refresh()
+ }
+ function redraw(){if(!dirty&&!disposed)dirty=requestAnimationFrame(paint)}
+ function visible(){return saved?meshes.filter(m=>m.id===selected):meshes}
+ function fit(){return preset(data,visible(),view)}
+ let plateRequest,plateURL
+ function clearPlate(){
+  plateRequest?.abort()
+  if(plateURL)URL.revokeObjectURL(plateURL)
+  plateURL=null
+ }
+ async function still(){
+  clearPlate()
+  plateRequest=new AbortController()
+  const {signal}=plateRequest
+  image.removeAttribute('src')
+  image.alt=title(side)+' hand and wrist · '+view+' static reference'
+  $('.badge').textContent=title(side)+' · '+title(view)+' · Static';$('.orient').textContent=''
+  press('view',view)
+  try{
+   const response=await records.get('plate/'+side+'/'+view,signal)
+   const blob=await response.blob()
+   if(signal.aborted||disposed)return
+   if(blob.type!=='image/png')throw Error('Unavailable plate')
+   plateURL=URL.createObjectURL(blob);image.src=plateURL
+  }catch{if(!signal.aborted)live.textContent='Static image unavailable. Use the directory or retry.'}
+ }
+ function fallback(reason){
+  if(exercise.active){exercise.leave();selected=null;changeMode('rotate');directory()}
+  $('[data-practice]').disabled=true;flat=true;saved=null;canvas.hidden=true;image.hidden=false
+  $('.fallback').hidden=false;$('.tools').hidden=$('.guide').hidden=true
+  still();inspector();live.textContent=reason
+ }
+ function inspector(){
+  const item=current(),list=$('.info ul')
+  $('.selection').hidden=!item||flat
+  $('.selection strong').textContent=item?.label||''
+  $('[data-toggle]').textContent=saved?'Restore assembly':'Isolate bone'
+  list.replaceChildren()
+  $('.info h2').textContent=item?item.label:'Select a bone'
+  $('.meta').textContent=title(side)+' · '+(item?item.region+' / '+item.group:'Hand & wrist')
+  for(const x of item?.related||[]){
+   const li=document.createElement('li');li.textContent=title(x.label)+' · '+(x.type==='joint'?'bony context only':'unverified '+x.type);list.append(li)
+  }
+  list.hidden=!list.childElementCount
+  $('.limit').textContent=item?((item.cropped?'Distal 30% only. ':'')+(item.other?'Counterpart · '+(side==='right'?'Left':'Right')+' '+item.label.toLowerCase()+'. ':'')+(flat?'Directory selection only.':'Bone-level selection only.')):'Use the directory to inspect hidden structures. Each side includes 27 hand bones and two distal forearm segments.'
+  const iso=$('[data-isolate]');iso.disabled=!item||pending;iso.hidden=flat;iso.textContent=saved?'Restore assembly':'Isolate bone'
+  all('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===selected)))
+ }
+ function directory(){
+  let count=0
+  const list=$('.bones');list.replaceChildren()
+  for(const group of ['Carpals','Metacarpals','Phalanges','Forearm']){
+   const rows=data?.items.filter(i=>i.group===group&&(i.label+' '+group).toLowerCase().includes(search.value.trim().toLowerCase()))||[]
+   if(!rows.length)continue
+   const h=document.createElement('h3');h.textContent=group;list.append(h)
+   for(const i of rows){
+    const b=document.createElement('button')
+    b.textContent=i.label;b.dataset.id=i.id;b.setAttribute('aria-pressed',String(i.id===selected));list.append(b);count++
+   }
+  }
+  $('.count').textContent=count+' of '+(data?.items.length||0)+' bones'
+ }
+ function select(id,viaList=false){
+  if(pending||!data)return
+  if(id&&!data.items.some(x=>x.id===id))return
+  selected=id
+  if(saved){
+   if(!id)restore()
+   else if(viaList)cam=fit()
+  }
+  inspector();redraw()
+  if(!viaList){
+   const active=$('.bones [aria-pressed=true]')
+   if(active)active.parentNode.scrollTop=active.offsetTop-active.parentNode.offsetTop-40
+  }
+  live.textContent=id?title(side)+' '+current().label+(saved?' isolated':' selected'):'Selection cleared'
+ }
+ function restore(){
+  if(saved){cam=saved;view=cam.view;saved=null}
+ }
+ function reference(next,reset=false){
+  if(pending||!data)return
+  if(reset){release();saved=null;selected=null;search.value='';directory();changeMode('rotate')}
+  view=next
+  if(flat)still();else cam=fit()
+  inspector();redraw()
+  live.textContent=title(side)+' · '+title(view)+(reset?' · Full assembly, selection cleared':' view')
+ }
+ function release(){
+  for(const key of pointers.keys())if(canvas.hasPointerCapture(key))canvas.releasePointerCapture(key)
+  pointers.clear();tapping=false
+ }
+ function drop(){
+  if(token){
+   const entry=cache.get(token)
+   if(entry&&!--entry.refs)cache.delete(token)
+   token=null
+  }
+  meshes=null
+ }
+ async function load(next){
+  const start=performance.now();let decodeMS=0
+  if(exercise.active){exercise.leave();selected=null;saved=null;view='dorsal';changeMode('rotate');inspector()}
+  $('[data-practice]').disabled=true
+  const seq=++generation,old=current(),wasSolo=!!saved
+  loadHandle?.abort();loadHandle=new AbortController()
+  const signal=loadHandle.signal
+  clearPlate();image.removeAttribute('src');pending=true;release();live.textContent='Loading '+next+' hand…';$('.work').setAttribute('aria-busy','true')
+  $('.bones').inert=true
+  let snapshot,entry,hash
+  try{
+   snapshot=await (await records.get('catalog/'+next,signal)).json()
+   check(snapshot,next);hash=snapshot.items[0].sha
+   if(disposed||seq!==generation)return
+   entry=cache.get(hash)
+   if(!entry){
+    const bytes=await (await records.get('geometry/'+next,signal)).arrayBuffer()
+    // PHP always verifies the container and streams. Repeat on secure origins.
+    if(globalThis.crypto?.subtle&&hash!==await sha(bytes))throw Error('Integrity failure')
+    const decodeStart=performance.now(),value=await decode(bytes,snapshot)
+    decodeMS=performance.now()-decodeStart
+    if(disposed||seq!==generation)return
+    entry=cache.get(hash)||{value,refs:0}
+   }
+   if(entry.value.some((v,i)=>v.id!==snapshot.items[i].id))throw Error('Unknown binding')
+  }catch(e){
+   if(disposed||seq!==generation)return
+   entry=null
+   if(!snapshot||!hash)snapshot=null
+  }
+  if(disposed||seq!==generation)return
+  pending=false;$('.work').setAttribute('aria-busy','false');$('.bones').inert=false
+  const same=side===next
+  drop();side=next;data=snapshot;press('side',side)
+  const desired=same?old?.id:old?.other
+  selected=data?.items.find(i=>i.id===desired&&(same||i.other===old.id))?.id||null
+  saved=null;search.value='';directory();inspector()
+  if(data){
+   const credit=$('.credit')
+   credit.replaceChildren(document.createTextNode(data.credit+' '))
+   for(let [name,href] of [['Publisher notice',data.notice],['License',data.terms]]){
+    const a=document.createElement('a');a.href=href;a.textContent=name;a.rel='noreferrer';credit.append(a,' ')
+   }
+  }
+  if(!entry){gpu?.dispose();gpu=null;fallback('Unable to verify the interactive model. Showing the static reference.');return}
+  token=hash;entry.refs++;cache.set(hash,entry);meshes=entry.value
+  try{
+   if(lost)throw Error('Context unavailable')
+   gpu??=renderer(canvas);gpu.bind(meshes)
+   image.hidden=true;canvas.hidden=false;flat=false
+   $('.fallback').hidden=true;$('.tools').hidden=$('.guide').hidden=false
+   cam=fit()
+   if(wasSolo&&selected){saved=cam;cam=fit()}
+   paint();inspector();$('[data-practice]').disabled=false
+   timing={decodeMS,loadMS:performance.now()-start}
+   live.textContent=title(side)+' · '+(selected?current().label+(saved?' isolated':' selected'):old?'No counterpart available. Selection cleared.':'29 bones ready')
+  }catch{gpu?.dispose();gpu=null;fallback('3D rendering is unavailable. Static reference active.')}
+ }
+ function changeMode(next){
+  mode=next;press('mode',mode)
+  for(const b of all('[data-step]')){b.title=title(mode)+' '+b.dataset.step;b.setAttribute('aria-label',b.title)}
+ }
+ function move(x,y,pan){
+  if(!cam||pending||flat)return
+  if(pan){
+   cam.pan[0]=clamp(cam.pan[0]+x,-.85,.85)
+   cam.pan[1]=clamp(cam.pan[1]-y,-.85,.85)
+  }else orbit(cam,x,-y)
+  redraw()
+ }
+ function zoom(f){
+  if(!cam||pending||flat)return
+  cam.zoom=clamp(cam.zoom*f,.55,8);redraw()
+ }
+ function step(k,pan){
+  let [x,y]={Left:[-1,0],Right:[1,0],Up:[0,-1],Down:[0,1]}[k]
+  move(x*.19,y*.19,pan)
+ }
+ listen(search,'input',directory)
+ listen(root,'pointerdown',()=>{actionEpoch=exercise.epoch})
+ listen(root,'click',e=>{
+  const b=e.target.closest('button');if(!b)return
+  const k=b.dataset
+  if('close' in k){dispose();onClose();return}
+  if(k.side){load(k.side);return}
+  if(pending)return
+  if(e.detail&&actionEpoch!==exercise.epoch)return
+  if(exercise.active&&('commit' in k||'option' in k))paint()
+  if(exercise.click(b))return
+  if('jump' in k){search.focus();search.scrollIntoView({block:'center'});return}
+  if(k.id){
+   select(k.id,true)
+   if(root.clientWidth<870&&e.detail>0)box.scrollIntoView({block:'center'})
+  }
+  if(k.view){if(data)reference(k.view);else{view=k.view;still()}}
+  if('reset' in k){if(data)reference('dorsal',true);else load(side)}
+  if('static' in k&&flat){records.open('still/'+side+'/'+view);return}
+  if('retry' in k){if(lost){location.reload()}else load(side)}
+  if(k.mode)changeMode(k.mode)
+  if(k.step)step(k.step,mode==='pan')
+  if(k.zoom)zoom(Math.pow(1.25,Number(k.zoom)))
+  if('fit' in k&&cam&&!flat){cam=frameBounds(visible(),cam);redraw()}
+  if(('isolate' in k||'toggle' in k)&&selected&&!flat){
+   if(saved)restore();else{saved=cam;cam=fit()}
+   inspector();redraw();if(root.clientWidth<870)box.scrollIntoView({block:'center'});live.textContent=saved?current().label+' isolated':'Assembly restored'
+  }
+ })
+ listen(root,'keydown',e=>{
+  if(exercise.key(e)){e.preventDefault();return}
+  if(e.key==='Escape'){release();if(saved){restore();inspector();redraw();live.textContent='Assembly restored'}return}
+  if(e.target.dataset.id||e.target===search){
+   const buttons=all('[data-id]'),i=buttons.indexOf(e.target)
+   if(['ArrowDown','ArrowUp'].includes(e.key)&&buttons.length){
+    e.preventDefault();buttons[clamp(i+(e.key==='ArrowUp'?-1:1),0,buttons.length-1)].focus()
+   }
+  }else if(e.target===canvas){
+   if(e.key.startsWith('Arrow'))step(e.key.slice(5),e.shiftKey||mode==='pan')
+   else if(['+','=','-'].includes(e.key))zoom(e.key==='-'?.8:1.25)
+   else if(e.key==='Home')reference('dorsal',true)
+   else return
+   e.preventDefault()
+  }
+ })
+ listen(canvas,'wheel',e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();zoom(Math.exp(clamp(-e.deltaY*.002,-.3,.3)))},{passive:false})
+ listen(canvas,'pointerdown',e=>{
+  if(pending||e.button!==0||pointers.size>=2)return
+  canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);origin=[e.clientX,e.clientY];tapping=pointers.size===1
+ })
+ listen(canvas,'pointermove',e=>{
+  const p=pointers.get(e.pointerId);if(!p)return
+  const x=e.clientX,y=e.clientY
+  if(tapping&&Math.hypot(x-origin[0],y-origin[1])<5)return
+  tapping=false
+  const other=[...pointers.values()].find(q=>q!==p)
+  if(other){
+   const dist=(x,y)=>Math.max(2,Math.hypot(x-other[0],y-other[1]))
+   zoom(dist(x,y)/dist(...p))
+  }
+  const dx=(x-p[0])/canvas.clientWidth,dy=(y-p[1])/canvas.clientHeight
+  if(other||mode==='pan'||e.shiftKey)move(dx*(other?1:2),dy*(other?1:2),true)
+  else move(dx*4,dy*4,false)
+  pointers.set(e.pointerId,[x,y])
+ })
+ listen(canvas,'pointerup',e=>{
+  if(!pointers.delete(e.pointerId))return
+  if(tapping&&!lost&&!pending&&gpu&&Math.hypot(e.clientX-origin[0],e.clientY-origin[1])<5){
+   paint();if(exercise.active)exercise.pick(e.clientX,e.clientY);else select(gpu.hit(e.clientX,e.clientY))
+  }
+  tapping=false
+ })
+ listen(canvas,'pointercancel',release)
+ listen(canvas,'lostpointercapture',e=>{if(pointers.has(e.pointerId))release()})
+ listen(canvas,'webglcontextlost',e=>{
+  e.preventDefault();lost=true;release();gpu?.dispose();gpu=null
+  if(!pending)fallback('Graphics context lost. Static reference active.')
+ })
+ listen(canvas,'webglcontextrestored',()=>{lost=false;if(!pending)load(side)})
+ listen(image,'error',()=>{if(flat)live.textContent='Static image unavailable. Use the directory or retry.'})
+ const ro=new ResizeObserver(redraw);ro.observe(box)
+ const observer=new MutationObserver(palette)
+ for(const node of [document.body,document.documentElement])observer.observe(node,{attributes:true,attributeFilter:['class','style']})
+ listen(window,'resize',redraw)
+ function dispose(){
+  if(disposed)return
+  clearPlate();exercise.leave();disposed=true;pending=false;generation++;loadHandle?.abort();stop.abort();listenCount=0;ro.disconnect();observer.disconnect()
+  cancelAnimationFrame(dirty);dirty=0;release();drop();gpu?.dispose();gpu=null;data=null;root.replaceChildren()
+ }
+ listen(window,'pagehide',e=>{if(!e.persisted)dispose()})
+ palette();load(side);$('[data-side]').focus({preventScroll:true})
+ return {dispose,rotate:(x,y)=>move(x,y,false),pick:(x,y)=>gpu?.hit(x,y)??null,stats:()=>({timing,side,selected,view,mode,flat,pending,isolated:!!saved,cam,matrix,renderCount,resources:gpu?.stats().resources||0,listenCount,captures:pointers.size,cache:cache.size,observers:disposed?0:2,dirty:!!dirty})}
+}

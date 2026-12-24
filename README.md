@@ -14,6 +14,21 @@ Use the local `import/` directory for incoming code and task briefs. Run source 
 
 When System Rad uses a source, record it here under the relevant module or asset. Include what it informed or supplied, a direct link when public, and applicable attribution or reuse terms. Identify private instructional references by title and role while keeping the source files private.
 
+### Anatomical Core
+
+The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions. The Skeletal Anatomy Laboratory is off by default. No anatomical dataset is distributed.
+
+The private Hand & Wrist Explorer and M4 practice specification supply the fixed-pose viewer, target attachment rules and unscored Locate and Name it exercises. The integration directive limits access to owner review. In a local or development installation, configure these constants outside the plugin before WordPress loads.
+
+- Set `SYSTEM_RAD_ANATOMY_OWNER` to the integer ID of the reviewer with `manage_options` and `edit_pages`.
+- Set `SYSTEM_RAD_ANATOMY_DIR` to the canonical private runtime directory outside all web roots and `SYSTEM_RAD_ANATOMY_MANIFEST` to the approved SHA-256 digest of its manifest.
+- Set `SYSTEM_RAD_ANATOMY_ENABLED` to boolean `true`. Sign in as the reviewer, insert **Skeletal Anatomy Laboratory** on a draft or private Page and preview it. Set the flag to `false` to disable registration and delivery while retaining the private files.
+
+- [BodyParts3D representation guide](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html) informed source identity, containment and member provenance. [Publisher terms](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) govern the evaluated source. BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+- [DICOM patient coordinates](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html) and [glTF 2.0 coordinate system and units](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units) informed the coordinate conventions. These standards are reference material only.
+- [Z-Anatomy license pointer](https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97/License.txt) informed the provenance review. Object rights remain unresolved. No Z-Anatomy assets are included.
+- The private Skeletal Anatomy Laboratory Technical Foundation, Anatomical Source Acquisition and Geometry Evaluation, and WSFive Anatomical Core directive define the evaluation scope, evidence requirements and review rules.
+
 ### Magnetic Field Laboratory — Field Explorer
 
 - The *RAD145 Magnetism and Electromagnetism Journal Study Edition*, the published chapter export and the instructor’s Magnetism and Electromagnetism lectures informed terminology and the instructional scope. HQ-013-A informed the plugin and theme integration boundaries. The supplied Gemini *Electromagnetic Laboratories Visual Concepts* package informed the bench, compass, probe and console composition. The block uses original vector artwork and code.

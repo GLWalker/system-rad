@@ -1,0 +1,47 @@
+<?php
+/** Noninteractive fallback. Served only after the authenticated POST checks. */
+defined( 'ABSPATH' ) || exit;
+?>
+<!doctype html>
+<html <?php language_attributes(); ?>>
+<head>
+	<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+	<title><?php esc_html_e( 'Hand & wrist · Static reference', 'system-rad' ); ?></title>
+	<style>
+		body{background:#101d2b;color:#eef6fa;font:1rem/1.55 system-ui;max-width:55rem;margin:auto;padding:1rem}
+		img{max-width:100%;max-height:66vh;display:block;margin:auto}
+		a{color:#9edbea}summary,button{min-height:44px;cursor:pointer}button{font:inherit}
+	</style>
+</head>
+<body>
+<main>
+	<h1><?php echo esc_html( ucfirst( $side ) . ' hand & wrist · ' . $view ); ?></h1>
+	<p><?php esc_html_e( 'Static reference only. Use the directory below. The image does not support selection or practice. Use Back to return.', 'system-rad' ); ?></p>
+	<form method="post">
+		<input type="hidden" name="action" value="<?php echo esc_attr( self::ACTION ); ?>">
+		<?php wp_nonce_field( self::ACTION, '_wpnonce', false ); ?>
+		<?php foreach ( [ 'left', 'right', 'dorsal', 'palmar', 'radial', 'ulnar' ] as $option ) :
+			$resource = in_array( $option, [ 'left', 'right' ], true ) ? "still/$option/$view" : "still/$side/$option";
+			?>
+			<button name="resource" value="<?php echo esc_attr( $resource ); ?>"><?php echo esc_html( ucfirst( $option ) ); ?></button>
+		<?php endforeach; ?>
+	</form>
+	<img alt="<?php echo esc_attr( "$side hand and wrist, $view view" ); ?>" src="data:image/png;base64,<?php echo esc_attr( base64_encode( $plate ) ); ?>">
+	<h2><?php esc_html_e( 'Bone directory', 'system-rad' ); ?></h2>
+	<?php foreach ( $data['items'] as $item ) : ?>
+		<details>
+			<summary><?php echo esc_html( $item['label'] ); ?></summary>
+			<?php echo esc_html( $item['region'] . ' · ' . $item['group'] . ' · Counterpart on the ' . ( 'right' === $side ? 'left' : 'right' ) . '.' ); ?>
+			<?php if ( $item['related'] ) : ?>
+				<?php echo esc_html( 'Context only, no validated targets · ' . implode( ', ', array_column( $item['related'], 'label' ) ) ); ?>
+			<?php endif; ?>
+		</details>
+	<?php endforeach; ?>
+	<p><?php esc_html_e( 'BodyParts3D 4.0 PART-OF · Publisher reports 99% polygon reduction. Radius and ulna show the uncapped distal 30% only. Both sides were supplied. Specimen independence is unknown. Fixed pose, no clinical projections or verified landmarks, surfaces, disc or cartilage.', 'system-rad' ); ?></p>
+	<p><?php echo esc_html( $data['credit'] ); ?>
+		<a href="<?php echo esc_url( $data['notice'] ); ?>" rel="noreferrer">Publisher notice</a>
+		<a href="<?php echo esc_url( $data['terms'] ); ?>" rel="noreferrer">License</a>
+	</p>
+</main>
+</body>
+</html>

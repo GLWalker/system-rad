@@ -1,0 +1,44 @@
+{
+	"schema": 1,
+	"versions": "content terminology geometry transforms annotations",
+	"records": {
+		"concepts": "category label definition lifecycle",
+		"instances": "concept side",
+		"terms": "concept language label kind authority edition citation verification reuse",
+		"relations": "from to type scope evidence review",
+		"rights": "publisher release lineage license uri credit reviewer evidence terminology annotations evaluation distribution",
+		"sources": "rights instance member url retrieved hash evidence presence specimen variant",
+		"frames": "units origin basis",
+		"representations": "revision purpose format frame hash changes",
+		"annotations": "instance parent representation topology frame kind reviewer evidence reuse",
+		"reviews": "target gate purpose revision use basis finding evidence role date decision limitations",
+		"migrations": "legacy action version evidence"
+	},
+	"lists": {
+		"instances": "regions missing",
+		"representations": "bindings",
+		"annotations": "points",
+		"migrations": "successors"
+	},
+	"fields": {
+		"bindings": "instance source object"
+	},
+	"enums": {
+		"concepts.category": "bone landmark surface joint tissue region",
+		"concepts.lifecycle": "active retired",
+		"instances.side": "left right midline",
+		"terms.kind": "preferred synonym",
+		"terms.verification": "verified pending rejected",
+		"terms.reuse": "permitted pending denied",
+		"relations.type": "counterpart adjacent part-of landmark-of surface-of participant joint-surface articulation",
+		"relations.review": "pending verified rejected",
+		"representations.purpose": "master trial",
+		"representations.format": "OBJ GLB",
+		"frames.units": "mm m",
+		"annotations.kind": "point curve patch",
+		"reviews.gate": "technical anatomy rights projection hq",
+		"reviews.decision": "pending approved rejected revoked",
+		"reviews.use": "score select",
+		"migrations.action": "alias split merge retire"
+	}
+}

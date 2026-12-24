@@ -88,10 +88,9 @@
  .sr-hand-wrist .practice .commit{display:flex;align-items:baseline;gap:.5rem}
  .sr-hand-wrist .identifying .tools [data-step]{grid-row:1}
 }
-.sr-hand-wrist .welcome{max-width:44rem;padding:var(--wp--preset--spacing--40,1.5rem);margin:4svh auto;display:grid;gap:1rem}
-.sr-hand-wrist .welcome h2{font-size:clamp(2rem,5cqi,3.6rem)}
-.sr-hand-wrist .welcome form{display:flex;gap:.5rem;flex-wrap:wrap}
-.sr-hand-wrist .welcome .action{justify-self:start}
+.sr-hand-wrist .references{max-width:44rem;padding:var(--wp--preset--spacing--40,1.5rem);margin:4svh auto;display:grid;gap:1rem}
+.sr-hand-wrist .references h2{font-size:clamp(2rem,5cqi,3.6rem)}
+.sr-hand-wrist .references form{display:flex;gap:.5rem;flex-wrap:wrap}
 .sr-hand-wrist nav{margin:.8rem 0}
 .sr-hand-wrist .still{max-width:100%;height:auto}
 .sr-hand-wrist .source a{display:inline}

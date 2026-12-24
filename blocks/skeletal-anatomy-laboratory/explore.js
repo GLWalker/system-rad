@@ -6,7 +6,7 @@ const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
 const views=['dorsal','palmar','radial','ulnar']
 const controls=(items,name)=>items.map(k=>'<button data-'+name+'="'+k+'" aria-pressed="false">'+title(k)+'</button>').join('')
-const ui='<div class="bar"><div><p class="over">Skeletal anatomy &nbsp; / &nbsp; Explore</p><h2 class="lab-title">Hand &amp; wrist</h2></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-close>Close</button><button data-jump>Find bone</button></div></div>'+
+const ui='<div class="bar"><div><p class="over">Skeletal anatomy &nbsp; / &nbsp; Explore</p><h2 class="lab-title">Hand &amp; wrist</h2></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-jump>Find bone</button></div></div>'+
 '<div class="layout"><div class="work"><div class="strip"><div class="set" role="group" aria-label="Reference view">'+controls(views,'view')+'</div><button data-reset>Reset</button></div>'+
 '<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><button data-toggle>Isolate bone</button></div>'+
 '<div class="fallback" hidden><p>Static reference only. Use the directory for bone information.</p><button data-retry>Retry 3D</button> <button data-static>Static directory</button></div>'+
@@ -31,7 +31,7 @@ function check(data,side){
   ids.add(i.id);loc.add(i.node)
  }
 }
-export function mount(root,onClose,records){
+export function mount(root,records){
  root.innerHTML=ui
  const $=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)]
  const canvas=$('canvas'),image=$('img'),box=$('.stage'),search=$('input'),live=$('.status')
@@ -260,7 +260,6 @@ export function mount(root,onClose,records){
  listen(root,'click',e=>{
   const b=e.target.closest('button');if(!b)return
   const k=b.dataset
-  if('close' in k){dispose();onClose();return}
   if(k.side){load(k.side);return}
   if(pending)return
   if(e.detail&&actionEpoch!==exercise.epoch)return
@@ -345,6 +344,6 @@ export function mount(root,onClose,records){
   cancelAnimationFrame(dirty);dirty=0;release();drop();gpu?.dispose();gpu=null;data=null;root.replaceChildren()
  }
  listen(window,'pagehide',e=>{if(!e.persisted)dispose()})
- palette();load(side);$('[data-side]').focus({preventScroll:true})
+ palette();load(side)
  return {dispose,rotate:(x,y)=>move(x,y,false),pick:(x,y)=>gpu?.hit(x,y)??null,stats:()=>({timing,side,selected,view,mode,flat,pending,isolated:!!saved,cam,matrix,renderCount,resources:gpu?.stats().resources||0,listenCount,captures:pointers.size,cache:cache.size,observers:disposed?0:2,dirty:!!dirty})}
 }

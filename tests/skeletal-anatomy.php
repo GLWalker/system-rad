@@ -28,7 +28,9 @@ function renders_lab( string $status ): bool {
 	$GLOBALS['page_status'] = $status;
 	ob_start();
 	require dirname( __DIR__ ) . '/blocks/skeletal-anatomy-laboratory/render.php';
-	return str_contains( ob_get_clean(), 'data-start' );
+	$html = ob_get_clean();
+	return str_contains( $html, 'data-host' ) && str_contains( $html, 'still/right/dorsal' )
+		&& str_contains( $html, 'still/left/dorsal' ) && ! str_contains( $html, 'data-start' );
 }
 
 function expect_result( bool $actual, bool $expected ): void {

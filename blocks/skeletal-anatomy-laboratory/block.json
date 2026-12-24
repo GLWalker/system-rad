@@ -5,7 +5,7 @@
 	"title": "Skeletal Anatomy Laboratory",
 	"category": "widgets",
 	"icon": "universal-access",
-	"description": "Explore the hand and wrist and practice identifying bones in a private local session.",
+	"description": "Explore the hand and wrist and practice identifying bones without scoring.",
 	"textdomain": "system-rad",
 	"supports": { "html": false, "align": ["wide", "full"] },
 	"editorScript": "file:./editor.js",

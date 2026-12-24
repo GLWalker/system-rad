@@ -16,3 +16,11 @@ The film itself is supplied separately. The plugin includes the poster, English 
 - On a new site, transfer the film to that site's Media Library and choose it again if attachment IDs differ. The plugin resolves the attachment URL through WordPress.
 
 Before configuration, the public block displays its poster and credits with a short availability message.
+
+## Skeletal Anatomy Laboratory
+
+Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name it provide unscored practice with 41 technical targets. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
+
+The plugin includes both trial models, sided snapshots, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.

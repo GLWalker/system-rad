@@ -16,13 +16,11 @@ When System Rad uses a source, record it here under the relevant module or asset
 
 ### Anatomical Core
 
-The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions. The Skeletal Anatomy Laboratory is off by default. No anatomical dataset is distributed.
+The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions.
 
-The private Hand & Wrist Explorer and M4 practice specification supply the fixed-pose viewer, target attachment rules and unscored Locate and Name it exercises. The integration directive limits access to owner review. In a local or development installation, configure these constants outside the plugin before WordPress loads.
+Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name it provide unscored practice with 41 technical targets. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
 
-- Set `SYSTEM_RAD_ANATOMY_OWNER` to the integer ID of the reviewer with `manage_options` and `edit_pages`.
-- Set `SYSTEM_RAD_ANATOMY_DIR` to the canonical private runtime directory outside all web roots and `SYSTEM_RAD_ANATOMY_MANIFEST` to the approved SHA-256 digest of its manifest.
-- Set `SYSTEM_RAD_ANATOMY_ENABLED` to boolean `true`. Sign in as the reviewer, insert **Skeletal Anatomy Laboratory** on a draft or private Page and preview it. Set the flag to `false` to disable registration and delivery while retaining the private files.
+The plugin includes both trial models, sided snapshots, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
 
 - [BodyParts3D representation guide](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html) informed source identity, containment and member provenance. [Publisher terms](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) govern the evaluated source. BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 - [DICOM patient coordinates](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html) and [glTF 2.0 coordinate system and units](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units) informed the coordinate conventions. These standards are reference material only.

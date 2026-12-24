@@ -19,7 +19,7 @@ function bind( block ) {
 				method: 'POST', mode: 'same-origin', credentials: 'same-origin',
 				redirect: 'error', cache: 'no-store', signal, body
 			} );
-			if ( ! response.ok ) throw Error( 'Private resource unavailable' );
+			if ( ! response.ok ) throw Error( 'Teaching resource unavailable' );
 			return response;
 		},
 		open( resource ) {

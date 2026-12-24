@@ -1,0 +1,11 @@
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+
+BodyParts3D 4.0 PART-OF. The publisher reports 99% polygon reduction.
+WSFive adapted the supplied left and right bones to fixed-pose glTF with
+float32 positions and display normals, omitting original materials.
+The radius and ulna retain the uncapped distal 30% along native Z.
+Reference views are rendered from the trial geometry. Practice markers
+are technical teaching aids. Independent anatomical qualification is pending.

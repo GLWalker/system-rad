@@ -6,45 +6,40 @@ namespace SystemRad\Anatomy;
 
 defined( 'ABSPATH' ) || exit;
 
-/** Read-only, local trial adapter. No caller-provided filenames or master fallback. */
+/** Digest-pinned teaching derivatives exported from the validated M2 catalog. */
 final class HandWrist {
-	private string $root;
-	private array $manifest;
+	private const FILES = [
+		'left-dorsal.png' => 'bfc7ec6e05795d7ac16c73c96010355a258201e0ad3b63dd51d3ff756cd8ab60',
+		'left-palmar.png' => 'b00d35769411602560d165ab2938bd956d6958f445af4cd4c36807992c368d1d',
+		'left-radial.png' => '44571c016f04131f26c0e9a340f95a91426165fa28274b1fd298c86bc710ec6a',
+		'left-ulnar.png' => 'b1f867897f9a91051ecba1bf1fa21727d34c6f013619df25735b1afd7e276df9',
+		'left.glb' => '7a59ca53ef81afef12bcf63830f29b1d1b780cd26eb31f3dbb8108c79aa1fced',
+		'left.json' => '3401d8e25f6b036f8907756b0ad7393e6075743c33d0deb1a91f6f545fd0a3ef',
+		'pairs.json' => '7ff9c9d0d40afce795d646851050a4adec39062258b33fed979f342ed9fce9a7',
+		'right-dorsal.png' => '4ea393d45a816d6de4ebddc8c2b9be7d3839f8e49a269296db4f432d17cac80f',
+		'right-palmar.png' => 'aacada7e2572fa71da70b0e69cf19f16a63a045ffa03cc91a8646da0e2ee8cb7',
+		'right-radial.png' => 'add0e2e1bfc07fe396c52bd18c3d0d8c4961d1acf22eae0f7fed38fb07d6c269',
+		'right-ulnar.png' => 'e76b73b3464fc6dcb583eb2c520a8c6a122acf1614fbaa3844762f1f2bb966db',
+		'right.glb' => 'ee9f530812c4d30df80158b31da25272116ab43ad644a1e2e004999202edf79b',
+		'right.json' => '397bb0a85ec3ba4b81e9fcb666d1867a6cff3997d6edc5e0892fbac1e3bd7f8e',
+	];
 
 	public static function valid_request( string $key ): bool {
 		return 1 === preg_match( '~\A(?:(?:catalog|practice|geometry)/(?:right|left)|(?:plate|still)/(?:right|left)/(?:dorsal|palmar|radial|ulnar))\z~D', $key );
 	}
 
-	public static function private_directory( string $path ): bool {
-		if ( '' === $path || realpath( $path ) !== $path || ! is_dir( $path ) || ! is_readable( $path . '/manifest.json' ) ) {
-			return false;
-		}
-		foreach ( [ ABSPATH, $_SERVER['DOCUMENT_ROOT'] ?? '', defined( 'WP_CONTENT_DIR' ) ? WP_CONTENT_DIR : '' ] as $web ) {
-			if ( '' !== $web && false !== realpath( $web ) && str_starts_with( $path . '/', rtrim( realpath( $web ), '/' ) . '/' ) ) {
-				return false;
-			}
-		}
-		return true;
-	}
-
 	private static function demand( bool $ok ): void {
 		if ( ! $ok ) {
-			throw new \UnexpectedValueException( 'Private trial unavailable.' );
+			throw new \UnexpectedValueException( 'Teaching resource unavailable.' );
 		}
 	}
 
-	public function __construct( string $root, string $digest ) {
-		self::demand( self::private_directory( $root ) );
-		$this->root     = $root;
-		$this->manifest = json_decode( $this->bytes( 'manifest.json', $digest ), true, 32, JSON_THROW_ON_ERROR );
-		self::demand( 1 === $this->manifest['version'] );
-	}
-
-	private function bytes( string $name, ?string $expected = null ): string {
-		$file = $this->root . '/' . $name;
-		self::demand( basename( $name ) === $name && realpath( $file ) === $file && is_file( $file ) && is_readable( $file ) );
+	private function bytes( string $name ): string {
+		self::demand( isset( self::FILES[ $name ] ) );
+		$file = dirname( __DIR__, 2 ) . '/blocks/skeletal-anatomy-laboratory/hand-wrist/' . $name;
+		self::demand( is_file( $file ) && is_readable( $file ) && ! is_link( $file ) );
 		$bytes = file_get_contents( $file );
-		self::demand( false !== $bytes && hash_equals( $expected ?? $this->manifest['files'][ $name ], hash( 'sha256', $bytes ) ) );
+		self::demand( false !== $bytes && hash_equals( self::FILES[ $name ], hash( 'sha256', $bytes ) ) );
 		return $bytes;
 	}
 
@@ -52,66 +47,14 @@ final class HandWrist {
 		return json_decode( $this->bytes( $name . '.json' ), true, 128, JSON_THROW_ON_ERROR );
 	}
 
-	private static function resolved( Catalog $catalog, string $id ): array {
-		$row = $catalog->resolve( $id );
-		self::demand( 'ok' === $row['status'] && $row['record']['id'] === $id );
-		return $row['definition'];
-	}
-
 	public function snapshot( string $side ): array {
 		self::demand( self::valid_request( 'catalog/' . $side ) );
-		$catalog = new Catalog( fn() => $this->records( 'catalog' ) );
-		$axes    = $this->records( 'axes' )[ $side ];
-		$mapping = $this->records( 'bindings' );
-		$rows    = [];
-		$seen    = [];
-		foreach ( $catalog->region( $this->manifest['region'], $side, 'bone' ) as $id ) {
-			$definition = self::resolved( $catalog, $id );
-			$label      = $definition['label'];
-			$lookup     = $catalog->lookup( $label, 'en', $side );
-			self::demand( 'ok' === $lookup['status'] && $lookup['record']['id'] === $id );
-			$rep = $catalog->representation( $id, 'trial', 'trial.1' );
-			self::demand( 'ok' === $rep['status'] && 1 === count( $rep['parts'] ) );
-			$part    = $rep['parts'][0];
-			$binding = $part['binding'];
-			$asset   = $part['representation'];
-			$trusted = $mapping[ $id ];
-			self::demand( $trusted['side'] === $side && $binding['instance'] === $id && 'GLB' === $asset['format']
-				&& 'trial' === $asset['purpose'] && 'trial.1' === $asset['revision']
-				&& $trusted['revision'] === $asset['revision'] && $trusted['hash'] === $asset['hash']
-				&& $asset['hash'] === $this->manifest['files'][ $side . '.glb' ]
-				&& $part['frame']['toLPS'] == Coordinates::GLTF_TO_LPS && $binding['world'] == Coordinates::IDENTITY );
-			foreach ( [ 'source', 'node', 'mesh', 'primitive', 'topology' ] as $field ) {
-				self::demand( $trusted[ $field ] === $binding[ $field ] );
-			}
-			self::demand( ! isset( $seen[ $binding['node'] ] ) && 0 === $binding['primitive'] );
-			$seen[ $binding['node'] ] = true;
-			$counter = $catalog->relations( $id, 'counterpart' );
-			self::demand( 1 === count( $counter ) );
-			$other = $counter[0]['to'];
-			self::demand( $mapping[ $other ]['side'] !== $side && self::resolved( $catalog, $other )['id'] === $definition['id'] );
-			$related = [];
-			foreach ( [ 'landmark-of', 'surface-of', 'participant' ] as $type ) {
-				foreach ( $catalog->relations( $id, $type, true ) as $edge ) {
-					$term      = self::resolved( $catalog, $edge['from'] );
-					$related[] = [ 'type' => $term['category'], 'label' => $term['label'] ];
-				}
-			}
-			$cropped = isset( $binding['cropZmaxMM'] );
-			$group   = $cropped ? 'Forearm' : ( str_starts_with( $label, 'Metacarpal ' ) ? 'Metacarpals' : ( str_contains( $label, 'phalanx' ) ? 'Phalanges' : 'Carpals' ) );
-			$rows[]  = [
-				'id' => $id, 'other' => $other, 'label' => $cropped ? 'Distal ' . strtolower( $label ) : $label,
-				'group' => $group, 'region' => in_array( $this->manifest['hand'], $catalog->relations( $id, 'region' ), true ) ? 'Hand' : 'Forearm',
-				'cropped' => $cropped, 'related' => $related, 'sha' => $asset['hash'], 'revision' => $asset['revision'],
-				'node' => $binding['node'], 'mesh' => $binding['mesh'], 'primitive' => 0, 'topology' => $binding['topology'],
-			];
-			$rights = $part['rights'];
+		$data = $this->records( $side );
+		self::demand( $data['side'] === $side && 29 === count( $data['items'] ) );
+		foreach ( $data['items'] as $item ) {
+			self::demand( 'trial.1' === $item['revision'] && self::FILES[ $side . '.glb' ] === $item['sha'] );
 		}
-		self::demand( 29 === count( $rows ) && 58 === count( $mapping ) );
-		return [
-			'version' => 1, 'side' => $side, 'axes' => $axes, 'items' => $rows,
-			'credit' => $rights['credit'], 'terms' => $rights['uri'], 'notice' => $rights['notice'],
-		];
+		return $data;
 	}
 
 	public function practice( string $side ): array {
@@ -130,7 +73,7 @@ final class HandWrist {
 			}
 			$seen[ $id ] = true;
 		}
-		self::demand( count( $pairs ) === $this->manifest['counts'][ $side ] );
+		self::demand( count( $pairs ) === ( 'right' === $side ? 20 : 21 ) );
 		return $pairs;
 	}
 

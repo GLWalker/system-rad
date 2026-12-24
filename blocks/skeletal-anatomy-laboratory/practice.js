@@ -35,7 +35,7 @@ export function practice(root,state,reset,reveal,announce,records){
   for(const b of panel.querySelectorAll('[data-form]'))b.setAttribute('aria-pressed',String(b.dataset.form===form))
   hint.textContent=form==='locate'?'Select the '+q.item.label.toLowerCase()+' on the '+q.a.side+' side.':'Which '+q.a.side+' bone or segment is marked?'
   $('.method').textContent=form==='locate'?'Tap inside a bone. Or focus the view, use arrows to aim and Space to choose. Alt + arrows moves one pixel.':'Choose the structure at the dot. It marks a visible bone surface only.'
-  $('.scope').textContent=retry?'Assisted retry · Unscored':'Private practice · Unscored'
+  $('.scope').textContent=retry?'Assisted retry · Unscored':'Practice · Unscored'
   $('.brief').textContent=hint.textContent
   $('.choices').hidden=form!=='name'
   if(form==='name'){
@@ -66,7 +66,7 @@ export function practice(root,state,reset,reveal,announce,records){
   if(pending||!enabled)return
   const stamp=++epoch;active=true;form='locate';index=0;controller=new AbortController()
   display();$('.task').hidden=$('.result').hidden=true;$('.brief').hidden=true;reset('dorsal',true)
-  $('.scope').textContent='Private practice · Unscored';status('Checking practice views…')
+  $('.scope').textContent='Practice · Unscored';status('Checking practice views…')
   try{
    const r=await records.get('practice/'+side,controller.signal)
    if(!r.ok)throw Error()

@@ -1,5 +1,5 @@
 <?php
-/** Noninteractive fallback. Served only after the authenticated POST checks. */
+/** Noninteractive fallback. Served only after the allowlisted POST checks. */
 defined( 'ABSPATH' ) || exit;
 ?>
 <!doctype html>
@@ -19,7 +19,6 @@ defined( 'ABSPATH' ) || exit;
 	<p><?php esc_html_e( 'Static reference only. Use the directory below. The image does not support selection or practice. Use Back to return.', 'system-rad' ); ?></p>
 	<form method="post">
 		<input type="hidden" name="action" value="<?php echo esc_attr( self::ACTION ); ?>">
-		<?php wp_nonce_field( self::ACTION, '_wpnonce', false ); ?>
 		<?php foreach ( [ 'left', 'right', 'dorsal', 'palmar', 'radial', 'ulnar' ] as $option ) :
 			$resource = in_array( $option, [ 'left', 'right' ], true ) ? "still/$option/$view" : "still/$side/$option";
 			?>

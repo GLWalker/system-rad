@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 
-for ( const state of [ 'on', 'off' ] ) {
+for ( const state of [ 'visitor', 'editor' ] ) {
 	test( 'Skeletal anatomy access and resource allowlist – ' + state, () => {
 		execFileSync( 'php', [ fileURLToPath( new URL( './skeletal-anatomy.php', import.meta.url ) ), state ] );
 	} );

@@ -11,22 +11,9 @@ defined( 'ABSPATH' ) || exit;
 final class SkeletalAnatomyLaboratoryModule implements Module {
 	public const ACTION = 'system_rad_hand_wrist';
 
-	public static function allowed(): bool {
-		return defined( 'SYSTEM_RAD_ANATOMY_ENABLED' ) && true === SYSTEM_RAD_ANATOMY_ENABLED
-			&& in_array( wp_get_environment_type(), [ 'local', 'development' ], true )
-			&& defined( 'SYSTEM_RAD_ANATOMY_OWNER' ) && is_user_logged_in()
-			&& get_current_user_id() === SYSTEM_RAD_ANATOMY_OWNER
-			&& current_user_can( 'manage_options' ) && current_user_can( 'edit_pages' )
-			&& defined( 'SYSTEM_RAD_ANATOMY_DIR' ) && is_string( SYSTEM_RAD_ANATOMY_DIR )
-			&& defined( 'SYSTEM_RAD_ANATOMY_MANIFEST' ) && is_string( SYSTEM_RAD_ANATOMY_MANIFEST )
-			&& HandWrist::private_directory( SYSTEM_RAD_ANATOMY_DIR );
-	}
-
 	public static function register(): void {
-		if ( ! self::allowed() ) {
-			return;
-		}
 		register_block_type( dirname( __DIR__ ) . '/blocks/skeletal-anatomy-laboratory' );
+		add_action( 'admin_post_nopriv_' . self::ACTION, [ self::class, 'serve' ] );
 		add_action( 'admin_post_' . self::ACTION, [ self::class, 'serve' ] );
 	}
 
@@ -38,10 +25,9 @@ final class SkeletalAnatomyLaboratoryModule implements Module {
 		header( 'Referrer-Policy: no-referrer' );
 		header( "Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src data:; form-action 'self'; frame-ancestors 'none'; base-uri 'none'" );
 
-		if ( ! self::allowed() || 'POST' !== ( $_SERVER['REQUEST_METHOD'] ?? '' )
-			|| 'same-origin' !== ( $_SERVER['HTTP_SEC_FETCH_SITE'] ?? 'same-origin' )
-			|| ! is_string( $_POST['_wpnonce'] ?? null )
-			|| ! wp_verify_nonce( wp_unslash( $_POST['_wpnonce'] ), self::ACTION ) ) {
+		// Public, read-only resources. No account, session or mutation.
+		if ( 'POST' !== ( $_SERVER['REQUEST_METHOD'] ?? '' )
+			|| 'same-origin' !== ( $_SERVER['HTTP_SEC_FETCH_SITE'] ?? 'same-origin' ) ) {
 			status_header( 403 );
 			exit;
 		}
@@ -53,7 +39,7 @@ final class SkeletalAnatomyLaboratoryModule implements Module {
 		}
 
 		try {
-			$provider = new HandWrist( SYSTEM_RAD_ANATOMY_DIR, SYSTEM_RAD_ANATOMY_MANIFEST );
+			$provider = new HandWrist();
 			[ $type, $side, $view ] = array_pad( explode( '/', $key ), 3, '' );
 			if ( 'plate' === $type || 'still' === $type ) {
 				$plate = $provider->plate( $side, $view );

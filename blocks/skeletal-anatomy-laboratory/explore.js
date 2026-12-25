@@ -1,12 +1,12 @@
 import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js'
 
-import {practice} from './practice.js'
+import {practice} from './practice.js?ver=0.1.2'
 const cache=new Map()
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
 const views=['dorsal','palmar','radial','ulnar']
 const controls=(items,name)=>items.map(k=>'<button data-'+name+'="'+k+'" aria-pressed="false">'+title(k)+'</button>').join('')
-const ui='<div class="bar"><div><p class="over">Skeletal anatomy &nbsp; / &nbsp; Explore</p><h2 class="lab-title">Hand &amp; wrist</h2></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-jump>Find bone</button></div></div>'+
+const ui='<div class="bar"><div><h2 class="lab-title">Skeletal Anatomy Laboratory</h2><p class="over">Hand &amp; wrist · Explore</p></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-jump>Find bone</button></div></div>'+
 '<div class="layout"><div class="work"><div class="strip"><div class="set" role="group" aria-label="Reference view">'+controls(views,'view')+'</div><button data-reset>Reset</button></div>'+
 '<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><button data-toggle>Isolate bone</button></div>'+
 '<div class="fallback" hidden><p>Static reference only. Use the directory for bone information.</p><button data-retry>Retry 3D</button> <button data-static>Static directory</button></div>'+
@@ -14,14 +14,14 @@ const ui='<div class="bar"><div><p class="over">Skeletal anatomy &nbsp; / &nbsp;
 ['Left','Up','Down','Right'].map((x,i)=>'<button data-step="'+x+'" aria-label="Rotate '+x+'" title="Rotate '+x+'">'+'←↑↓→'[i]+'</button>').join('')+
 '<button data-zoom="-1" aria-label="Zoom out">−</button><button data-zoom="1" aria-label="Zoom in">+</button><button data-fit>Fit view</button></div>'+
 '<p class="guide quiet">Drag to rotate · Pinch or scroll to zoom · Shift + drag to pan · Tap a bone to inspect</p></div>'+
-'<aside class="teaching"><div class="info"><p class="over">Bone inspector</p><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p><button class="action" data-isolate disabled>Isolate bone</button></div>'+
+'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p><button class="action" data-isolate disabled>Isolate bone</button></div>'+
 '<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count"></small><div class="bones"></div></div></aside>'+
 '<aside class="practice" hidden><div class="info"><p class="over scope"></p><div class="set"><button data-form="locate">Locate</button><button data-form="name">Name it</button></div>'+
 '<div class="task" hidden><h2 class="prompt" tabindex="-1"></h2><p class="method quiet"></p><div class="choices"></div></div>'+
 '<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Assisted retry</button></div>'+
 '<p class="note"></p><div class="commit"><button class="action" data-commit disabled>Submit answer</button><button data-skip>Skip item</button></div>'+
 '<button data-reading>Study by text</button></div></aside></div>'+
-'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model info &amp; anatomy data sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections, validated landmark points or surface boundaries. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied.</p><p class="credit"></p></details>'
+'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model Info &amp; Data Sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections, validated landmark points or surface boundaries. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied.</p><p class="credit"></p></details>'
 
 function check(data,side){
  if(data.version!==1||data.side!==side||data.items.length!==29)throw Error('Invalid side')

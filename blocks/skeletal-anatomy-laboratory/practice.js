@@ -13,7 +13,7 @@ export function practice(root,state,reset,reveal,announce,records){
   root.classList.toggle('identifying',active)
   $('.teaching').hidden=active;panel.hidden=!active
   $('[data-jump]').hidden=active
-  $('.over').textContent='Skeletal anatomy  /  '+(active?'Identify':'Explore')
+  $('.over').textContent='Hand & wrist · '+(active?'Identify':'Explore')
   $('[data-practice]').textContent=active?'Exit Identify':'Identify'
   $('[data-practice]').setAttribute('aria-pressed',String(active))
   canvas.setAttribute('aria-label',active?'Hand and wrist. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)

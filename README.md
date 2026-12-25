@@ -18,7 +18,7 @@ When System Rad uses a source, record it here under the relevant module or asset
 
 The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions.
 
-Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name it provide unscored practice with 41 technical targets. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
+Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name it provide unscored practice with 41 technical bone targets. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
 
 The plugin includes both trial models, sided snapshots, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
 
@@ -26,6 +26,18 @@ The plugin includes both trial models, sided snapshots, practice recipes and eig
 - [DICOM patient coordinates](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html) and [glTF 2.0 coordinate system and units](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units) informed the coordinate conventions. These standards are reference material only.
 - [Z-Anatomy license pointer](https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97/License.txt) informed the provenance review. Object rights remain unresolved. No Z-Anatomy assets are included.
 - The private Skeletal Anatomy Laboratory Technical Foundation, Anatomical Source Acquisition and Geometry Evaluation, and WSFive Anatomical Core directive define the evaluation scope, evidence requirements and review rules.
+
+### Hand & Wrist joints
+
+Choose Joints in the Hand & Wrist block. Each side has 31 directory entries. Cyan identifies the participating bones. The orange ring marks an approximate region between bone ends. It does not delineate a surface or joint space. Only the 14 digit joints per side support unscored Locate and Name It in dorsal and palmar views. Use the directory for wrist groups, carpal contacts and metacarpal bases. Use Study by text or the static directory for nonspatial study.
+
+The sided joint registry binds the M4 trial digest and participant topologies to the retained pose. Each technical attachment averages two local clusters of vertices at opposing ends of an anatomically established pair. Both participants must be visible together in the opaque ID buffer. Overlap with other bones, ambiguous picks, oblique views and insufficient magnification withhold interaction. Scientific qualification is pending. These regions do not supply scoring approvals.
+
+The following Kenhub articles informed the original relationship descriptions and classifications. The source keys in the registry correspond to the article URL slugs. No external illustrations or meshes are included.
+
+- [Distal radioulnar](https://www.kenhub.com/en/library/anatomy/distal-radioulnar-joint), [radiocarpal](https://www.kenhub.com/en/library/anatomy/the-wrist-joint), [midcarpal](https://www.kenhub.com/en/library/anatomy/midcarpal-joint) and [intercarpal](https://www.kenhub.com/en/library/anatomy/intercarpal-joints) relationships distinguish individual contacts from wrist complexes.
+- [Carpometacarpal joints](https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints) and [metacarpal anatomy](https://www.kenhub.com/en/library/anatomy/the-metacarpal-bones) inform base relationships.
+- [Metacarpophalangeal joints](https://www.kenhub.com/en/library/anatomy/metacarpophalangeal-mcp-joints) and [interphalangeal joints](https://www.kenhub.com/en/library/anatomy/interphalangeal-joints-of-the-hand) inform digit levels and participant pairs.
 
 ### Magnetic Field Laboratory — Field Explorer
 

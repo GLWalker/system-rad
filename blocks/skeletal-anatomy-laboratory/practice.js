@@ -1,4 +1,4 @@
-import {resolve,project} from './targets.js'
+import {resolve,project,jointPosition,jointPick} from './targets.js?ver=0.2.0'
 const cap=s=>s[0].toUpperCase()+s.slice(1)
 export function practice(root,state,reset,reveal,announce,records,redraw){
  const $=s=>root.querySelector(s),canvas=$('canvas'),panel=$('.practice'),pin=$('.pin'),hint=$('.prompt'),submit=$('[data-commit]')
@@ -17,7 +17,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   $('[data-explore-mode]').setAttribute('aria-pressed',String(!active))
   $('[data-practice]').setAttribute('aria-pressed',String(active))
   canvas.setAttribute('aria-label',active?'Hand and wrist. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)
-  $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':$('.guide').dataset.explore
+  $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':state().joints?'Tap a finger joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
  }
  $('.guide').dataset.explore=$('.guide').textContent
  function leave(){
@@ -34,12 +34,17 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   $('.explanation').textContent=''
   for(const b of panel.querySelectorAll('[data-form]'))b.setAttribute('aria-pressed',String(b.dataset.form===form))
   hint.textContent=form==='locate'?'Select the '+q.item.label.toLowerCase()+' on the '+q.a.side+' side.':'Which '+q.a.side+' bone or segment is marked?'
+  const joint=q.a.kind==='joint'
   $('.method').textContent=form==='locate'?'Tap inside a bone. Or focus the view, use arrows to aim and Space to choose. Alt + arrows moves one pixel.':'Choose the structure at the dot. It marks a visible bone surface only.'
+  if(joint){
+   hint.textContent=form==='locate'?'Locate '+q.item.label+' on the '+q.a.side+' hand.':'Which '+q.a.side+' joint is marked?'
+   $('.method').textContent=form==='locate'?'Choose the meeting of two bone ends. Use arrows and Space for keyboard selection.':'Name the joint indicated by the ring between bone ends.'
+  }
   $('.scope').textContent=retry?'Assisted retry · Unscored':'Practice · Unscored'
   $('.brief').textContent=hint.textContent
   $('.choices').hidden=form!=='name'
   if(form==='name'){
-   const others=state().data.items.filter(i=>i.id!==q.item.id)
+   const others=(joint?pool.map(t=>t.item):state().data.items).filter(i=>i.id!==q.item.id)
    const peers=others.filter(i=>i.group===q.item.group)
    const source=peers.length>=3?peers:others
    const pos=(index*7+3)%source.length
@@ -67,13 +72,16 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   display();$('.task').hidden=$('.result').hidden=true;$('.brief').hidden=true;reset('dorsal',true)
   $('.scope').textContent='Practice · Unscored';status('Checking practice views…')
   try{
+   pool=[]
+   if(state().joints)pool=state().targets
+   else{
    const r=await records.get('practice/'+side,controller.signal)
    if(!r.ok)throw Error()
    const pairs=await r.json()
    if(epoch!==stamp)return
-   pool=[]
    for(const a of pairs){
     try{pool.push(resolve(a,data,meshes))}catch{continue}
+   }
    }
    if(!pool.length)throw Error()
    // Interleave groups without using presentation labels as identity.
@@ -94,7 +102,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   const key=JSON.stringify([s.matrix,box.width,box.height,canvas.width,canvas.height])
   if(signature&&key!==signature&&form==='locate'&&(answer||aim)){clear();status('View changed. Choose again.')}
   signature=key
-  const pos=project(q,s)
+  const pos=s.joints?jointPosition(q,s):project(q,s)
   if(pos&&[...root.querySelectorAll('.badge,.orient')].some(el=>{
    const b=el.getBoundingClientRect(),x=box.x+box.width*pos[0],y=box.y+box.height*pos[1]
    return x>b.left-10&&x<b.right+10&&y>b.top-10&&y<b.bottom+10
@@ -110,22 +118,24 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
  }
  function pick(x,y){
   if(!active||shown||!available||form!=='locate')return
-  const res=state().gpu.region(x,y),r=canvas.getBoundingClientRect()
+  const s=state(),res=s.joints?jointPick(x,y,s):s.gpu.region(x,y),r=canvas.getBoundingClientRect()
   clear()
+  if(!res.id&&s.joints){status(res.status==='ambiguous'?'Ambiguous edge. Choose closer to the joint center.':'No supported meeting of bone ends here. Choose again.');return}
   if(!res.id){status(res.status==='empty'?'Empty space. Select a visible bone.':'Ambiguous edge. Select farther inside one bone.');return}
-  aim=[(x-r.x)/r.width,(y-r.y)/r.height];mark(aim)
+  aim=res.pos||[(x-r.x)/r.width,(y-r.y)/r.height];mark(aim)
   answer=res.id;redraw();submit.disabled=false;status('Selection ready. Submit or choose again.')
  }
  function commit(){
   if(!q||shown||!answer)return
   refresh()
   if(!available||!answer)return
-  const s=state(),choice=s.data.items.find(i=>i.id===answer)
+  const s=state(),choice=(s.joints?pool.map(t=>t.item):s.data.items).find(i=>i.id===answer)
   if(!choice)return
   const ok=answer===q.item.id
   shown=true;pin.hidden=true;$('.task').hidden=true;$('.brief').hidden=true;$('.result').hidden=false
   $('.outcome').textContent=ok?'Correct identification':'Different structure'
   $('.explanation').textContent=(ok?'':'You chose '+choice.label.toLowerCase()+'. ')+cap(q.a.side)+' · '+q.item.label+' belongs to '+q.item.group.toLowerCase()+(q.item.cropped?' (uncapped distal 30% only).':'.')+' The highlighted structure is the requested one.'
+  if(s.joints)$('.explanation').textContent=(ok?'':'You chose '+choice.label+'. ')+cap(q.a.side)+' · '+q.item.label+' · '+q.item.group+'. '+q.item.region+'. Cyan shows the participants. The ring indicates the requested region.'
   reveal(q.item.id);status($('.outcome').textContent+'. '+$('.explanation').textContent)
   $('.outcome').focus();if(root.clientWidth<870)canvas.scrollIntoView({block:'start'})
  }
@@ -165,6 +175,6 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
  }
  // A pending Locate choice is independent of the point marker and the submitted reveal.
  return {leave,refresh,pick,click,key,
-  get pendingBone(){return active&&form==='locate'&&!shown?answer:null},
+  get pendingChoice(){return active&&form==='locate'&&!shown?answer:null},
   get active(){return active},get epoch(){return epoch}}
 }

@@ -39,3 +39,39 @@ test( 'Synthetic attachments, invalid dependencies, visibility and occlusion', a
 	for(const change of [{enabled:false},{solo:true},{view:'ulnar'},{side:'left'},{cam:{rotated:true}},{gpu:{region:()=>({id:'blocking'})}},{matrix:[[1,0,0,2],...ctx.matrix.slice(1)]},{canvas:{getBoundingClientRect:()=>({width:12,height:12})}}])assert.equal(project(t,{...ctx,...change}),null)
 	assert.equal(project({...t,mesh:both},ctx),null)
 } );
+
+test( 'Joint regions require two bound ends, a clear view and a unique hit', async () => {
+	const read = name => readFileSync( new URL( '../blocks/skeletal-anatomy-laboratory/' + name, import.meta.url ), 'utf8' );
+	const url = code => 'data:text/javascript;base64,' + Buffer.from( code ).toString( 'base64' );
+	const { jointTargets, jointPosition, jointPick } = await import( url( read( 'targets.js' ).replace( './renderer.js', url( read( 'renderer.js' ) ) ) ) );
+	const participants = [ 'fixture.a', 'fixture.b' ];
+	const anchors = participants.map( parent => ( { parent, topology: parent, vertices: [ 0, 1, 2, 3, 4 ] } ) );
+	const row = {
+		id: 'fixture.joint', participants, views: [ 'dorsal' ], status: 'technical-only', scope: 'individual',
+		attachment: { rule: 'opposed-ends.1', frame: 'frame.gltf', pose: 'retained.1', anchors }
+	};
+	const registry = { version: 1, side: 'left', sha: 'fixture', revision: 'trial.1', items: [ row ] };
+	const data = { side: 'left', items: participants.map( id => ( { id, topology: id, sha: 'fixture', revision: 'trial.1' } ) ) };
+	const meshes = participants.map( ( id, i ) => ( { id, v: Array( 5 ).fill( [ 0, i ? .002 : -.002, 0 ] ).flat() } ) );
+	const targets = jointTargets( registry, data, meshes );
+	const context = {
+		targets, side: 'left', enabled: true, view: 'dorsal', cam: {},
+		canvas: { getBoundingClientRect: () => ( { width: 400, height: 400, left: 0, top: 0 } ) },
+		matrix: [ [ 10, 0, 0, 0 ], [ 0, 10, 0, 0 ], [ 0, 0, -2, 0 ] ],
+		gpu: { interfaceVisible: () => true }
+	};
+	assert.deepEqual( jointPosition( targets[0], context ), [ .5, .5 ] );
+	assert.equal( jointPick( 200, 200, context ).id, row.id );
+	assert.equal( jointPick( 200, 250, context ).status, 'unsupported' );
+	assert.equal( jointPick( 200, 211, context ).status, 'ambiguous' );
+	assert.equal( jointPick( 200, 200, { ...context, targets: targets.concat( targets ) } ).status, 'ambiguous' );
+	for ( const change of [ { side: 'right' }, { enabled: false }, { view: 'radial' }, { cam: { rotated: true } }, { gpu: { interfaceVisible: () => false } } ] ) {
+		assert.equal( jointPick( 200, 200, { ...context, ...change } ).id, undefined );
+	}
+	for ( const change of [ { side: 'right' }, { sha: 'stale' }, { items: [ { ...row, scope: 'group' } ] } ] ) {
+		assert.throws( () => jointTargets( { ...registry, ...change }, data, meshes ) );
+	}
+	assert.deepEqual( jointTargets( { ...registry, items: [ { ...row, status: 'context-only' } ] }, data, meshes ), [] );
+	anchors[0].topology = 'changed';
+	assert.throws( () => jointTargets( registry, data, meshes ) );
+} );

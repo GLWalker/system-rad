@@ -66,3 +66,64 @@ export function project(t,{matrix,cam,canvas,gpu,side,view,solo,enabled}){
  if(!front(t.mesh,t.p,cam.e)||gpu.region(box.left+x,box.top+y,2.5).id!==t.item.id)return null
  return [fx,fy]
 }
+
+// These centroids locate an instructional region between two independently bound
+// bone ends. They never qualify a joint surface, landmark or physical space.
+export function jointTargets(registry,data,meshes){
+ check(registry.version===1&&registry.side===data.side&&registry.revision==='trial.1')
+ const targets=[]
+ for(const item of registry.items){
+  if(item.status!=='technical-only')continue
+  const a=item.attachment
+  check(item.scope==='individual'&&item.participants.length===2&&new Set(item.participants).size===2)
+  check(a.rule==='opposed-ends.1'&&a.frame==='frame.gltf'&&a.pose==='retained.1'&&a.anchors.length===2)
+  check(item.views.length&&item.views.every(v=>v==='dorsal'||v==='palmar'))
+  const ends=a.anchors.map(({parent,vertices,topology},i)=>{
+   const bone=data.items.find(b=>b.id===parent),mesh=meshes.find(m=>m.id===parent)
+   check(parent===item.participants[i]&&mesh&&bone&&bone.topology===topology)
+   check(bone.sha===registry.sha&&bone.revision===registry.revision)
+   check(vertices.length>=5&&new Set(vertices).size===vertices.length)
+   const center=[0,0,0]
+   for(const n of vertices){
+    check(Number.isInteger(n)&&n>=0&&3*n+2<mesh.v.length)
+    for(let k=0;k<3;k++)center[k]+=mesh.v[3*n+k]/vertices.length
+   }
+   check(vector(center))
+   return center
+  })
+  const p=ends[0].map((v,i)=>(v+ends[1][i])/2)
+  targets.push({item,p,a:{side:data.side,kind:'joint',view:item.views[targets.length%item.views.length]}})
+ }
+ return targets
+}
+
+function footprint(t,s){
+ if(!s.enabled||s.cam.rotated||!s.matrix||s.side!==t.a.side||!t.item.views.includes(s.view))return null
+ const [u,v,z]=s.matrix.map(row=>dot(row,t.p)+row[3])
+ if(![u,v,z].every(n=>Math.abs(n)<1))return null
+ const {width,height}=s.canvas.getBoundingClientRect(),x=(1+u)*width/2,y=(1-v)*height/2
+ const scale=Math.hypot(...s.matrix[1].slice(0,3))*height/2
+ const r=Math.min(15,scale*.005)
+ if(r<4||Math.min(x,y,width-x,height-y)<Math.max(12,r))return null
+ return {x,y,r,t}
+}
+export function jointPosition(t,s){
+ const f=footprint(t,s)
+ if(!f||!s.gpu.interfaceVisible(f.x,f.y,f.r,t.item.participants))return null
+ const box=s.canvas.getBoundingClientRect()
+ return [f.x/box.width,f.y/box.height]
+}
+export function jointPick(x,y,s){
+ const box=s.canvas.getBoundingClientRect(),matches=[]
+ for(const t of s.targets){
+  const f=footprint(t,s)
+  if(!f)continue
+  const distance=Math.hypot(x-box.left-f.x,y-box.top-f.y)
+  if(distance<=f.r+2)matches.push({t,distance,r:f.r})
+ }
+ if(!matches.length)return {status:'unsupported'}
+ const {t,distance,r}=matches[0]
+ if(matches.length!==1||distance>r)return {status:'ambiguous'}
+ const pos=jointPosition(t,s)
+ return pos?{id:t.item.id,pos}:{status:'unsupported'}
+}

@@ -1,0 +1,3241 @@
+{
+  "right": {
+    "version": 1,
+    "side": "right",
+    "revision": "trial.1",
+    "sha": "ee9f530812c4d30df80158b31da25272116ab43ad644a1e2e004999202edf79b",
+    "items": [
+      {
+        "id": "wsfive.anatomy.joint.distal-radioulnar.right",
+        "other": "wsfive.anatomy.joint.distal-radioulnar.left",
+        "label": "Distal radioulnar (DRUJ)",
+        "group": "Wrist",
+        "region": "Ulnar head and ulnar notch of radius",
+        "classification": "Synovial pivot",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.radius.right",
+          "wsfive.anatomy.bone.ulna.right"
+        ],
+        "source": "distal-radioulnar-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.radiocarpal.right",
+        "other": "wsfive.anatomy.joint.radiocarpal.left",
+        "label": "Radiocarpal (wrist)",
+        "group": "Wrist",
+        "region": "Distal forearm to proximal carpal row",
+        "classification": "Synovial ellipsoid",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.radius.right",
+          "wsfive.anatomy.bone.scaphoid.right",
+          "wsfive.anatomy.bone.lunate.right",
+          "wsfive.anatomy.bone.triquetrum.right"
+        ],
+        "source": "the-wrist-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Disc absent. Triquetrum relates through the disc. No direct ulna–carpus articulation."
+      },
+      {
+        "id": "wsfive.anatomy.joint.midcarpal.right",
+        "other": "wsfive.anatomy.joint.midcarpal.left",
+        "label": "Midcarpal complex",
+        "group": "Wrist",
+        "region": "Between proximal and distal carpal rows",
+        "classification": "Compound synovial",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.scaphoid.right",
+          "wsfive.anatomy.bone.lunate.right",
+          "wsfive.anatomy.bone.triquetrum.right",
+          "wsfive.anatomy.bone.trapezium.right",
+          "wsfive.anatomy.bone.trapezoid.right",
+          "wsfive.anatomy.bone.capitate.right",
+          "wsfive.anatomy.bone.hamate.right"
+        ],
+        "source": "midcarpal-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Multiple interfaces between rows. No single joint center."
+      },
+      {
+        "id": "wsfive.anatomy.joint.scaphoid-lunate.right",
+        "other": "wsfive.anatomy.joint.scaphoid-lunate.left",
+        "label": "Scapholunate",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.scaphoid.right",
+          "wsfive.anatomy.bone.lunate.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.lunate-triquetrum.right",
+        "other": "wsfive.anatomy.joint.lunate-triquetrum.left",
+        "label": "Lunotriquetral",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.lunate.right",
+          "wsfive.anatomy.bone.triquetrum.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.pisiform-triquetrum.right",
+        "other": "wsfive.anatomy.joint.pisiform-triquetrum.left",
+        "label": "Pisotriquetral",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.pisiform.right",
+          "wsfive.anatomy.bone.triquetrum.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.trapezium-trapezoid.right",
+        "other": "wsfive.anatomy.joint.trapezium-trapezoid.left",
+        "label": "Trapeziotrapezoid",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.right",
+          "wsfive.anatomy.bone.trapezoid.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.trapezoid-capitate.right",
+        "other": "wsfive.anatomy.joint.trapezoid-capitate.left",
+        "label": "Trapezoid–capitate",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezoid.right",
+          "wsfive.anatomy.bone.capitate.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.capitate-hamate.right",
+        "other": "wsfive.anatomy.joint.capitate-hamate.left",
+        "label": "Capitohamate",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.right",
+          "wsfive.anatomy.bone.hamate.right"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-i.right",
+        "other": "wsfive.anatomy.joint.cmc-i.left",
+        "label": "CMC I · Thumb",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial saddle",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.right",
+          "wsfive.anatomy.bone.metacarpal-i.right"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-i.right",
+        "other": "wsfive.anatomy.joint.mcp-i.left",
+        "label": "MCP I · Thumb",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial · hinge-like",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-i.right",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-i.right"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-i.right",
+              "topology": "a23560efeb92b4ad5b7a236aa6388db3345c8cb650c991f8c77159c06e1a21be",
+              "vertices": [
+                37,
+                16,
+                81,
+                36,
+                121,
+                120,
+                76,
+                35,
+                17,
+                78,
+                29,
+                156,
+                79,
+                15,
+                116,
+                118,
+                20,
+                122,
+                163,
+                125,
+                68,
+                18,
+                33,
+                285,
+                10,
+                158,
+                61,
+                157,
+                117,
+                34
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+              "topology": "2f8e3457acaac735ba6f4c355ea2c26d9d7e0e4e6934806e7bf457b229104c76",
+              "vertices": [
+                120,
+                105,
+                131,
+                155,
+                125,
+                106,
+                104,
+                102,
+                119,
+                97,
+                153,
+                111,
+                128,
+                94,
+                101,
+                146,
+                132,
+                193,
+                108,
+                148,
+                195,
+                95,
+                100,
+                126,
+                156,
+                196,
+                107,
+                99,
+                103,
+                98
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.ip-i.right",
+        "other": "wsfive.anatomy.joint.ip-i.left",
+        "label": "IP I · Thumb",
+        "group": "Thumb interphalangeal",
+        "region": "Proximal head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+          "wsfive.anatomy.bone.manual-distal-phalanx-i.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+              "topology": "2f8e3457acaac735ba6f4c355ea2c26d9d7e0e4e6934806e7bf457b229104c76",
+              "vertices": [
+                16,
+                31,
+                12,
+                23,
+                10,
+                3,
+                13,
+                28,
+                15,
+                9,
+                65,
+                6,
+                1,
+                166,
+                20,
+                167,
+                44,
+                47,
+                2,
+                46,
+                7,
+                11,
+                26,
+                0,
+                173,
+                53,
+                172,
+                27,
+                29
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.right",
+              "topology": "d94d4fe297c28401821eac0bf9d349ce4155afc553a35c88ebca158e2ed1d8db",
+              "vertices": [
+                56,
+                163,
+                162,
+                58,
+                40,
+                57,
+                80,
+                78,
+                171,
+                170,
+                79,
+                37,
+                114,
+                39,
+                81,
+                172,
+                41,
+                175,
+                91,
+                94,
+                36,
+                98,
+                185,
+                113,
+                97,
+                180,
+                177,
+                178,
+                93
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-ii.right",
+        "other": "wsfive.anatomy.joint.cmc-ii.left",
+        "label": "CMC II · Index",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.right",
+          "wsfive.anatomy.bone.trapezoid.right",
+          "wsfive.anatomy.bone.capitate.right",
+          "wsfive.anatomy.bone.metacarpal-ii.right"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-ii.right",
+        "other": "wsfive.anatomy.joint.mcp-ii.left",
+        "label": "MCP II · Index",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-ii.right",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-ii.right",
+              "topology": "22720cca1af0d629d78857d8021ece08cc9f6a428042ec36961aebd82efd4aea",
+              "vertices": [
+                114,
+                81,
+                57,
+                58,
+                83,
+                122,
+                59,
+                85,
+                115,
+                36,
+                121,
+                119,
+                124,
+                84,
+                120,
+                82,
+                62,
+                61,
+                117,
+                12
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+              "topology": "4f3e844d60a685cbe6306ba26e489a8ae05b727b4ea90e8dab1ae917eafaa578",
+              "vertices": [
+                168,
+                157,
+                156,
+                143,
+                217,
+                142,
+                147,
+                173,
+                155,
+                219,
+                158,
+                141,
+                90,
+                172,
+                144,
+                174,
+                222,
+                145,
+                170,
+                178,
+                175,
+                159,
+                149,
+                193
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-ii.right",
+        "other": "wsfive.anatomy.joint.pip-ii.left",
+        "label": "PIP II · Index",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+          "wsfive.anatomy.bone.manual-middle-phalanx-ii.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+              "topology": "4f3e844d60a685cbe6306ba26e489a8ae05b727b4ea90e8dab1ae917eafaa578",
+              "vertices": [
+                84,
+                22,
+                78,
+                81,
+                16,
+                85,
+                14,
+                25,
+                82,
+                79,
+                201,
+                46,
+                17,
+                26,
+                51,
+                114,
+                18,
+                116,
+                209,
+                210,
+                20,
+                19,
+                24,
+                45,
+                112,
+                206,
+                207,
+                208,
+                47,
+                30
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+              "topology": "2406eae53d05c930fbfa84bcc15f9f96927b377c08e41c645a81c699b8be52d2",
+              "vertices": [
+                169,
+                109,
+                72,
+                118,
+                111,
+                57,
+                145,
+                123,
+                178,
+                177,
+                152,
+                71,
+                149,
+                148,
+                60,
+                115,
+                117,
+                173,
+                176,
+                175,
+                122,
+                128,
+                181,
+                180,
+                106,
+                188,
+                186,
+                187,
+                131,
+                154
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-ii.right",
+        "other": "wsfive.anatomy.joint.dip-ii.left",
+        "label": "DIP II · Index",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+          "wsfive.anatomy.bone.manual-distal-phalanx-ii.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+              "topology": "2406eae53d05c930fbfa84bcc15f9f96927b377c08e41c645a81c699b8be52d2",
+              "vertices": [
+                21,
+                151,
+                69,
+                53,
+                17,
+                70,
+                166,
+                105,
+                167,
+                47,
+                49,
+                23,
+                104,
+                163,
+                164,
+                165,
+                135,
+                14,
+                136,
+                100,
+                160,
+                51,
+                16,
+                22,
+                25,
+                29,
+                18,
+                55,
+                46,
+                13
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.right",
+              "topology": "db081d8e32b6ad34f72baad0a72d97c00e7eed174ec04c48539ab7601cfa5dad",
+              "vertices": [
+                120,
+                121,
+                12,
+                183,
+                103,
+                144,
+                42,
+                33,
+                137,
+                11,
+                166,
+                78,
+                165,
+                40,
+                170,
+                169,
+                82,
+                44,
+                43,
+                145,
+                101,
+                119,
+                10,
+                141,
+                39,
+                36,
+                147,
+                45,
+                146,
+                148
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-iii.right",
+        "other": "wsfive.anatomy.joint.cmc-iii.left",
+        "label": "CMC III · Middle",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.right",
+          "wsfive.anatomy.bone.metacarpal-iii.right"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-ii-iii.right",
+        "other": "wsfive.anatomy.joint.intermetacarpal-ii-iii.left",
+        "label": "Bases II–III",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-ii.right",
+          "wsfive.anatomy.bone.metacarpal-iii.right"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-iii.right",
+        "other": "wsfive.anatomy.joint.mcp-iii.left",
+        "label": "MCP III · Middle",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iii.right",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-iii.right",
+              "topology": "58357d1bd92968df36edbec3c803771fa3600dbf6f8a831fefe70184e73a5341",
+              "vertices": [
+                231,
+                165,
+                49,
+                229,
+                57,
+                58,
+                218,
+                30,
+                355,
+                29,
+                54,
+                50,
+                51,
+                228,
+                53,
+                232,
+                230,
+                95,
+                219,
+                222,
+                354,
+                28,
+                233,
+                216,
+                221,
+                92,
+                55,
+                164,
+                225
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+              "topology": "b791bb551c3d3ca1c549a946c849f3ed15e5241f79202fdbaf9fa589e5ab606b",
+              "vertices": [
+                214,
+                162,
+                47,
+                218,
+                268,
+                104,
+                239,
+                52,
+                159,
+                49,
+                46,
+                238,
+                50,
+                48,
+                216,
+                267,
+                103,
+                163,
+                255,
+                105,
+                106,
+                1,
+                231,
+                164,
+                8,
+                51,
+                215,
+                266,
+                251,
+                132
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-iii.right",
+        "other": "wsfive.anatomy.joint.pip-iii.left",
+        "label": "PIP III · Middle",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+          "wsfive.anatomy.bone.manual-middle-phalanx-iii.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+              "topology": "b791bb551c3d3ca1c549a946c849f3ed15e5241f79202fdbaf9fa589e5ab606b",
+              "vertices": [
+                155,
+                204,
+                154,
+                124,
+                149,
+                127,
+                207,
+                148,
+                206,
+                245,
+                90,
+                246,
+                97,
+                151,
+                203,
+                264,
+                93,
+                91,
+                125,
+                205,
+                202,
+                210,
+                92,
+                152,
+                249,
+                101,
+                44,
+                237,
+                153,
+                209
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+              "topology": "a56c5f2bf5a1c459d5f62707350600ed3e1623bd05d912da37bfc9560f943af0",
+              "vertices": [
+                131,
+                132,
+                72,
+                103,
+                205,
+                119,
+                134,
+                94,
+                92,
+                0,
+                173,
+                6,
+                185,
+                29,
+                171,
+                168,
+                133,
+                93,
+                97,
+                91,
+                1,
+                102,
+                33,
+                187,
+                100,
+                78,
+                66,
+                139,
+                121,
+                207
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-iii.right",
+        "other": "wsfive.anatomy.joint.dip-iii.left",
+        "label": "DIP III · Middle",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+          "wsfive.anatomy.bone.manual-distal-phalanx-iii.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+              "topology": "a56c5f2bf5a1c459d5f62707350600ed3e1623bd05d912da37bfc9560f943af0",
+              "vertices": [
+                224,
+                164,
+                226,
+                165,
+                225,
+                53,
+                162,
+                222,
+                223,
+                161,
+                221,
+                220,
+                196,
+                55,
+                193,
+                194,
+                195,
+                117,
+                118,
+                85,
+                88,
+                203,
+                86,
+                201,
+                57,
+                181,
+                180,
+                15,
+                56,
+                163
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.right",
+              "topology": "6c2392caa4ac30bf41b8183e310c90a1df14e29deb18c97fea9afc3f9f44f473",
+              "vertices": [
+                79,
+                136,
+                76,
+                6,
+                99,
+                80,
+                138,
+                78,
+                137,
+                133,
+                134,
+                73,
+                105,
+                104,
+                14,
+                123,
+                47,
+                98,
+                5,
+                97,
+                4,
+                140,
+                84,
+                48,
+                25,
+                24,
+                114,
+                117,
+                31,
+                116
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-iv.right",
+        "other": "wsfive.anatomy.joint.cmc-iv.left",
+        "label": "CMC IV · Ring",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.right",
+          "wsfive.anatomy.bone.hamate.right",
+          "wsfive.anatomy.bone.metacarpal-iv.right"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-iii-iv.right",
+        "other": "wsfive.anatomy.joint.intermetacarpal-iii-iv.left",
+        "label": "Bases III–IV",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iii.right",
+          "wsfive.anatomy.bone.metacarpal-iv.right"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-iv.right",
+        "other": "wsfive.anatomy.joint.mcp-iv.left",
+        "label": "MCP IV · Ring",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iv.right",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-iv.right",
+              "topology": "be9c58efec7b2fa75974b649b0d666e6cc48be11ebd5b0c63c9816d45a890e43",
+              "vertices": [
+                251,
+                339,
+                337,
+                338,
+                268,
+                180,
+                127,
+                222,
+                128,
+                302,
+                301,
+                170,
+                333,
+                245,
+                332,
+                176,
+                130,
+                129,
+                206
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+              "topology": "91de84eac8ae5d600c702d9ccf5c6a6e58afec32ad399d743e216a4745d9b91e",
+              "vertices": [
+                149,
+                146,
+                147,
+                75,
+                6,
+                76,
+                205,
+                148,
+                5,
+                24,
+                73,
+                145,
+                28,
+                8,
+                23,
+                114,
+                144,
+                25,
+                26,
+                7,
+                31,
+                27,
+                4,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-iv.right",
+        "other": "wsfive.anatomy.joint.pip-iv.left",
+        "label": "PIP IV · Ring",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+          "wsfive.anatomy.bone.manual-middle-phalanx-iv.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+              "topology": "91de84eac8ae5d600c702d9ccf5c6a6e58afec32ad399d743e216a4745d9b91e",
+              "vertices": [
+                66,
+                203,
+                138,
+                139,
+                204,
+                98,
+                142,
+                141,
+                194,
+                64,
+                57,
+                63,
+                65,
+                140,
+                49,
+                60,
+                61,
+                94,
+                185,
+                100,
+                187,
+                186,
+                189,
+                96,
+                67,
+                183,
+                131,
+                102,
+                62,
+                97
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+              "topology": "022c7c4c8e113811df8df46959e815d86e15828760384ed32d0b11d405921405",
+              "vertices": [
+                166,
+                167,
+                168,
+                169,
+                11,
+                89,
+                49,
+                206,
+                205,
+                122,
+                121,
+                13,
+                170,
+                88,
+                192,
+                87,
+                165,
+                10,
+                14,
+                171,
+                191,
+                85,
+                152,
+                48,
+                181,
+                204,
+                203,
+                120,
+                154,
+                217
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-iv.right",
+        "other": "wsfive.anatomy.joint.dip-iv.left",
+        "label": "DIP IV · Ring",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+          "wsfive.anatomy.bone.manual-distal-phalanx-iv.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+              "topology": "022c7c4c8e113811df8df46959e815d86e15828760384ed32d0b11d405921405",
+              "vertices": [
+                77,
+                40,
+                176,
+                41,
+                78,
+                107,
+                39,
+                163,
+                6,
+                150,
+                178,
+                179,
+                46,
+                44,
+                7,
+                177,
+                42,
+                200,
+                199,
+                115,
+                116,
+                82,
+                110,
+                47,
+                180,
+                84,
+                108,
+                70,
+                71,
+                114
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.right",
+              "topology": "c1d4159ceeb8ee651c6743b2dbd226968920b7f14d4ddf95c312ea01ac661b0a",
+              "vertices": [
+                19,
+                84,
+                83,
+                82,
+                65,
+                66,
+                4,
+                67,
+                80,
+                79,
+                18,
+                81,
+                78,
+                17,
+                39,
+                103,
+                102,
+                101,
+                6,
+                70,
+                20,
+                40,
+                41,
+                104,
+                61,
+                62,
+                63,
+                64,
+                3,
+                77
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-v.right",
+        "other": "wsfive.anatomy.joint.cmc-v.left",
+        "label": "CMC V · Little",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.hamate.right",
+          "wsfive.anatomy.bone.metacarpal-v.right"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-iv-v.right",
+        "other": "wsfive.anatomy.joint.intermetacarpal-iv-v.left",
+        "label": "Bases IV–V",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iv.right",
+          "wsfive.anatomy.bone.metacarpal-v.right"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-v.right",
+        "other": "wsfive.anatomy.joint.mcp-v.left",
+        "label": "MCP V · Little",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-v.right",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-v.right"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-v.right",
+              "topology": "fdd3ca36aa11ab8d58a2568cb90e497f29c46b73e1ce1f5276f37f4a69b218b1",
+              "vertices": [
+                235,
+                237,
+                251,
+                187,
+                205,
+                238,
+                252,
+                184,
+                236,
+                249,
+                250,
+                185,
+                234,
+                190,
+                241,
+                163,
+                183,
+                245,
+                189,
+                193,
+                206
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+              "topology": "3383c87639c3148871c99cf529c9a10569f6cb2e4a4bf9263f06e000e1e95611",
+              "vertices": [
+                49,
+                45,
+                44,
+                4,
+                17,
+                83,
+                50,
+                2,
+                84,
+                54,
+                90,
+                14,
+                15,
+                31,
+                5,
+                161,
+                21,
+                47,
+                51,
+                0,
+                159
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-v.right",
+        "other": "wsfive.anatomy.joint.pip-v.left",
+        "label": "PIP V · Little",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+          "wsfive.anatomy.bone.manual-middle-phalanx-v.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+              "topology": "3383c87639c3148871c99cf529c9a10569f6cb2e4a4bf9263f06e000e1e95611",
+              "vertices": [
+                136,
+                157,
+                130,
+                134,
+                129,
+                78,
+                79,
+                174,
+                72,
+                147,
+                76,
+                126,
+                71,
+                173,
+                81,
+                156,
+                185,
+                158,
+                186,
+                149,
+                82,
+                135,
+                184,
+                151,
+                125,
+                148,
+                131,
+                75,
+                154,
+                74
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+              "topology": "53bc51947775b8fc9aec073df027712e0f22da08e23f4951f9b47606a1d26331",
+              "vertices": [
+                24,
+                55,
+                124,
+                123,
+                25,
+                21,
+                122,
+                121,
+                22,
+                108,
+                109,
+                2,
+                1,
+                141,
+                140,
+                139,
+                50,
+                143,
+                56,
+                142,
+                114,
+                115,
+                11,
+                16,
+                48,
+                23,
+                126,
+                34,
+                5,
+                35
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-v.right",
+        "other": "wsfive.anatomy.joint.dip-v.left",
+        "label": "DIP V · Little",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+          "wsfive.anatomy.bone.manual-distal-phalanx-v.right"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+              "topology": "53bc51947775b8fc9aec073df027712e0f22da08e23f4951f9b47606a1d26331",
+              "vertices": [
+                102,
+                163,
+                164,
+                103,
+                166,
+                165,
+                46,
+                135,
+                134,
+                136,
+                65,
+                67,
+                145,
+                144,
+                91,
+                155,
+                105,
+                168,
+                167,
+                104,
+                68,
+                47,
+                137,
+                138
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.right",
+              "topology": "7f1f11fe502d2cd1380c358bdba163292b8332949009b832a6b3f4dc66ce1021",
+              "vertices": [
+                79,
+                4,
+                5,
+                7,
+                104,
+                10,
+                103,
+                6,
+                114,
+                22,
+                113,
+                21,
+                123,
+                51,
+                124,
+                81,
+                136,
+                135,
+                117,
+                29,
+                125,
+                54,
+                126,
+                115,
+                24,
+                11,
+                106,
+                105,
+                8,
+                99
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "left": {
+    "version": 1,
+    "side": "left",
+    "revision": "trial.1",
+    "sha": "7a59ca53ef81afef12bcf63830f29b1d1b780cd26eb31f3dbb8108c79aa1fced",
+    "items": [
+      {
+        "id": "wsfive.anatomy.joint.distal-radioulnar.left",
+        "other": "wsfive.anatomy.joint.distal-radioulnar.right",
+        "label": "Distal radioulnar (DRUJ)",
+        "group": "Wrist",
+        "region": "Ulnar head and ulnar notch of radius",
+        "classification": "Synovial pivot",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.radius.left",
+          "wsfive.anatomy.bone.ulna.left"
+        ],
+        "source": "distal-radioulnar-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.radiocarpal.left",
+        "other": "wsfive.anatomy.joint.radiocarpal.right",
+        "label": "Radiocarpal (wrist)",
+        "group": "Wrist",
+        "region": "Distal forearm to proximal carpal row",
+        "classification": "Synovial ellipsoid",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.radius.left",
+          "wsfive.anatomy.bone.scaphoid.left",
+          "wsfive.anatomy.bone.lunate.left",
+          "wsfive.anatomy.bone.triquetrum.left"
+        ],
+        "source": "the-wrist-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Disc absent. Triquetrum relates through the disc. No direct ulna–carpus articulation."
+      },
+      {
+        "id": "wsfive.anatomy.joint.midcarpal.left",
+        "other": "wsfive.anatomy.joint.midcarpal.right",
+        "label": "Midcarpal complex",
+        "group": "Wrist",
+        "region": "Between proximal and distal carpal rows",
+        "classification": "Compound synovial",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.scaphoid.left",
+          "wsfive.anatomy.bone.lunate.left",
+          "wsfive.anatomy.bone.triquetrum.left",
+          "wsfive.anatomy.bone.trapezium.left",
+          "wsfive.anatomy.bone.trapezoid.left",
+          "wsfive.anatomy.bone.capitate.left",
+          "wsfive.anatomy.bone.hamate.left"
+        ],
+        "source": "midcarpal-joint",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Multiple interfaces between rows. No single joint center."
+      },
+      {
+        "id": "wsfive.anatomy.joint.scaphoid-lunate.left",
+        "other": "wsfive.anatomy.joint.scaphoid-lunate.right",
+        "label": "Scapholunate",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.scaphoid.left",
+          "wsfive.anatomy.bone.lunate.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.lunate-triquetrum.left",
+        "other": "wsfive.anatomy.joint.lunate-triquetrum.right",
+        "label": "Lunotriquetral",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.lunate.left",
+          "wsfive.anatomy.bone.triquetrum.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.pisiform-triquetrum.left",
+        "other": "wsfive.anatomy.joint.pisiform-triquetrum.right",
+        "label": "Pisotriquetral",
+        "group": "Intercarpal",
+        "region": "Proximal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.pisiform.left",
+          "wsfive.anatomy.bone.triquetrum.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.trapezium-trapezoid.left",
+        "other": "wsfive.anatomy.joint.trapezium-trapezoid.right",
+        "label": "Trapeziotrapezoid",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.left",
+          "wsfive.anatomy.bone.trapezoid.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.trapezoid-capitate.left",
+        "other": "wsfive.anatomy.joint.trapezoid-capitate.right",
+        "label": "Trapezoid–capitate",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezoid.left",
+          "wsfive.anatomy.bone.capitate.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.capitate-hamate.left",
+        "other": "wsfive.anatomy.joint.capitate-hamate.right",
+        "label": "Capitohamate",
+        "group": "Intercarpal",
+        "region": "Distal carpal row",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.left",
+          "wsfive.anatomy.bone.hamate.left"
+        ],
+        "source": "intercarpal-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-i.left",
+        "other": "wsfive.anatomy.joint.cmc-i.right",
+        "label": "CMC I · Thumb",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial saddle",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.left",
+          "wsfive.anatomy.bone.metacarpal-i.left"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-i.left",
+        "other": "wsfive.anatomy.joint.mcp-i.right",
+        "label": "MCP I · Thumb",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial · hinge-like",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-i.left",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-i.left"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-i.left",
+              "topology": "d32b0aa9aeaacbd76672c5ed5afe977aa669268f12088951c580c8c2090ec4a4",
+              "vertices": [
+                256,
+                239,
+                281,
+                266,
+                257,
+                242,
+                264,
+                269,
+                240,
+                236,
+                258,
+                283,
+                241,
+                221,
+                244,
+                219,
+                238,
+                288,
+                268,
+                209,
+                250,
+                279,
+                265,
+                213,
+                255,
+                234,
+                207,
+                235,
+                208,
+                245
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+              "topology": "a69ea1c5051c5930d0135729d30c2eb91d6f442113a8f427d7f7f7765b825994",
+              "vertices": [
+                34,
+                37,
+                22,
+                61,
+                44,
+                39,
+                25,
+                41,
+                179,
+                24,
+                36,
+                60,
+                33,
+                58,
+                43,
+                180,
+                35,
+                116,
+                65,
+                28,
+                21,
+                57,
+                38,
+                12,
+                59,
+                124,
+                42,
+                123,
+                13,
+                1
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.ip-i.left",
+        "other": "wsfive.anatomy.joint.ip-i.right",
+        "label": "IP I · Thumb",
+        "group": "Thumb interphalangeal",
+        "region": "Proximal head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+          "wsfive.anatomy.bone.manual-distal-phalanx-i.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+              "topology": "a69ea1c5051c5930d0135729d30c2eb91d6f442113a8f427d7f7f7765b825994",
+              "vertices": [
+                171,
+                152,
+                109,
+                107,
+                198,
+                165,
+                151,
+                187,
+                185,
+                186,
+                114,
+                188,
+                153,
+                195,
+                160,
+                197,
+                155,
+                168,
+                93
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.left",
+              "topology": "0100fb7adafec7d551f0a618df15771d127e661c22428e41b523d0614dddd717",
+              "vertices": [
+                92,
+                3,
+                93,
+                172,
+                7,
+                2,
+                58,
+                159,
+                6,
+                145,
+                31,
+                147,
+                12,
+                59,
+                94,
+                173,
+                61,
+                174,
+                95
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-ii.left",
+        "other": "wsfive.anatomy.joint.cmc-ii.right",
+        "label": "CMC II · Index",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.trapezium.left",
+          "wsfive.anatomy.bone.trapezoid.left",
+          "wsfive.anatomy.bone.capitate.left",
+          "wsfive.anatomy.bone.metacarpal-ii.left"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-ii.left",
+        "other": "wsfive.anatomy.joint.mcp-ii.right",
+        "label": "MCP II · Index",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-ii.left",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-ii.left",
+              "topology": "27d9ac0264f244bf8ec0065488201860108af772bbe391f53017731039aa9601",
+              "vertices": [
+                312,
+                345,
+                287,
+                315,
+                317,
+                386,
+                286,
+                306,
+                307,
+                316,
+                387,
+                338,
+                384,
+                285,
+                344,
+                319,
+                284,
+                290,
+                318,
+                383,
+                280,
+                385
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+              "topology": "3bf5013f609ea116ee09bc8330ea1461e4c1bf9575931e34026d0f0fbe6404df",
+              "vertices": [
+                15,
+                50,
+                11,
+                34,
+                36,
+                59,
+                12,
+                9,
+                33,
+                6,
+                16,
+                37,
+                198,
+                0,
+                64,
+                49,
+                8,
+                13,
+                51,
+                200,
+                76,
+                7,
+                14,
+                35
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-ii.left",
+        "other": "wsfive.anatomy.joint.pip-ii.right",
+        "label": "PIP II · Index",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+          "wsfive.anatomy.bone.manual-middle-phalanx-ii.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+              "topology": "3bf5013f609ea116ee09bc8330ea1461e4c1bf9575931e34026d0f0fbe6404df",
+              "vertices": [
+                181,
+                148,
+                188,
+                187,
+                161,
+                195,
+                182,
+                159,
+                163,
+                140,
+                139,
+                116,
+                209,
+                208,
+                143,
+                146,
+                210,
+                185,
+                147,
+                145,
+                158,
+                221,
+                197,
+                184,
+                138,
+                193,
+                191,
+                117,
+                203,
+                192
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+              "topology": "ff04ff22b7a3af0303b3321ea3d7cde6881679d6c960af3bcb4107eb93fafa88",
+              "vertices": [
+                50,
+                26,
+                51,
+                54,
+                94,
+                53,
+                49,
+                163,
+                164,
+                24,
+                40,
+                10,
+                19,
+                9,
+                7,
+                6,
+                16,
+                5,
+                25,
+                155,
+                156,
+                17,
+                48,
+                173,
+                172,
+                91,
+                21,
+                96,
+                8,
+                13
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-ii.left",
+        "other": "wsfive.anatomy.joint.dip-ii.right",
+        "label": "DIP II · Index",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+          "wsfive.anatomy.bone.manual-distal-phalanx-ii.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+              "topology": "ff04ff22b7a3af0303b3321ea3d7cde6881679d6c960af3bcb4107eb93fafa88",
+              "vertices": [
+                149,
+                184,
+                144,
+                143,
+                105,
+                88,
+                145,
+                183,
+                147,
+                148,
+                187,
+                153,
+                131,
+                150,
+                170,
+                169,
+                89,
+                146,
+                107,
+                128,
+                130,
+                104,
+                129,
+                142,
+                151,
+                185,
+                127,
+                132,
+                85,
+                84
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.left",
+              "topology": "a09dc3532dd2f6d98634233c82daee192520b8538de5793dbf3aacd308acabc8",
+              "vertices": [
+                87,
+                80,
+                33,
+                26,
+                83,
+                52,
+                179,
+                188,
+                94,
+                47,
+                92,
+                11,
+                170,
+                186,
+                88,
+                34,
+                82,
+                45,
+                48,
+                27,
+                173,
+                46,
+                28,
+                41,
+                29,
+                81,
+                24,
+                187,
+                90,
+                40
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-iii.left",
+        "other": "wsfive.anatomy.joint.cmc-iii.right",
+        "label": "CMC III · Middle",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.left",
+          "wsfive.anatomy.bone.metacarpal-iii.left"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-ii-iii.left",
+        "other": "wsfive.anatomy.joint.intermetacarpal-ii-iii.right",
+        "label": "Bases II–III",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-ii.left",
+          "wsfive.anatomy.bone.metacarpal-iii.left"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-iii.left",
+        "other": "wsfive.anatomy.joint.mcp-iii.right",
+        "label": "MCP III · Middle",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iii.left",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-iii.left",
+              "topology": "9ae217a8b2ebce16cf282ae0ffd4ea669254e71dcfc0e4b4e571497ed99158a7",
+              "vertices": [
+                280,
+                344,
+                246,
+                237,
+                281,
+                348,
+                296,
+                346,
+                333,
+                293,
+                276,
+                332,
+                235,
+                238,
+                236,
+                245,
+                247,
+                184,
+                345,
+                347
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+              "topology": "e6d8fa01a352b058289b5ccfee6b5fb2a43014b9373850327ace3bfc05c0fdf6",
+              "vertices": [
+                35,
+                78,
+                39,
+                7,
+                41,
+                36,
+                40,
+                42,
+                79,
+                55,
+                57,
+                44,
+                53,
+                38,
+                232,
+                33,
+                37,
+                233,
+                43,
+                5,
+                25,
+                14,
+                113
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-iii.left",
+        "other": "wsfive.anatomy.joint.pip-iii.right",
+        "label": "PIP III · Middle",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+          "wsfive.anatomy.bone.manual-middle-phalanx-iii.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+              "topology": "e6d8fa01a352b058289b5ccfee6b5fb2a43014b9373850327ace3bfc05c0fdf6",
+              "vertices": [
+                182,
+                228,
+                150,
+                202,
+                184,
+                186,
+                146,
+                152,
+                260,
+                223,
+                145,
+                245,
+                185,
+                259,
+                221,
+                142,
+                244,
+                149,
+                243,
+                141,
+                207,
+                176,
+                263,
+                262,
+                231,
+                229,
+                180,
+                183,
+                151,
+                203
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+              "topology": "feb61d744806c4b7085de66261c4e5f949589ace75e5bab9f1b2e61c7ff952e4",
+              "vertices": [
+                29,
+                92,
+                5,
+                44,
+                203,
+                17,
+                30,
+                210,
+                43,
+                86,
+                213,
+                3,
+                33,
+                201,
+                13,
+                16,
+                97,
+                95,
+                22,
+                94,
+                89,
+                19,
+                34,
+                31,
+                4,
+                85,
+                87,
+                101,
+                50,
+                88
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-iii.left",
+        "other": "wsfive.anatomy.joint.dip-iii.right",
+        "label": "DIP III · Middle",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+          "wsfive.anatomy.bone.manual-distal-phalanx-iii.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+              "topology": "feb61d744806c4b7085de66261c4e5f949589ace75e5bab9f1b2e61c7ff952e4",
+              "vertices": [
+                115,
+                82,
+                116,
+                114,
+                216,
+                217,
+                120,
+                83,
+                77,
+                167,
+                111,
+                79,
+                179,
+                177,
+                119,
+                181,
+                122,
+                124,
+                78,
+                189,
+                80,
+                182,
+                225,
+                188,
+                227,
+                228,
+                176,
+                186,
+                174,
+                183
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.left",
+              "topology": "4d2156239bea274c7db8934f59e9e5fd6a65873ae2055be6f9df43d30147e962",
+              "vertices": [
+                11,
+                10,
+                142,
+                21,
+                1,
+                137,
+                65,
+                153,
+                24,
+                144,
+                143,
+                106,
+                72,
+                93,
+                34,
+                64,
+                151,
+                45,
+                75,
+                102,
+                163,
+                136,
+                0,
+                135,
+                25,
+                145,
+                2,
+                15,
+                167,
+                168
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-iv.left",
+        "other": "wsfive.anatomy.joint.cmc-iv.right",
+        "label": "CMC IV · Ring",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "group",
+        "participants": [
+          "wsfive.anatomy.bone.capitate.left",
+          "wsfive.anatomy.bone.hamate.left",
+          "wsfive.anatomy.bone.metacarpal-iv.left"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-iii-iv.left",
+        "other": "wsfive.anatomy.joint.intermetacarpal-iii-iv.right",
+        "label": "Bases III–IV",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iii.left",
+          "wsfive.anatomy.bone.metacarpal-iv.left"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-iv.left",
+        "other": "wsfive.anatomy.joint.mcp-iv.right",
+        "label": "MCP IV · Ring",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iv.left",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-iv.left",
+              "topology": "408432a514b8f8a6fef6f19aeb374f969e01ab1748dd38c66ad5f74495a117eb",
+              "vertices": [
+                34,
+                259,
+                189,
+                258,
+                182,
+                181,
+                31,
+                35,
+                262,
+                314,
+                75,
+                29,
+                33,
+                190,
+                191,
+                109,
+                261
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+              "topology": "3d21025eef54f599ccdc0e3ecc8e5269cc77959aed0cdb197ceeace1a539d9fe",
+              "vertices": [
+                23,
+                111,
+                116,
+                78,
+                75,
+                3,
+                190,
+                113,
+                112,
+                114,
+                25,
+                42,
+                115,
+                117,
+                39,
+                84,
+                40,
+                21
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-iv.left",
+        "other": "wsfive.anatomy.joint.pip-iv.right",
+        "label": "PIP IV · Ring",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+          "wsfive.anatomy.bone.manual-middle-phalanx-iv.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+              "topology": "3d21025eef54f599ccdc0e3ecc8e5269cc77959aed0cdb197ceeace1a539d9fe",
+              "vertices": [
+                187,
+                204,
+                184,
+                189,
+                147,
+                185,
+                145,
+                148,
+                105,
+                143,
+                71,
+                175,
+                68,
+                102,
+                188,
+                198,
+                70,
+                178,
+                106,
+                199,
+                179,
+                186,
+                146,
+                144,
+                103,
+                69,
+                142,
+                182,
+                101,
+                104
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+              "topology": "900d49c4812d2f6aafc0ebbb1bd0813758f978cadacb1200d60dcf090449aed3",
+              "vertices": [
+                131,
+                133,
+                107,
+                127,
+                108,
+                125,
+                129,
+                123,
+                104,
+                105,
+                132,
+                198,
+                126,
+                106,
+                128,
+                197,
+                76,
+                102,
+                8,
+                5,
+                75,
+                77,
+                103,
+                74,
+                30,
+                28,
+                143,
+                73,
+                189,
+                122
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-iv.left",
+        "other": "wsfive.anatomy.joint.dip-iv.right",
+        "label": "DIP IV · Ring",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+          "wsfive.anatomy.bone.manual-distal-phalanx-iv.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+              "topology": "900d49c4812d2f6aafc0ebbb1bd0813758f978cadacb1200d60dcf090449aed3",
+              "vertices": [
+                120,
+                168,
+                70,
+                69,
+                118,
+                66,
+                117,
+                72,
+                97,
+                188,
+                68,
+                24,
+                167,
+                116,
+                169,
+                214,
+                215,
+                96,
+                21,
+                95,
+                23,
+                71,
+                99,
+                115,
+                196,
+                171,
+                163,
+                213,
+                67,
+                20
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.left",
+              "topology": "c46fb82076331c4dfb477e0f14d506dcf7d13217d640b0082fae7f75e631155d",
+              "vertices": [
+                76,
+                130,
+                82,
+                131,
+                28,
+                8,
+                129,
+                80,
+                25,
+                103,
+                102,
+                30,
+                27,
+                114,
+                48,
+                6,
+                4,
+                29,
+                49,
+                128,
+                75,
+                47,
+                41,
+                73,
+                31,
+                3,
+                26,
+                7,
+                5,
+                40
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.cmc-v.left",
+        "other": "wsfive.anatomy.joint.cmc-v.right",
+        "label": "CMC V · Little",
+        "group": "Carpometacarpal",
+        "region": "Carpus to metacarpal base",
+        "classification": "Synovial · functionally plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.hamate.left",
+          "wsfive.anatomy.bone.metacarpal-v.left"
+        ],
+        "source": "carpometacarpal-cmc-joints",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.intermetacarpal-iv-v.left",
+        "other": "wsfive.anatomy.joint.intermetacarpal-iv-v.right",
+        "label": "Bases IV–V",
+        "group": "Intermetacarpal",
+        "region": "Between adjacent metacarpal bases",
+        "classification": "Synovial plane",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-iv.left",
+          "wsfive.anatomy.bone.metacarpal-v.left"
+        ],
+        "source": "the-metacarpal-bones",
+        "views": [],
+        "status": "context-only",
+        "limitation": "Overlapping wrist or base anatomy. No validated surface boundaries."
+      },
+      {
+        "id": "wsfive.anatomy.joint.mcp-v.left",
+        "other": "wsfive.anatomy.joint.mcp-v.right",
+        "label": "MCP V · Little",
+        "group": "Metacarpophalangeal",
+        "region": "Metacarpal head to proximal phalanx base",
+        "classification": "Synovial condyloid",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.metacarpal-v.left",
+          "wsfive.anatomy.bone.manual-proximal-phalanx-v.left"
+        ],
+        "source": "metacarpophalangeal-mcp-joints",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.metacarpal-v.left",
+              "topology": "cb06d43bb150968e172fe2c52450569b3edc5ca694d77fd65c4712f18d84e148",
+              "vertices": [
+                62,
+                36,
+                34,
+                163,
+                96,
+                61,
+                8,
+                59,
+                178,
+                97,
+                6,
+                167,
+                94,
+                168,
+                7,
+                35,
+                84,
+                38,
+                63,
+                40,
+                93,
+                95,
+                41,
+                92,
+                37,
+                91,
+                58
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+              "topology": "763d1b834157aec336dae3345038a283cea128f19b6c5e80110780ae84e195cb",
+              "vertices": [
+                47,
+                5,
+                141,
+                43,
+                91,
+                123,
+                62,
+                59,
+                154,
+                57,
+                127,
+                139,
+                2,
+                140,
+                6,
+                3,
+                93,
+                94,
+                4,
+                89,
+                45,
+                124,
+                61,
+                90
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.pip-v.left",
+        "other": "wsfive.anatomy.joint.pip-v.right",
+        "label": "PIP V · Little",
+        "group": "Proximal interphalangeal",
+        "region": "Proximal head to middle phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+          "wsfive.anatomy.bone.manual-middle-phalanx-v.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+              "topology": "763d1b834157aec336dae3345038a283cea128f19b6c5e80110780ae84e195cb",
+              "vertices": [
+                56,
+                153,
+                40,
+                41,
+                149,
+                35,
+                79,
+                42,
+                78,
+                156,
+                38,
+                84,
+                34,
+                81,
+                152,
+                52,
+                33,
+                80,
+                77,
+                148,
+                32,
+                162,
+                119,
+                54,
+                76,
+                85,
+                82,
+                36,
+                53,
+                39
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+              "topology": "fc967d9df498731d17f37ac5e03ebcba9b1cd7318c66fb8241a88d0089e719c4",
+              "vertices": [
+                63,
+                18,
+                133,
+                19,
+                80,
+                20,
+                134,
+                135,
+                23,
+                17,
+                132,
+                115,
+                16,
+                131,
+                60,
+                159,
+                158,
+                81,
+                106,
+                130,
+                15,
+                78,
+                175,
+                117,
+                14,
+                108,
+                151,
+                64,
+                152,
+                129
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "wsfive.anatomy.joint.dip-v.left",
+        "other": "wsfive.anatomy.joint.dip-v.right",
+        "label": "DIP V · Little",
+        "group": "Distal interphalangeal",
+        "region": "Middle head to distal phalanx base",
+        "classification": "Synovial hinge",
+        "scope": "individual",
+        "participants": [
+          "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+          "wsfive.anatomy.bone.manual-distal-phalanx-v.left"
+        ],
+        "source": "interphalangeal-joints-of-the-hand",
+        "views": [
+          "dorsal",
+          "palmar"
+        ],
+        "status": "technical-only",
+        "limitation": "Approximate meeting of bone ends only. No cartilage or surface segmentation.",
+        "attachment": {
+          "rule": "opposed-ends.1",
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "anchors": [
+            {
+              "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+              "topology": "fc967d9df498731d17f37ac5e03ebcba9b1cd7318c66fb8241a88d0089e719c4",
+              "vertices": [
+                146,
+                50,
+                99,
+                58,
+                69,
+                68,
+                97,
+                170,
+                169,
+                73,
+                190,
+                128,
+                191,
+                148,
+                52,
+                91,
+                49,
+                145,
+                55,
+                102,
+                101,
+                98,
+                74,
+                70,
+                166,
+                92,
+                167,
+                96,
+                57,
+                48
+              ]
+            },
+            {
+              "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.left",
+              "topology": "6692c1268733f942aa78f7cf7b74dd8f1d0c7c4d58fa8585688e86af557a16fe",
+              "vertices": [
+                0,
+                42,
+                114,
+                11,
+                9,
+                70,
+                142,
+                10,
+                39,
+                113,
+                112,
+                37,
+                1,
+                8,
+                107,
+                106,
+                105,
+                20,
+                43,
+                115,
+                116,
+                103,
+                3,
+                2,
+                102,
+                101,
+                79,
+                6,
+                81,
+                73
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

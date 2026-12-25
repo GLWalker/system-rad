@@ -77,7 +77,7 @@ const frag='#version 300 es\n'+
 const quad='#version 300 es\n'+
  'out vec2 uv;void main(){uv=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(uv*2.-1.,0.,1.);}'
 const finish='#version 300 es\n'+
- 'precision highp float;uniform sampler2D scene;uniform vec3 base,light,accent;uniform float selected;uniform bool ghost;uniform vec2 pixel;in vec2 uv;out vec4 color;void main(){vec4 a=texture(scene,uv);vec3 bg=mix(base,light,max(0.,1.-1.8*length(uv-.5)));vec3 col=a.a>.001?a.rgb:bg;if(ghost&&abs(a.a*255.-selected)>.5)col=mix(bg,col,.28);if(selected>0.&&abs(a.a*255.-selected)>.5){for(int i=0;i<8;i++){float t=float(i)*.785398;if(abs(texture(scene,uv+pixel*vec2(cos(t),sin(t))).a*255.-selected)<.5)col=accent;}}color=vec4(col,1.);}'
+ 'precision highp float;uniform sampler2D scene;uniform vec3 base,light,accent;uniform float selected;uniform bool ghost;uniform highp uint members;uniform vec2 pixel;in vec2 uv;out vec4 color;void main(){vec4 a=texture(scene,uv);vec3 bg=mix(base,light,max(0.,1.-1.8*length(uv-.5)));vec3 col=a.a>.001?a.rgb:bg;if(ghost&&(members&(1u<<uint(round(a.a*255.))))==0u)col=mix(bg,col,.28);if(selected>0.&&abs(a.a*255.-selected)>.5){for(int i=0;i<8;i++){float t=float(i)*.785398;if(abs(texture(scene,uv+pixel*vec2(cos(t),sin(t))).a*255.-selected)<.5)col=accent;}}color=vec4(col,1.);}'
 export function renderer(canvas){
  const g=canvas.getContext('webgl2',{antialias:false,alpha:false,depth:false,preserveDrawingBuffer:false})
  if(!g)throw Error('WebGL2 unavailable')
@@ -99,7 +99,7 @@ export function renderer(canvas){
  const model=program(vert,frag),display=program(quad,finish)
  const loc=(p,k)=>g.getUniformLocation(p,k)
  const U=Object.fromEntries(['x','y','z','code','tint'].map(k=>[k,loc(model,k)]))
- const A=Object.fromEntries(['base','light','accent','selected','pixel','ghost'].map(k=>[k,loc(display,k)]))
+ const A=Object.fromEntries(['base','light','accent','selected','pixel','ghost','members'].map(k=>[k,loc(display,k)]))
  const fb=own('Framebuffer'),tex=own('Texture'),depth=own('Renderbuffer')
  g.bindTexture(g.TEXTURE_2D,tex)
  for(let k of [g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,k,g.NEAREST)
@@ -142,17 +142,18 @@ export function renderer(canvas){
   // Split depth only in Ghosted. Each layer retains self-occlusion and exact picking IDs.
   // Compositing the nearest context surface once avoids accumulating opacity through back faces.
   if(ghost)g.depthRange(.5,1)
-  let mark=0
+  let mark=0,members=0
   for(let item of items){
-   if(only&&selected!==item.id)continue
-   if(selected===item.id){mark=item.code;if(ghost)g.depthRange(0,.49)}
-   g.uniform3fv(U.tint,selected===item.id?[.22,.96,1]:[1,.935,.8])
+   const highlighted=Array.isArray(selected)?selected.includes(item.id):selected===item.id
+   if(only&&!highlighted)continue
+   if(highlighted){members|=1<<item.code;if(!Array.isArray(selected))mark=item.code;if(ghost)g.depthRange(0,.49)}
+   g.uniform3fv(U.tint,highlighted?[.22,.96,1]:[1,.935,.8])
    g.uniform1f(U.code,item.code);g.bindVertexArray(item.vao);g.drawElements(g.TRIANGLES,item.count,g.UNSIGNED_INT,0)
-   if(ghost&&selected===item.id)g.depthRange(.5,1)
+   if(ghost&&highlighted)g.depthRange(.5,1)
   }
   if(ghost)g.depthRange(0,1)
   g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,null);g.disable(g.DEPTH_TEST)
-  g.useProgram(display);g.uniform1i(A.ghost,ghost?1:0);g.uniform1f(A.selected,mark);g.uniform2f(A.pixel,1.65*ratio/width,1.65*ratio/height)
+  g.useProgram(display);g.uniform1ui(A.members,members);g.uniform1i(A.ghost,ghost?1:0);g.uniform1f(A.selected,mark);g.uniform2f(A.pixel,1.65*ratio/width,1.65*ratio/height)
   for(let k of ['base','light','accent'])g.uniform3fv(A[k],colors[k])
   g.drawArrays(g.TRIANGLES,0,3)
   return rows
@@ -176,5 +177,23 @@ export function renderer(canvas){
   for(let i=7;i<px.length;i+=4)if(px[i]!==code)return {status:'ambiguous'}
   return items[code-1]?{status:'valid',id:items[code-1].id}:{status:'empty'}
  }
- return {bind,hit,region,draw,stats:()=>({resources:objects.length+lifetime.length}),dispose(){release(objects);release(lifetime);items=[];g.useProgram(null)}}
+ // Read the opaque ID buffer, never the displayed colors or the overlay.
+ function interfaceVisible(x,y,r,parents){
+  const box=canvas.getBoundingClientRect(),scale=width/box.width
+  const n=Math.max(2,Math.round(r*scale)),size=2*n+1
+  const u=Math.floor(x*scale)-n,v=height-1-Math.floor(y*height/box.height)-n
+  if(u<0||v<0||u+size>width||v+size>height)return false
+  const px=new Uint8Array(size*size*4),count=[0,0]
+  g.bindFramebuffer(g.FRAMEBUFFER,fb)
+  g.readPixels(u,v,size,size,g.RGBA,g.UNSIGNED_BYTE,px)
+  g.bindFramebuffer(g.FRAMEBUFFER,null)
+  for(let i=3;i<px.length;i+=4){
+   if(!px[i])continue
+   const slot=parents.indexOf(items[px[i]-1]?.id)
+   if(slot<0)return false
+   count[slot]++
+  }
+  return Math.min(...count)>=size*size*.05
+ }
+ return {bind,hit,region,interfaceVisible,draw,stats:()=>({resources:objects.length+lifetime.length}),dispose(){release(objects);release(lifetime);items=[];g.useProgram(null)}}
 }

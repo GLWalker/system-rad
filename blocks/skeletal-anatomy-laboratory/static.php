@@ -36,6 +36,17 @@ defined( 'ABSPATH' ) || exit;
 			<?php endif; ?>
 		</details>
 	<?php endforeach; ?>
+	<h2><?php esc_html_e( 'Joint directory', 'system-rad' ); ?></h2>
+	<p><?php esc_html_e( 'Participating bones provide context only. These plates do not mark joint boundaries.', 'system-rad' ); ?></p>
+	<?php $labels = array_column( $data['items'], 'label', 'id' ); ?>
+	<?php foreach ( $joints['items'] as $joint ) : ?>
+		<details>
+			<summary><?php echo esc_html( $joint['group'] . ' · ' . $joint['label'] ); ?></summary>
+			<p><?php echo esc_html( $joint['region'] . ' · ' . $joint['classification'] . ' · ' . $joint['scope'] ); ?></p>
+			<p><?php echo esc_html( implode( ', ', array_map( static fn( $id ) => $labels[ $id ], $joint['participants'] ) ) ); ?></p>
+			<p><?php echo esc_html( $joint['limitation'] ); ?></p>
+		</details>
+	<?php endforeach; ?>
 	<p><?php esc_html_e( 'BodyParts3D 4.0 PART-OF · Publisher reports 99% polygon reduction. Radius and ulna show the uncapped distal 30% only. Both sides were supplied. Specimen independence is unknown. Fixed pose, no clinical projections or verified landmarks, surfaces, disc or cartilage.', 'system-rad' ); ?></p>
 	<p><?php echo esc_html( $data['credit'] ); ?>
 		<a href="<?php echo esc_url( $data['notice'] ); ?>" rel="noreferrer">Publisher notice</a>

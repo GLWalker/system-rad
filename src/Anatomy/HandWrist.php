@@ -9,6 +9,7 @@ defined( 'ABSPATH' ) || exit;
 /** Digest-pinned teaching derivatives exported from the validated M2 catalog. */
 final class HandWrist {
 	private const FILES = [
+		'joints.json' => 'f862f336bed087269715db561b0ee3c70603ea77728865f72eef5a693f60fc9a',
 		'left-dorsal.png' => 'bfc7ec6e05795d7ac16c73c96010355a258201e0ad3b63dd51d3ff756cd8ab60',
 		'left-palmar.png' => 'b00d35769411602560d165ab2938bd956d6958f445af4cd4c36807992c368d1d',
 		'left-radial.png' => '44571c016f04131f26c0e9a340f95a91426165fa28274b1fd298c86bc710ec6a',
@@ -25,7 +26,7 @@ final class HandWrist {
 	];
 
 	public static function valid_request( string $key ): bool {
-		return 1 === preg_match( '~\A(?:(?:catalog|practice|geometry)/(?:right|left)|(?:plate|still)/(?:right|left)/(?:dorsal|palmar|radial|ulnar))\z~D', $key );
+		return 1 === preg_match( '~\A(?:(?:catalog|practice|geometry|joints)/(?:right|left)|(?:plate|still)/(?:right|left)/(?:dorsal|palmar|radial|ulnar))\z~D', $key );
 	}
 
 	private static function demand( bool $ok ): void {
@@ -56,6 +57,97 @@ final class HandWrist {
 		}
 		return $data;
 	}
+
+	/** Teaching relationships only. No scoring or independent spatial approval. */
+	public function joints( string $side ): array {
+		$bones = array_column( $this->snapshot( $side )['items'], null, 'id' );
+		$registry = $this->records( 'joints' );
+		$data = $registry[ $side ];
+		$opposite = 'left' === $side ? 'right' : 'left';
+		$others = array_column( $registry[ $opposite ]['items'], null, 'id' );
+		self::demand( 1 === $data['version'] && $side === $data['side'] && 'trial.1' === $data['revision']
+			&& self::FILES[ $side . '.glb' ] === $data['sha'] );
+		$seen = [];
+		foreach ( $data['items'] as $row ) {
+			$id = $row['id'];
+			$other = $others[ $row['other'] ];
+			$parts = $row['participants'];
+			self::demand( ! isset( $seen[ $id ] ) && $other['other'] === $id && $row['label'] === $other['label']
+				&& count( array_unique( $parts ) ) >= 2 && count( $parts ) === count( $other['participants'] ) );
+			$seen[ $id ] = true;
+			foreach ( $parts as $i => $part ) {
+				self::demand( isset( $bones[ $part ] ) && $bones[ $part ]['other'] === $other['participants'][ $i ] );
+			}
+			if ( 'context-only' === $row['status'] ) {
+				self::demand( empty( $row['views'] ) && ! isset( $row['attachment'] ) );
+				continue;
+			}
+			$anchors = $row['attachment']['anchors'];
+			self::demand( 'technical-only' === $row['status'] && 'individual' === $row['scope']
+				&& 2 === count( $parts ) && $parts === array_column( $anchors, 'parent' )
+				&& $row['views'] && ! array_diff( $row['views'], [ 'dorsal', 'palmar' ] ) );
+			foreach ( $anchors as $anchor ) {
+				self::demand( $bones[ $anchor['parent'] ]['topology'] === $anchor['topology'] );
+			}
+		}
+		return $data;
+	}
+
+	/** Read-only relationship graph for catalog consumers. No spatial approvals are imported. */
+	public function joint_catalog(): Catalog {
+		$region = 'wsfive.anatomy.region.hand-wrist';
+		$db = [
+			'schema' => 1,
+			'versions' => [
+				'content' => 'joints.1', 'terminology' => 'teaching.1', 'geometry' => 'trial.1',
+				'transforms' => 'retained.1', 'annotations' => 'none',
+			],
+			'concepts' => [ [
+				'id' => $region, 'category' => 'region', 'label' => 'Hand & Wrist',
+				'definition' => 'Hand and distal forearm', 'lifecycle' => 'active',
+			] ],
+			'instances' => [], 'terms' => [], 'relations' => [], 'rights' => [], 'sources' => [],
+			'frames' => [], 'representations' => [], 'annotations' => [], 'reviews' => [], 'migrations' => [],
+		];
+		foreach ( [ 'right', 'left' ] as $side ) {
+			$rows = [ 'bone' => $this->snapshot( $side ), 'joint' => $this->joints( $side ) ];
+			foreach ( $rows as $category => $snapshot ) {
+				foreach ( $snapshot['items'] as $row ) {
+					$id = $row['id'];
+					self::demand( str_ends_with( $id, '.' . $side ) );
+					$concept = substr( $id, 0, -strlen( $side ) - 1 );
+					$reference = $row['source'] ?? 'BodyParts3D 4.0 PART-OF';
+					if ( 'right' === $side ) {
+						$db['concepts'][] = [
+							'id' => $concept, 'category' => $category, 'label' => $row['label'],
+							'definition' => $row['region'], 'lifecycle' => 'active', 'group' => $row['group'],
+							'classification' => $row['classification'] ?? null, 'scope' => $row['scope'] ?? null,
+						];
+						$db['terms'][] = [
+							'id' => 'term.' . $concept, 'concept' => $concept, 'label' => $row['label'],
+							'language' => 'en', 'kind' => 'preferred', 'authority' => 'WSFive teaching vocabulary',
+							'edition' => '1', 'citation' => $reference, 'verification' => 'pending', 'reuse' => 'permitted',
+						];
+					}
+					$db['instances'][] = [
+						'id' => $id, 'concept' => $concept, 'side' => $side, 'regions' => [ $region ],
+						'missing' => isset( $row['limitation'] ) ? [ $row['limitation'] ] : [],
+					];
+					foreach ( [ 'counterpart' => [ $row['other'] ], 'participant' => $row['participants'] ?? [] ] as $type => $ids ) {
+						foreach ( $ids as $to ) {
+							$db['relations'][] = [
+								'id' => "edge.$type.$id.$to", 'type' => $type, 'from' => $id, 'to' => $to,
+								'evidence' => $reference, 'review' => 'pending', 'scope' => 'regional',
+								'role' => 'participant' === $type ? 'bony context' : 'contralateral',
+							];
+						}
+					}
+				}
+			}
+		}
+		return new Catalog( static fn() => $db );
+	}
+
 
 	public function practice( string $side ): array {
 		$items = array_column( $this->snapshot( $side )['items'], null, 'id' );

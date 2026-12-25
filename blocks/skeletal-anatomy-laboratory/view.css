@@ -80,6 +80,11 @@
 .sr-hand-wrist .brief{display:none;background:var(--panel);padding:.6rem .9rem;font-weight:600}
 .sr-hand-wrist .pin{position:absolute;z-index:2;width:12px;height:12px;border:1px solid white;box-shadow:0 0 0 1px #101d2b,0 2px 5px #0009;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);pointer-events:none}
 .sr-hand-wrist .pin::after{content:"";width:8px;height:8px;border-radius:50%;background:#ff573d;box-shadow:0 0 0 1.5px #101d2b}
+.sr-hand-wrist .joint-ring,.sr-hand-wrist .joint-mode .pin:not(.aim){
+ position:absolute;z-index:2;width:16px;height:16px;border:3px solid #ff573d;box-shadow:0 0 0 1px #101d2b,inset 0 0 0 1px #101d2b;
+ border-radius:50%;transform:translate(-50%,-50%);pointer-events:none
+}
+.sr-hand-wrist .joint-mode .pin:not(.aim)::after{display:none}
 .sr-hand-wrist .pin.aim::after{width:4px;height:4px;background:white}
 .sr-hand-wrist .identifying .status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sr-hand-wrist .practice .choices button[aria-pressed=true]::after{content:" ✓"}
@@ -105,6 +110,8 @@
 @container hw (max-width:870px){
  .sr-hand-wrist .bar .set{flex:1 1 42%;display:grid;grid-template-columns:1fr 1fr}
  .sr-hand-wrist .bar .set span{grid-column:1/-1}
+ .sr-hand-wrist .bar .subject{flex-basis:100%}
+ .sr-hand-wrist .bar .subject+.set{padding-left:0;border-left:0}
  .sr-hand-wrist .bar .set+.set{padding-left:var(--gap)}
  .sr-hand-wrist .selection .set{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}
  .sr-hand-wrist .selection button{font-size:.84rem;padding:.25rem}

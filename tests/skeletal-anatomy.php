@@ -62,3 +62,21 @@ foreach ( [ 'catalog/right', 'practice/left', 'geometry/right', 'plate/right/rad
 foreach ( [ '', 'catalog/both', 'geometry/../right', 'geometry/%2e%2e', 'practice/left/x', 'master/right', 'plate/right/ap', "still/left/dorsal\n", 'pairs.json' ] as $key ) {
 	expect_result( HandWrist::valid_request( $key ), false );
 }
+
+$catalog = $provider->joint_catalog();
+foreach ( [ 'left', 'right' ] as $side ) {
+	$rows = $provider->joints( $side )['items'];
+	expect_result( 31 === count( $catalog->region( 'wsfive.anatomy.region.hand-wrist', $side, 'joint' ) ), true );
+	expect_result( 14 === count( array_filter( array_column( $rows, 'views' ) ) ), true );
+	foreach ( $rows as $row ) {
+		$id = $row['id'];
+		expect_result( $row['other'] === $catalog->relations( $id, 'counterpart' )[0]['to'], true );
+		$parts = array_column( $catalog->relations( $id, 'participant' ), 'to' );
+		expect_result( ! array_diff( $row['participants'], $parts ) && count( $parts ) === count( $row['participants'] ), true );
+		expect_result( $catalog->eligibility( $id, 'trial', 'trial.1' )['eligible'], false );
+		foreach ( [ 'dorsal', 'palmar', 'radial', 'ulnar' ] as $view ) {
+			$context = [ 'pose' => 'retained.1', 'view' => $view, 'interaction' => 'touch' ];
+			expect_result( $catalog->eligibility( $id, 'trial', 'trial.1', $context )['eligible'], false );
+		}
+	}
+}

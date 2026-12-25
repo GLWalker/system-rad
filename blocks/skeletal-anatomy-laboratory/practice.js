@@ -13,8 +13,7 @@ export function practice(root,state,reset,reveal,announce,records){
   root.classList.toggle('identifying',active)
   $('.teaching').hidden=active;panel.hidden=!active
   $('[data-jump]').hidden=active
-  $('.over').textContent='Hand & wrist · '+(active?'Identify':'Explore')
-  $('[data-practice]').textContent=active?'Exit Identify':'Identify'
+  $('[data-explore-mode]').setAttribute('aria-pressed',String(!active))
   $('[data-practice]').setAttribute('aria-pressed',String(active))
   canvas.setAttribute('aria-label',active?'Hand and wrist. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)
   $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':$('.guide').dataset.explore
@@ -27,7 +26,7 @@ export function practice(root,state,reset,reveal,announce,records){
   $('.choices').replaceChildren();hint.textContent='';$('.note').textContent='';$('.outcome').textContent=''
  }
  function exit(){
-  leave();reset('dorsal',false);announce('Practice ended. Explore restored.');$('[data-practice]').focus()
+  leave();reset('dorsal',false);announce('Practice ended. Explore restored.');$('[data-explore-mode]').focus()
  }
  function showPrompt(){
   $('.task').hidden=false;$('.result').hidden=true;$('.choices').replaceChildren();$('.outcome').textContent=''
@@ -61,7 +60,6 @@ export function practice(root,state,reset,reveal,announce,records){
   else hint.focus({preventScroll:true})
  }
  async function enter(){
-  if(active){exit();return}
   const {data,meshes,side,pending,enabled}=state()
   if(pending||!enabled)return
   const stamp=++epoch;active=true;form='locate';index=0;controller=new AbortController()
@@ -132,7 +130,8 @@ export function practice(root,state,reset,reveal,announce,records){
  }
  function click(b){
   const k=b.dataset
-  if('practice' in k){enter();return true}
+  if('exploreMode' in k){if(active)exit();return true}
+  if('practice' in k){if(!active)enter();return true}
   if(!active)return false
   if('reading' in k){exit();$('input').focus();announce('Explore the bone directory and inspector as a text alternative. No responses are recorded.');return true}
   if('reset' in k||k.view){exit();return 'reset' in k}

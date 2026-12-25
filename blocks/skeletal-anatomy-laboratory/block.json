@@ -1,7 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "system-rad/skeletal-anatomy-laboratory",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"title": "Skeletal Anatomy Laboratory",
 	"category": "widgets",
 	"icon": "universal-access",

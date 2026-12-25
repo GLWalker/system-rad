@@ -1,21 +1,23 @@
-import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js'
+import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.1.3'
 
-import {practice} from './practice.js?ver=0.1.2'
+import {practice} from './practice.js?ver=0.1.3'
 const cache=new Map()
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
 const views=['dorsal','palmar','radial','ulnar']
 const controls=(items,name)=>items.map(k=>'<button data-'+name+'="'+k+'" aria-pressed="false">'+title(k)+'</button>').join('')
-const ui='<div class="bar"><div><h2 class="lab-title">Skeletal Anatomy Laboratory</h2><p class="over">Hand &amp; wrist · Explore</p></div><div class="set" role="group" aria-label="Side">'+controls(['right','left'],'side')+'<button class="action" data-practice disabled aria-pressed="false">Identify</button><button data-jump>Find bone</button></div></div>'+
+const ui='<div class="bar"><h2 class="lab-title">Hand &amp; Wrist</h2><button data-jump>Find bone</button>'+
+'<div class="set" role="group" aria-label="Side"><span>Side</span>'+controls(['right','left'],'side')+'</div>'+
+'<div class="set" role="group" aria-label="Learning mode"><span>Mode</span><button data-explore-mode aria-pressed="true">Explore</button><button data-practice disabled aria-pressed="false">Identify</button></div></div>'+
 '<div class="layout"><div class="work"><div class="strip"><div class="set" role="group" aria-label="Reference view">'+controls(views,'view')+'</div><button data-reset>Reset</button></div>'+
-'<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><button data-toggle>Isolate bone</button></div>'+
+'<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><div class="set" role="group" aria-label="Bone visibility"><button data-visibility="full">Full assembly</button><button data-visibility="ghost">Ghosted context</button><button data-visibility="solo">Isolated</button></div></div>'+
 '<div class="fallback" hidden><p>Static reference only. Use the directory for bone information.</p><button data-retry>Retry 3D</button> <button data-static>Static directory</button></div>'+
 '<div class="tools" role="group" aria-label="Camera controls"><button data-mode="rotate" aria-pressed="true">Rotate</button><button data-mode="pan" aria-pressed="false">Pan</button>'+
 ['Left','Up','Down','Right'].map((x,i)=>'<button data-step="'+x+'" aria-label="Rotate '+x+'" title="Rotate '+x+'">'+'←↑↓→'[i]+'</button>').join('')+
 '<button data-zoom="-1" aria-label="Zoom out">−</button><button data-zoom="1" aria-label="Zoom in">+</button><button data-fit>Fit view</button></div>'+
 '<p class="guide quiet">Drag to rotate · Pinch or scroll to zoom · Shift + drag to pan · Tap a bone to inspect</p></div>'+
-'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p><button class="action" data-isolate disabled>Isolate bone</button></div>'+
-'<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count"></small><div class="bones"></div></div></aside>'+
+'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p></div>'+
+'<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count" aria-live="polite"></small><div class="bones"></div></div></aside>'+
 '<aside class="practice" hidden><div class="info"><p class="over scope"></p><div class="set"><button data-form="locate">Locate</button><button data-form="name">Name it</button></div>'+
 '<div class="task" hidden><h2 class="prompt" tabindex="-1"></h2><p class="method quiet"></p><div class="choices"></div></div>'+
 '<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Assisted retry</button></div>'+
@@ -36,13 +38,13 @@ export function mount(root,records){
  const $=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)]
  const canvas=$('canvas'),image=$('img'),box=$('.stage'),search=$('input'),live=$('.status')
  const stop=new AbortController(),pointers=new Map()
- let generation=0,loadHandle,disposed=false,gpu,data,meshes,cam,saved,selected=null,side='right',view='dorsal',mode='rotate',pending=false,flat=false,lost=false
+ let generation=0,loadHandle,disposed=false,gpu,data,meshes,cam,saved,ghost=false,selected=null,side='right',view='dorsal',mode='rotate',pending=false,flat=false,lost=false
  let timing={};let dirty=0,token=null,matrix=null,renderCount=0,colors,tapping=false,origin,listenCount=0
  const listen=(el,type,fn,opts={})=>{el.addEventListener(type,fn,{...opts,signal:stop.signal});listenCount++}
  let actionEpoch=0
  const exercise=practice(root,()=>({data,side,meshes,matrix,cam,canvas,gpu,view,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed}),
   (next,active)=>{
-   release();saved=null;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
+   release();saved=null;ghost=false;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
    if(active){$('.bones').replaceChildren();$('.info h2').textContent='';$('.info ul').replaceChildren();$('.limit').textContent='';$('.meta').textContent='';$('.selection strong').textContent='';$('.selection').hidden=true}
    else{directory();inspector()}
    cam=fit();paint()
@@ -70,13 +72,13 @@ export function mount(root,records){
    return (Math.abs(s)<.99?'≈ ':'')+pair[s>0?0:1]
   }
   $('.orient').textContent='↑ '+describe(cam.up)+'  ·  → '+describe(cam.r)
-  $('.badge').textContent=title(side)+' · '+(cam.rotated?'Oblique':title(view))+(saved?' · Isolated':'')
+  $('.badge').textContent=title(side)+' · '+(cam.rotated?'Oblique':title(view))+(saved?' · Isolated':ghost?' · Ghosted':'')
   press('view',cam.rotated?null:view)
  }
  function paint(){
   cancelAnimationFrame(dirty);dirty=0
   if(disposed||!gpu||!cam||flat||lost||pending)return
-  matrix=gpu.draw(cam,selected,!!saved,colors);renderCount++;axes();exercise.refresh()
+  matrix=gpu.draw(cam,selected,!!saved,colors,ghost&&!exercise.active);renderCount++;axes();exercise.refresh()
  }
  function redraw(){if(!dirty&&!disposed)dirty=requestAnimationFrame(paint)}
  function visible(){return saved?meshes.filter(m=>m.id===selected):meshes}
@@ -105,7 +107,7 @@ export function mount(root,records){
  }
  function fallback(reason){
   if(exercise.active){exercise.leave();selected=null;changeMode('rotate');directory()}
-  $('[data-practice]').disabled=true;flat=true;saved=null;canvas.hidden=true;image.hidden=false
+  $('[data-practice]').disabled=true;flat=true;saved=null;ghost=false;canvas.hidden=true;image.hidden=false
   $('.fallback').hidden=false;$('.tools').hidden=$('.guide').hidden=true
   still();inspector();live.textContent=reason
  }
@@ -113,7 +115,7 @@ export function mount(root,records){
   const item=current(),list=$('.info ul')
   $('.selection').hidden=!item||flat
   $('.selection strong').textContent=item?.label||''
-  $('[data-toggle]').textContent=saved?'Restore assembly':'Isolate bone'
+  press('visibility',saved?'solo':ghost?'ghost':'full')
   list.replaceChildren()
   $('.info h2').textContent=item?item.label:'Select a bone'
   $('.meta').textContent=title(side)+' · '+(item?item.region+' / '+item.group:'Hand & wrist')
@@ -122,27 +124,31 @@ export function mount(root,records){
   }
   list.hidden=!list.childElementCount
   $('.limit').textContent=item?((item.cropped?'Distal 30% only. ':'')+(item.other?'Counterpart · '+(side==='right'?'Left':'Right')+' '+item.label.toLowerCase()+'. ':'')+(flat?'Directory selection only.':'Bone-level selection only.')):'Use the directory to inspect hidden structures. Each side includes 27 hand bones and two distal forearm segments.'
-  const iso=$('[data-isolate]');iso.disabled=!item||pending;iso.hidden=flat;iso.textContent=saved?'Restore assembly':'Isolate bone'
   all('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===selected)))
  }
  function directory(){
   let count=0
+  const query=search.value.trim().toLowerCase(),items=data?.items||[]
+  const forearm=items.filter(i=>i.group==='Forearm').length
   const list=$('.bones');list.replaceChildren()
   for(const group of ['Carpals','Metacarpals','Phalanges','Forearm']){
-   const rows=data?.items.filter(i=>i.group===group&&(i.label+' '+group).toLowerCase().includes(search.value.trim().toLowerCase()))||[]
+   const name=group==='Forearm'?'Distal Forearm':group
+   const category=items.filter(i=>i.group===group)
+   const rows=category.filter(i=>(i.label+' '+name).toLowerCase().includes(query))
    if(!rows.length)continue
-   const h=document.createElement('h3');h.textContent=group;list.append(h)
+   const h=document.createElement('h3');h.textContent=name+' ('+(query?rows.length+' of ':'')+category.length+')';list.append(h)
    for(const i of rows){
     const b=document.createElement('button')
     b.textContent=i.label;b.dataset.id=i.id;b.setAttribute('aria-pressed',String(i.id===selected));list.append(b);count++
    }
   }
-  $('.count').textContent=count+' of '+(data?.items.length||0)+' bones'
+  $('.count').textContent=query?count+' of '+items.length+' entries match':(items.length-forearm)+' hand bones · '+forearm+' distal forearm segments'
  }
  function select(id,viaList=false){
   if(pending||!data)return
   if(id&&!data.items.some(x=>x.id===id))return
   selected=id
+  if(!id)ghost=false
   if(saved){
    if(!id)restore()
    else if(viaList)cam=fit()
@@ -155,11 +161,12 @@ export function mount(root,records){
   live.textContent=id?title(side)+' '+current().label+(saved?' isolated':' selected'):'Selection cleared'
  }
  function restore(){
+  ghost=false
   if(saved){cam=saved;view=cam.view;saved=null}
  }
  function reference(next,reset=false){
   if(pending||!data)return
-  if(reset){release();saved=null;selected=null;search.value='';directory();changeMode('rotate')}
+  if(reset){release();saved=null;ghost=false;selected=null;search.value='';directory();changeMode('rotate')}
   view=next
   if(flat)still();else cam=fit()
   inspector();redraw()
@@ -213,7 +220,7 @@ export function mount(root,records){
   drop();side=next;data=snapshot;press('side',side)
   const desired=same?old?.id:old?.other
   selected=data?.items.find(i=>i.id===desired&&(same||i.other===old.id))?.id||null
-  saved=null;search.value='';directory();inspector()
+  saved=null;ghost=ghost&&!!selected;search.value='';directory();inspector()
   if(data){
    const credit=$('.credit')
    credit.replaceChildren(document.createTextNode(data.credit+' '))
@@ -232,7 +239,7 @@ export function mount(root,records){
    if(wasSolo&&selected){saved=cam;cam=fit()}
    paint();inspector();$('[data-practice]').disabled=false
    timing={decodeMS,loadMS:performance.now()-start}
-   live.textContent=title(side)+' · '+(selected?current().label+(saved?' isolated':' selected'):old?'No counterpart available. Selection cleared.':'29 bones ready')
+   live.textContent=title(side)+' · '+(selected?current().label+(saved?' isolated':' selected'):old?'No counterpart available. Selection cleared.':'Directory ready')
   }catch{gpu?.dispose();gpu=null;fallback('3D rendering is unavailable. Static reference active.')}
  }
  function changeMode(next){
@@ -278,14 +285,18 @@ export function mount(root,records){
   if(k.step)step(k.step,mode==='pan')
   if(k.zoom)zoom(Math.pow(1.25,Number(k.zoom)))
   if('fit' in k&&cam&&!flat){cam=frameBounds(visible(),cam);redraw()}
-  if(('isolate' in k||'toggle' in k)&&selected&&!flat){
-   if(saved)restore();else{saved=cam;cam=fit()}
-   inspector();redraw();if(root.clientWidth<870)box.scrollIntoView({block:'center'});live.textContent=saved?current().label+' isolated':'Assembly restored'
+  if(k.visibility&&selected&&!flat&&!exercise.active){
+   if(k.visibility==='solo'){
+    if(!saved){ghost=false;saved=cam;cam=fit()}
+   }else{
+    restore();ghost=k.visibility==='ghost'
+   }
+   inspector();redraw();live.textContent=current().label+' · '+b.textContent
   }
  })
  listen(root,'keydown',e=>{
   if(exercise.key(e)){e.preventDefault();return}
-  if(e.key==='Escape'){release();if(saved){restore();inspector();redraw();live.textContent='Assembly restored'}return}
+  if(e.key==='Escape'){release();if(saved||ghost){restore();inspector();redraw();live.textContent='Assembly restored'}return}
   if(e.target.dataset.id||e.target===search){
    const buttons=all('[data-id]'),i=buttons.indexOf(e.target)
    if(['ArrowDown','ArrowUp'].includes(e.key)&&buttons.length){

@@ -77,7 +77,7 @@ const frag='#version 300 es\n'+
 const quad='#version 300 es\n'+
  'out vec2 uv;void main(){uv=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(uv*2.-1.,0.,1.);}'
 const finish='#version 300 es\n'+
- 'precision highp float;uniform sampler2D scene;uniform vec3 base,light,accent;uniform float selected;uniform vec2 pixel;in vec2 uv;out vec4 color;void main(){vec4 a=texture(scene,uv);vec3 col=a.a>.001?a.rgb:mix(base,light,max(0.,1.-1.8*length(uv-.5)));if(selected>0.&&abs(a.a*255.-selected)>.5){for(int i=0;i<8;i++){float t=float(i)*.785398;if(abs(texture(scene,uv+pixel*vec2(cos(t),sin(t))).a*255.-selected)<.5)col=accent;}}color=vec4(col,1.);}'
+ 'precision highp float;uniform sampler2D scene;uniform vec3 base,light,accent;uniform float selected;uniform bool ghost;uniform vec2 pixel;in vec2 uv;out vec4 color;void main(){vec4 a=texture(scene,uv);vec3 bg=mix(base,light,max(0.,1.-1.8*length(uv-.5)));vec3 col=a.a>.001?a.rgb:bg;if(ghost&&abs(a.a*255.-selected)>.5)col=mix(bg,col,.28);if(selected>0.&&abs(a.a*255.-selected)>.5){for(int i=0;i<8;i++){float t=float(i)*.785398;if(abs(texture(scene,uv+pixel*vec2(cos(t),sin(t))).a*255.-selected)<.5)col=accent;}}color=vec4(col,1.);}'
 export function renderer(canvas){
  const g=canvas.getContext('webgl2',{antialias:false,alpha:false,depth:false,preserveDrawingBuffer:false})
  if(!g)throw Error('WebGL2 unavailable')
@@ -99,7 +99,7 @@ export function renderer(canvas){
  const model=program(vert,frag),display=program(quad,finish)
  const loc=(p,k)=>g.getUniformLocation(p,k)
  const U=Object.fromEntries(['x','y','z','code','tint'].map(k=>[k,loc(model,k)]))
- const A=Object.fromEntries(['base','light','accent','selected','pixel'].map(k=>[k,loc(display,k)]))
+ const A=Object.fromEntries(['base','light','accent','selected','pixel','ghost'].map(k=>[k,loc(display,k)]))
  const fb=own('Framebuffer'),tex=own('Texture'),depth=own('Renderbuffer')
  g.bindTexture(g.TEXTURE_2D,tex)
  for(let k of [g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,k,g.NEAREST)
@@ -132,22 +132,27 @@ export function renderer(canvas){
   })
   g.bindVertexArray(null)
  }
- function draw(camera,selected,only,colors){
+ function draw(camera,selected,only,colors,ghost=false){
   resize()
   g.bindFramebuffer(g.FRAMEBUFFER,fb);g.enable(g.DEPTH_TEST)
   g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
   g.useProgram(model)
   const rows=matrix(camera,width/height)
   rows.forEach((v,i)=>g.uniform4fv(U['xyz'[i]],v))
+  // Split depth only in Ghosted. Each layer retains self-occlusion and exact picking IDs.
+  // Compositing the nearest context surface once avoids accumulating opacity through back faces.
+  if(ghost)g.depthRange(.5,1)
   let mark=0
   for(let item of items){
    if(only&&selected!==item.id)continue
-   if(selected===item.id)mark=item.code
+   if(selected===item.id){mark=item.code;if(ghost)g.depthRange(0,.49)}
    g.uniform3fv(U.tint,selected===item.id?[.22,.96,1]:[1,.935,.8])
    g.uniform1f(U.code,item.code);g.bindVertexArray(item.vao);g.drawElements(g.TRIANGLES,item.count,g.UNSIGNED_INT,0)
+   if(ghost&&selected===item.id)g.depthRange(.5,1)
   }
+  if(ghost)g.depthRange(0,1)
   g.bindVertexArray(null);g.bindFramebuffer(g.FRAMEBUFFER,null);g.disable(g.DEPTH_TEST)
-  g.useProgram(display);g.uniform1f(A.selected,mark);g.uniform2f(A.pixel,1.65*ratio/width,1.65*ratio/height)
+  g.useProgram(display);g.uniform1i(A.ghost,ghost?1:0);g.uniform1f(A.selected,mark);g.uniform2f(A.pixel,1.65*ratio/width,1.65*ratio/height)
   for(let k of ['base','light','accent'])g.uniform3fv(A[k],colors[k])
   g.drawArrays(g.TRIANGLES,0,3)
   return rows

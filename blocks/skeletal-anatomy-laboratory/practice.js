@@ -1,11 +1,12 @@
 import {resolve,project} from './targets.js'
 const cap=s=>s[0].toUpperCase()+s.slice(1)
-export function practice(root,state,reset,reveal,announce,records){
+export function practice(root,state,reset,reveal,announce,records,redraw){
  const $=s=>root.querySelector(s),canvas=$('canvas'),panel=$('.practice'),pin=$('.pin'),hint=$('.prompt'),submit=$('[data-commit]')
  const original=canvas.getAttribute('aria-label')
  let pool=[],controller,epoch=0,active=false,form='locate',index=0,q,answer,shown=false,available=false,aim,signature,options=[],retry=false
  function status(s){$('.note').textContent=s;announce(s)}
  function clear(){
+  if(form==='locate'&&answer&&!shown)redraw()
   answer=null;aim=null;pin.hidden=true;submit.disabled=true
   for(const button of panel.querySelectorAll('[data-option]'))button.setAttribute('aria-pressed','false')
  }
@@ -113,7 +114,7 @@ export function practice(root,state,reset,reveal,announce,records){
   clear()
   if(!res.id){status(res.status==='empty'?'Empty space. Select a visible bone.':'Ambiguous edge. Select farther inside one bone.');return}
   aim=[(x-r.x)/r.width,(y-r.y)/r.height];mark(aim)
-  answer=res.id;submit.disabled=false;status('Selection ready. Submit or choose again.')
+  answer=res.id;redraw();submit.disabled=false;status('Selection ready. Submit or choose again.')
  }
  function commit(){
   if(!q||shown||!answer)return
@@ -162,5 +163,8 @@ export function practice(root,state,reset,reveal,announce,records){
   aim=prev.map((v,i)=>Math.max(.01,Math.min(.99,v+offset[i]*(e.altKey?1:8)/(i?r.height:r.width))))
   mark(aim);return true
  }
- return {leave,refresh,pick,click,key,get active(){return active},get epoch(){return epoch}}
+ // A pending Locate choice is independent of the point marker and the submitted reveal.
+ return {leave,refresh,pick,click,key,
+  get pendingBone(){return active&&form==='locate'&&!shown?answer:null},
+  get active(){return active},get epoch(){return epoch}}
 }

@@ -1,6 +1,6 @@
 import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.1.3'
 
-import {practice} from './practice.js?ver=0.1.3'
+import {practice} from './practice.js?ver=0.1.4'
 const cache=new Map()
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
@@ -48,7 +48,7 @@ export function mount(root,records){
    if(active){$('.bones').replaceChildren();$('.info h2').textContent='';$('.info ul').replaceChildren();$('.limit').textContent='';$('.meta').textContent='';$('.selection strong').textContent='';$('.selection').hidden=true}
    else{directory();inspector()}
    cam=fit();paint()
-  },id=>{selected=id;paint()},msg=>{live.textContent=msg},records)
+  },id=>{selected=id;paint()},msg=>{live.textContent=msg},records,redraw)
  const press=(key,x)=>all('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(x===b.dataset[key])))
  const current=()=>data?.items.find(i=>i.id===selected)
  function palette(){
@@ -78,7 +78,7 @@ export function mount(root,records){
  function paint(){
   cancelAnimationFrame(dirty);dirty=0
   if(disposed||!gpu||!cam||flat||lost||pending)return
-  matrix=gpu.draw(cam,selected,!!saved,colors,ghost&&!exercise.active);renderCount++;axes();exercise.refresh()
+  matrix=gpu.draw(cam,exercise.pendingBone??selected,!!saved,colors,ghost&&!exercise.active);renderCount++;axes();exercise.refresh()
  }
  function redraw(){if(!dirty&&!disposed)dirty=requestAnimationFrame(paint)}
  function visible(){return saved?meshes.filter(m=>m.id===selected):meshes}

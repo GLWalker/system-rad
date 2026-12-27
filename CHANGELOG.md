@@ -1,5 +1,12 @@
 # System Rad release notes
 
+## Hand & Wrist milestone · 2026-12-27
+
+- The owner accepted [M6-R2](https://github.com/GLWalker/system-rad/commit/1f8584945b3868274f7e1393f39dcc140bea3752) as the reference implementation for the WSFive Anatomical Core.
+- Explore both hands in 3D. Select a structure or directory entry to see its name and location. Locate and Name It give immediate feedback, allow retries and offer help on request.
+- The bilateral directory contains 58 bones and segments, 62 joints and groups, and 128 landmarks. Of these, 210 support unscored practice. No targets are approved for scoring.
+- Static plates and text remain available without WebGL2. Physical phone and tablet testing, screen-reader testing and independent anatomical qualification remain open. The model supports recognition only. It is unsuitable for clinical measurement.
+
 ## 0.2.0
 
 - Initial public source release with Matter Playground, the three Energy Laboratory experiments, and the 118-element Interactive Periodic Table with radiographic exploration.

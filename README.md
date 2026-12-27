@@ -2,7 +2,7 @@
 
 System Rad is a Physics-led WordPress plugin for radiographic sciences education. The numbered Physics journals determine the development sequence, beginning with Journal 01 — Structure of Matter. Radiographic Positioning is the second major instructional area. Applied Mathematics supports the Physics and Positioning lessons that use it.
 
-System Rad provides the Matter Playground, Energy Laboratory, Interactive Periodic Table, Magnetic Field Laboratory, Electromagnetic Induction Laboratory, and Discovery of X-Rays film block. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
+System Rad provides the Matter Playground, Energy Laboratory, Interactive Periodic Table, Magnetic Field Laboratory, Electromagnetic Induction Laboratory, Skeletal Anatomy Laboratory, and Discovery of X-Rays film block. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
 
 ## Development and distribution
 
@@ -15,6 +15,10 @@ Use the local `import/` directory for incoming code and task briefs. Run source 
 When System Rad uses a source, record it here under the relevant module or asset. Include what it informed or supplied, a direct link when public, and applicable attribution or reuse terms. Identify private instructional references by title and role while keeping the source files private.
 
 ### Anatomical Core
+
+The owner accepted [Hand & Wrist M6-R2](https://github.com/GLWalker/system-rad/commit/1f8584945b3868274f7e1393f39dcc140bea3752) as the canonical reference for subsequent anatomical regions. Preserve the Gutenberg block, SystemStrap controls, native WebGL2 renderer, stable bilateral identities, source records and static alternatives. Use the simplest representation that reliably teaches the correct structure and its relationships. Keep one-selection feedback, voluntary assistance and learner-controlled advancement. Educational recognition, higher-fidelity geometry and formal scoring require separate decisions.
+
+Physical phone and tablet checks and screen-reader review remain pending. Desktop and emulated touch checks covered both sides. Static study excludes spatial practice.
 
 The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions.
 

@@ -75,3 +75,56 @@ test( 'Joint regions require two bound ends, a clear view and a unique hit', asy
 	anchors[0].topology = 'changed';
 	assert.throws( () => jointTargets( registry, data, meshes ) );
 } );
+
+test( 'Landmarks bind each sided mesh and require a unique local surface pick', async () => {
+	const read = name => readFileSync( new URL( '../blocks/skeletal-anatomy-laboratory/' + name, import.meta.url ) );
+	const url = code => 'data:text/javascript;base64,' + Buffer.from( code ).toString( 'base64' );
+	const renderer = url( read( 'renderer.js' ) );
+	const { decode, preset, matrix, dot } = await import( renderer );
+	const { landmarkTargets, landmarkPick, landmarkPosition, pinPick } = await import( url( read( 'targets.js' ).toString().replace( './renderer.js', renderer ) ) );
+	const pins = [ { id: 'a', u: 10, v: 20 }, { id: 'b', u: 22, v: 20 } ];
+	assert.equal( pinPick( 10, 29, pins ).id, 'a' );
+	assert.equal( pinPick( 16, 20, pins ).status, 'ambiguous' );
+	assert.equal( pinPick( 19, 20, pins ).id, 'b' );
+	assert.equal( pinPick( 10, 31, pins ), null );
+	assert.equal( pinPick( 10, 20, [] ), null );
+	const registry = JSON.parse( read( 'hand-wrist/landmarks.json' ) );
+	for ( const side of [ 'right', 'left' ] ) {
+		const data = JSON.parse( read( 'hand-wrist/' + side + '.json' ) );
+		const meshes = await decode( Uint8Array.from( read( 'hand-wrist/' + side + '.glb' ) ).buffer, data );
+		const targets = landmarkTargets( registry[ side ], data, meshes );
+		assert.equal( targets.length, 63 );
+		assert.equal( targets.filter( t => t.a.contours ).length, 10 );
+		for ( const t of targets ) {
+			const view = t.a.view, cam = preset( data, meshes, view );
+			const s = {
+				enabled: true, view, side, targets, cam, matrix: matrix( cam, 1 ), covered: () => false,
+				canvas: { getBoundingClientRect: () => ( { left: 0, top: 0, right: 600, bottom: 600, width: 600, height: 600 } ) },
+				gpu: { region: () => ( { id: t.mesh.id } ) }
+			};
+			const xy = landmarkPosition( t, s );
+			assert( xy, t.item.label );
+			const pick = context => landmarkPick( xy[0] * 600, xy[1] * 600, context );
+			assert.equal( pick( s ).id, t.item.id, t.item.label );
+			assert.equal( pick( { ...s, targets: [ t, t ] } ).status, 'ambiguous' );
+			assert.equal( landmarkPosition( t, { ...s, gpu: { region: () => ( {} ) } } ), null );
+			assert.equal( landmarkPosition( t, { ...s, ghost: true }, true ), null );
+			assert.equal( landmarkPosition( t, { ...s, solo: true }, true ), null );
+			assert.equal( !!landmarkPosition( t, s, true ), t.item.status === 'technical-only' );
+			if ( t.a.contours ) {
+				const { axis, levels } = t.a.contours;
+				const v = t.mesh.v, values = [];
+				for ( let i = 0; i < v.length; i += 3 ) values.push( dot( axis, v.subarray( i, i + 3 ) ) * 1000 );
+				assert( Math.min( ...values ) < levels[0] && Math.max( ...values ) > levels[1] );
+				const other = targets.find( o => o.mesh === t.mesh && !o.a.contours );
+				const pos = landmarkPosition( other, s );
+				assert( !landmarkPick( pos[0] * 600, pos[1] * 600, { ...s, targets: [ t ] } ).id );
+			}
+		}
+		const row = targets[0].item;
+		for ( const change of [ { topology: 'stale' }, { triangle: -1 }, { pose: 'new' }, { weights: [ 1, 1, 1 ] } ] ) {
+			const item = { ...row, attachment: { ...row.attachment, ...change } };
+			assert.throws( () => landmarkTargets( { ...registry[side], items: [ item ] }, data, meshes ) );
+		}
+	}
+} );

@@ -1,31 +1,31 @@
-import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.2.0'
+import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.4.0'
 
-import {practice} from './practice.js?ver=0.2.0'
-import {jointTargets,jointPosition,jointPick} from './targets.js?ver=0.2.0'
+import {practice} from './practice.js?ver=0.4.0'
+import {jointTargets,jointPosition,jointPick,landmarkTargets,landmarkPosition,landmarkPick} from './targets.js?ver=0.4.0'
 const cache=new Map()
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
 const views=['dorsal','palmar','radial','ulnar']
 const controls=(items,name)=>items.map(k=>'<button data-'+name+'="'+k+'" aria-pressed="false">'+title(k)+'</button>').join('')
 const ui='<div class="bar"><h2 class="lab-title">Hand &amp; Wrist</h2><button data-jump>Find bone</button>'+
-'<div class="set subject" role="group" aria-label="Structures"><button data-kind="bones" aria-pressed="true">Bones</button><button data-kind="joints" aria-pressed="false">Joints</button></div>'+
+'<div class="set subject" role="group" aria-label="Structures"><button data-kind="bones" aria-pressed="true">Bones</button><button data-kind="joints" aria-pressed="false">Joints</button><button data-kind="landmarks" aria-pressed="false">Landmarks</button></div>'+
 '<div class="set" role="group" aria-label="Side"><span>Side</span>'+controls(['right','left'],'side')+'</div>'+
 '<div class="set" role="group" aria-label="Learning mode"><span>Mode</span><button data-explore-mode aria-pressed="true">Explore</button><button data-practice disabled aria-pressed="false">Identify</button></div></div>'+
 '<div class="layout"><div class="work"><div class="strip"><div class="set" role="group" aria-label="Reference view">'+controls(views,'view')+'</div><button data-reset>Reset</button></div>'+
-'<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="joint-ring" hidden aria-hidden="true"></span><span class="pin" aria-hidden="true" hidden></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><div class="set" role="group" aria-label="Bone visibility"><button data-visibility="full">Full assembly</button><button data-visibility="ghost">Ghosted context</button><button data-visibility="solo">Isolated</button></div></div>'+
+'<p class="brief" tabindex="-1" hidden></p><div class="stage"><span class="joint-ring" hidden aria-hidden="true"></span><span class="pin" aria-hidden="true" hidden></span><span class="landmark-pin" hidden aria-hidden="true"></span><span class="dots" aria-hidden="true"></span><canvas tabindex="0" aria-label="Hand and wrist. Arrow keys rotate, Shift and arrows pan, plus and minus zoom. Home resets. Tab to controls or use the directory." hidden></canvas><img hidden><span class="badge"></span><span class="orient"></span></div><div class="selection" hidden><strong></strong><span class="location-note" role="status" hidden></span><button data-reference hidden></button><div class="set" role="group" aria-label="Bone visibility"><button data-visibility="full">Full assembly</button><button data-visibility="ghost">Ghosted context</button><button data-visibility="solo">Isolated</button></div></div>'+
 '<div class="fallback" hidden><p>Static reference only. Use the directory for bone information.</p><button data-retry>Retry 3D</button> <button data-static>Static directory</button></div>'+
 '<div class="tools" role="group" aria-label="Camera controls"><button data-mode="rotate" aria-pressed="true">Rotate</button><button data-mode="pan" aria-pressed="false">Pan</button>'+
 ['Left','Up','Down','Right'].map((x,i)=>'<button data-step="'+x+'" aria-label="Rotate '+x+'" title="Rotate '+x+'">'+'←↑↓→'[i]+'</button>').join('')+
 '<button data-zoom="-1" aria-label="Zoom out">−</button><button data-zoom="1" aria-label="Zoom in">+</button><button data-fit>Fit view</button></div>'+
 '<p class="guide quiet">Drag to rotate · Pinch or scroll to zoom · Shift + drag to pan · Tap a bone to inspect</p></div>'+
-'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><ul></ul><p class="limit"></p></div>'+
+'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><p class="limit"></p><details hidden><summary>Related anatomy</summary><ul></ul></details></div>'+
 '<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count" aria-live="polite"></small><div class="bones"></div></div></aside>'+
 '<aside class="practice" hidden><div class="info"><p class="over scope"></p><div class="set"><button data-form="locate">Locate</button><button data-form="name">Name it</button></div>'+
 '<div class="task" hidden><h2 class="prompt" tabindex="-1"></h2><p class="method quiet"></p><div class="choices"></div></div>'+
-'<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Assisted retry</button></div>'+
-'<p class="note"></p><div class="commit"><button class="action" data-commit disabled>Submit answer</button><button data-skip>Skip item</button></div>'+
+'<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Try again</button></div>'+
+'<p class="note"></p><div class="commit"><button data-assist>Show answer</button><button data-skip>Skip item</button></div>'+
 '<button data-reading>Study by text</button></div></aside></div>'+
-'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model Info &amp; Data Sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections, validated landmark points or surface boundaries. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied. In Joints, cyan identifies participants. A ring marks an approximate region between bone ends in eligible views. It does not trace cartilage, a joint space or a surface.</p><p class="credit"></p></details>'
+'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model Info &amp; Data Sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections. Pins mark approximate teaching locations on a general model. The model does not support clinical measurement. Cyan marks a local teaching region. Its edges do not establish exact anatomical transitions. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied. In Joints, cyan identifies participants. A ring marks an approximate region between bone ends in eligible views. It does not trace cartilage, a joint space or a surface.</p><p class="credit"></p></details>'
 
 function check(data,side){
  if(data.version!==1||data.side!==side||data.items.length!==29)throw Error('Invalid side')
@@ -44,12 +44,26 @@ export function mount(root,records){
  let timing={};let dirty=0,token=null,matrix=null,renderCount=0,colors,tapping=false,origin,listenCount=0
  const listen=(el,type,fn,opts={})=>{el.addEventListener(type,fn,{...opts,signal:stop.signal});listenCount++}
  let actionEpoch=0
- let joints=false,registry=null,targets=[]
- const entries=()=> (joints?registry:data)?.items||[]
- const state=()=>({data,side,meshes,matrix,cam,canvas,gpu,view,joints,targets,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed})
+ let joints=false,landmarks=false,registry=null,targets=[],pins=[],pinFrame,autoSolo=false
+ const dots=$('.dots')
+ function describe(item){
+  if(landmarks)return data.items.find(b=>b.id===item.parent).label+' · '+item.region
+  if(joints)return item.region+'.'
+  const digit=['I','II','III','IV','V'].indexOf(item.label.split(' ').pop())
+  if(digit>=0)return ['Thumb','Index finger','Middle finger','Ring finger','Little finger'][digit]+' · '+item.group
+  if(item.cropped)return item.label.includes('radius')?'Forearm · Thumb side of the wrist':'Forearm · Little-finger side of the wrist'
+  if(item.group==='Carpals')return 'Wrist · '+(['Scaphoid','Lunate','Triquetrum','Pisiform'].includes(item.label)?'Proximal carpal row':'Distal carpal row')
+  return item.region+' · '+item.group
+ }
+ const entries=()=> (joints||landmarks?registry:data)?.items||[]
+ const covered=(x,y)=>all('.badge,.orient').some(el=>{
+  const r=el.getBoundingClientRect()
+  return x>r.left-8&&x<r.right+8&&y>r.top-8&&y<r.bottom+8
+ })
+ const state=()=>({describe,pins,data,side,meshes,matrix,cam,canvas,gpu,view,joints,landmarks,ghost,covered,targets,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed})
  const exercise=practice(root,state,
   (next,active)=>{
-   release();saved=null;ghost=false;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
+   release();saved=null;autoSolo=false;ghost=false;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
    if(active){$('.bones').replaceChildren();$('.info h2').textContent='';$('.info ul').replaceChildren();$('.limit').textContent='';$('.meta').textContent='';$('.selection strong').textContent='';$('.selection').hidden=true}
    else{directory();inspector()}
    cam=fit();paint()
@@ -80,12 +94,45 @@ export function mount(root,records){
   $('.badge').textContent=title(side)+' · '+(cam.rotated?'Oblique':title(view))+(saved?' · Isolated':ghost?' · Ghosted':'')
   press('view',cam.rotated?null:view)
  }
+ // These dots are a neutral map of visible choices, independent of the prompt.
+ function pinMap(){
+  const show=landmarks&&(!exercise.active||exercise.locating)&&!cam.rotated&&!ghost&&!saved
+  const key=show?JSON.stringify([side,view,matrix,canvas.width,canvas.height,exercise.locating]):null
+  if(key===pinFrame)return
+  pinFrame=key;pins=[];dots.replaceChildren()
+  if(!show)return
+  const s=state(),rect=canvas.getBoundingClientRect(),fragment=document.createDocumentFragment()
+  for(const t of targets){
+   if(t.a.view!==view||!t.item.views.length)continue
+   const pos=landmarkPosition(t,s,exercise.locating)
+   if(!pos)continue
+   const u=pos[0]*rect.width,v=pos[1]*rect.height
+   pins.push({id:t.item.id,pos,u,v})
+   const dot=document.createElement('i')
+   dot.style.left=pos[0]*100+'%';dot.style.top=pos[1]*100+'%'
+   fragment.append(dot)
+  }
+  dots.append(fragment)
+ }
  function paint(){
   cancelAnimationFrame(dirty);dirty=0
   if(disposed||!gpu||!cam||flat||lost||pending)return
-  const choice=exercise.pendingChoice??selected
+  const choice=exercise.pendingChoice??exercise.indication??selected
+  const feature=landmarks&&entries().find(i=>i.id===choice)
   const participants=joints?entries().find(i=>i.id===choice)?.participants:choice
-  matrix=gpu.draw(cam,participants,!!saved,colors,ghost&&!exercise.active);renderCount++;axes()
+  matrix=gpu.draw(cam,feature?.parent??participants,!!saved,colors,ghost&&!exercise.active,feature?(feature.attachment||{}):null);renderCount++;axes()
+  pinMap()
+  const dot=$('.landmark-pin')
+  const point=feature?.attachment?.shape==='point'&&selected&&targets.find(t=>t.item.id===selected)
+  const anchor=point&&landmarkPosition(point,state())
+  dot.hidden=!anchor
+  if(anchor){dot.style.left=anchor[0]*100+'%';dot.style.top=anchor[1]*100+'%'}
+  if(landmarks&&!exercise.active){
+   const note=$('.location-note')
+   const message=point&&!anchor?'Point hidden in this view.':''
+   if(note.textContent!==message)note.textContent=message
+   note.hidden=!message
+  }
   const ring=$('.joint-ring')
   const target=joints&&selected&&targets.find(t=>t.item.id===selected)
   const pos=target&&jointPosition(target,state())
@@ -94,8 +141,13 @@ export function mount(root,records){
   exercise.refresh()
  }
  function redraw(){if(!dirty&&!disposed)dirty=requestAnimationFrame(paint)}
- function visible(){return saved?meshes.filter(m=>joints?current()?.participants.includes(m.id):m.id===selected):meshes}
- function fit(){return preset(data,visible(),view)}
+ function visible(){return saved?meshes.filter(m=>joints?current()?.participants.includes(m.id):m.id===(landmarks?current()?.parent:selected)):meshes}
+ function fit(){
+  const c=preset(data,visible(),view)
+  // Leave clearance for the orientation badges above narrow isolated bones.
+  if(saved&&landmarks&&canvas.clientWidth<500)c.zoom=.8
+  return c
+ }
  let plateRequest,plateURL
  function clearPlate(){
   plateRequest?.abort()
@@ -119,33 +171,41 @@ export function mount(root,records){
   }catch{if(!signal.aborted)live.textContent='Static image unavailable. Use the directory or retry.'}
  }
  function fallback(reason){
+  dots.replaceChildren();pins=[];pinFrame=null
   if(exercise.active){exercise.leave();selected=null;changeMode('rotate');directory()}
-  $('[data-practice]').disabled=true;flat=true;saved=null;ghost=false;canvas.hidden=true;image.hidden=false
+  $('[data-practice]').disabled=true;flat=true;saved=null;autoSolo=false;ghost=false;canvas.hidden=true;image.hidden=false
+  if(landmarks)directory()
   $('.fallback').hidden=false;$('.tools').hidden=$('.guide').hidden=true
-  $('.joint-ring').hidden=true;still();inspector();live.textContent=reason
+  $('.landmark-pin').hidden=$('.joint-ring').hidden=true;still();inspector();live.textContent=reason
  }
  function inspector(){
   const item=current(),list=$('.info ul')
   $('.selection').hidden=!item||flat
-  $('.selection strong').textContent=item?.label||''
+  $('.selection strong').textContent=item?item.label:''
   press('visibility',saved?'solo':ghost?'ghost':'full')
   list.replaceChildren()
   $('.info h2').textContent=item?item.label:'Select a bone'
-  $('.meta').textContent=title(side)+' · '+(item?item.region+' / '+item.group:'Hand & wrist')
+  $('.meta').textContent=title(side)+' · '+(item?describe(item):'Hand & wrist')
   for(const x of item?.related||[]){
-   const li=document.createElement('li');li.textContent=title(x.label)+' · '+(x.type==='joint'?'bony context only':'unverified '+x.type);list.append(li)
+   const li=document.createElement('li')
+   li.textContent=title(x.label)+' · '+(x.type==='joint'?'bony context only':'unverified '+x.type)
+   list.append(li)
   }
-  list.hidden=!list.childElementCount
-  $('.limit').textContent=item?((item.cropped?'Distal 30% only. ':'')+(item.other?'Counterpart · '+(side==='right'?'Left':'Right')+' '+item.label.toLowerCase()+'. ':'')+(flat?'Directory selection only.':'Bone-level selection only.')):'Use the directory to inspect hidden structures. Each side includes 27 hand bones and two distal forearm segments.'
+  list.parentElement.hidden=!list.childElementCount
+  list.parentElement.open=false
+  $('.limit').textContent=item?(item.cropped?'Distal segment only.':''):'Tap a bone or choose one from the directory.'
   if(joints){
    $('.info h2').textContent=item?.label||'Select a joint'
-   $('.meta').textContent=item?[title(side),item.group,item.scope,item.classification].join(' · '):title(side)+' · Hand & wrist'
-   for(const id of item?.participants||[]){
-    const li=document.createElement('li')
-    li.textContent=data.items.find(i=>i.id===id).label;list.append(li)
-   }
-   list.hidden=!item
-   $('.limit').textContent=item?item.region+'. '+item.limitation+' '+(item.views.length?'Practice views · '+item.views.join(', '):'Explore only.'):'Choose a joint from the directory or tap a finger joint in dorsal or palmar view. Cyan shows participating bones. The ring indicates the approximate region.'
+   $('.limit').textContent=item?item.classification+' · '+item.participants.map(id=>data.items.find(i=>i.id===id).label).join(', '):'Tap where two finger bones meet. Cyan shows the bones that participate.'
+  }
+  const ref=$('[data-reference]')
+  ref.hidden=!landmarks||!item?.attachment||flat
+  ref.textContent=ref.hidden?'':'Fit '+item.attachment.view+' view'
+  if(!landmarks||!item?.attachment||flat)$('.location-note').hidden=true
+  if(landmarks){
+   if(item&&!item.attachment)$('.selection strong').textContent=item.label+' · Text only'
+   $('.info h2').textContent=item?.label||'Select a landmark'
+   $('.limit').textContent=flat?'Text only. The static plate has no landmark markers.':!item?'Tap a dot or choose a feature. Orange marks a location and cyan shows a region.':!item.attachment?'Text only. '+item.limitation:!item.views.length?item.limitation:''
   }
   all('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===selected)))
  }
@@ -154,18 +214,36 @@ export function mount(root,records){
   const query=search.value.trim().toLowerCase(),items=entries()
   const forearm=items.filter(i=>i.group==='Forearm').length
   const list=$('.bones');list.replaceChildren()
-  for(const group of joints?new Set(items.map(i=>i.group)):['Carpals','Metacarpals','Phalanges','Forearm']){
+  for(const group of joints||landmarks?new Set(items.map(i=>i.group)):['Carpals','Metacarpals','Phalanges','Forearm']){
    const name=group==='Forearm'?'Distal Forearm':group
    const category=items.filter(i=>i.group===group)
-   const rows=category.filter(i=>(i.label+' '+name+(joints?' '+i.participants.map(id=>data.items.find(b=>b.id===id).label).join(' '):'')).toLowerCase().includes(query))
+   const rows=category.filter(i=>(i.label+' '+name+(landmarks?' '+i.region+' '+data.items.find(b=>b.id===i.parent).label:joints?' '+i.participants.map(id=>data.items.find(b=>b.id===id).label).join(' '):'')).toLowerCase().includes(query))
    if(!rows.length)continue
    const h=document.createElement('h3');h.textContent=name+' ('+(query?rows.length+' of ':'')+category.length+')';list.append(h)
    for(const i of rows){
     const b=document.createElement('button')
-    b.textContent=i.label;b.dataset.id=i.id;b.setAttribute('aria-pressed',String(i.id===selected));list.append(b);count++
+    b.textContent=i.label
+    if(landmarks){
+     const tag=document.createElement('span')
+     tag.className='feature-type'
+     tag.textContent=flat||!i.attachment?'Text only':i.attachment.shape==='point'?'Point':'Patch'
+     b.append(tag)
+    }
+    b.dataset.id=i.id;b.setAttribute('aria-pressed',String(i.id===selected));list.append(b);count++
    }
   }
-  $('.count').textContent=query?count+' of '+items.length+' entries match':joints?items.length+' joint records · '+items.filter(i=>i.views.length).length+' practice regions':(items.length-forearm)+' hand bones · '+forearm+' distal forearm segments'
+  $('.count').textContent=query?count+' of '+items.length+' entries match':landmarks&&flat?items.length+' landmarks · Text only':landmarks?items.length+' landmarks · '+items.filter(i=>i.views.length).length+' practice targets':joints?items.length+' joint records · '+items.filter(i=>i.views.length).length+' practice regions':(items.length-forearm)+' hand bones · '+forearm+' distal forearm segments'
+ }
+ function showSelection(){
+  const item=current()
+  if(!item||flat||!cam)return
+  const a=item.attachment
+  if(autoSolo&&saved&&a?.view!=='ulnar')restore()
+  if(landmarks&&!a)return
+  // The notch faces the head of the ulna. Expose it only as an Explore aid.
+  if(landmarks&&a.view==='ulnar'&&!saved){saved=cam;ghost=false;autoSolo=true}
+  view=landmarks?a.view:joints?(item.views.includes(view)?view:'dorsal'):item.reference
+  cam=fit()
  }
  function select(id,viaList=false){
   if(pending||!data)return
@@ -176,20 +254,26 @@ export function mount(root,records){
    if(!id)restore()
    else if(viaList)cam=fit()
   }
+  if(viaList){
+   showSelection()
+  }else if(id&&search.value){
+   search.value='';directory()
+  }
   inspector();redraw()
   if(!viaList){
    const active=$('.bones [aria-pressed=true]')
    if(active)active.parentNode.scrollTop=active.offsetTop-active.parentNode.offsetTop-40
   }
-  live.textContent=id?title(side)+' '+current().label+(saved?' isolated':' selected'):'Selection cleared'
+  live.textContent=id?title(side)+' '+current().label+(saved?' · Isolated':''):'Selection cleared'
  }
  function restore(){
+  autoSolo=false
   ghost=false
   if(saved){cam=saved;view=cam.view;saved=null}
  }
  function reference(next,reset=false){
   if(pending||!data)return
-  if(reset){release();saved=null;ghost=false;selected=null;search.value='';directory();changeMode('rotate')}
+  if(reset){release();saved=null;autoSolo=false;ghost=false;selected=null;search.value='';directory();changeMode('rotate')}
   view=next
   if(flat)still();else cam=fit()
   inspector();redraw()
@@ -209,9 +293,9 @@ export function mount(root,records){
  }
  async function load(next){
   const start=performance.now();let decodeMS=0
-  if(exercise.active){exercise.leave();selected=null;saved=null;view='dorsal';changeMode('rotate');inspector()}
+  if(exercise.active){exercise.leave();selected=null;saved=null;autoSolo=false;view='dorsal';changeMode('rotate');inspector()}
   $('[data-practice]').disabled=true
-  const seq=++generation,old=current(),wasSolo=!!saved
+  const seq=++generation,old=current(),wasSolo=!!saved,automatic=autoSolo
   loadHandle?.abort();loadHandle=new AbortController()
   const signal=loadHandle.signal
   clearPlate();image.removeAttribute('src');pending=true;release();live.textContent='Loading '+next+' hand…';$('.work').setAttribute('aria-busy','true')
@@ -220,6 +304,7 @@ export function mount(root,records){
   try{
    snapshot=await (await records.get('catalog/'+next,signal)).json()
    check(snapshot,next)
+   if(landmarks)nextRegistry=await (await records.get('landmarks/'+next,signal)).json()
    if(joints)nextRegistry=await (await records.get('joints/'+next,signal)).json()
    hash=snapshot.items[0].sha
    if(disposed||seq!==generation)return
@@ -242,10 +327,10 @@ export function mount(root,records){
   if(disposed||seq!==generation)return
   pending=false;$('.work').setAttribute('aria-busy','false');$('.bones').inert=false
   const same=side===next
-  drop();side=next;data=snapshot;registry=nextRegistry;targets=[];press('side',side)
+  pinFrame=null;drop();side=next;data=snapshot;registry=nextRegistry;targets=[];press('side',side)
   const desired=same?old?.id:old?.other
   selected=entries().find(i=>i.id===desired&&(same||i.other===old.id))?.id||null
-  saved=null;ghost=ghost&&!!selected;search.value='';directory();inspector()
+  saved=null;autoSolo=false;ghost=ghost&&!!selected;search.value='';directory();inspector()
   if(data){
    const credit=$('.credit')
    credit.replaceChildren(document.createTextNode(data.credit+' '))
@@ -257,12 +342,16 @@ export function mount(root,records){
   token=hash;entry.refs++;cache.set(hash,entry);meshes=entry.value
   try{
    if(lost)throw Error('Context unavailable')
+   if(landmarks)targets=landmarkTargets(registry,data,meshes)
    if(joints)targets=jointTargets(registry,data,meshes)
    gpu??=renderer(canvas);gpu.bind(meshes)
+   const restored=flat
    image.hidden=true;canvas.hidden=false;flat=false
+   if(landmarks&&restored)directory()
    $('.fallback').hidden=true;$('.tools').hidden=$('.guide').hidden=false
    cam=fit()
-   if(wasSolo&&selected){saved=cam;cam=fit()}
+   if(wasSolo&&selected){saved=cam;cam=fit();autoSolo=automatic}
+   if(selected)showSelection()
    paint();inspector();$('[data-practice]').disabled=false
    timing={decodeMS,loadMS:performance.now()-start}
    live.textContent=title(side)+' · '+(selected?current().label+(saved?' isolated':' selected'):old?'No counterpart available. Selection cleared.':'Directory ready')
@@ -296,25 +385,34 @@ export function mount(root,records){
   if(k.side){load(k.side);return}
   if(pending)return
   if(k.kind){
-   if(joints===(k.kind==='joints'))return
-   exercise.leave();release();selected=null;ghost=false;saved=null;view='dorsal';changeMode('rotate')
-   joints=k.kind==='joints';press('kind',k.kind)
+   if(k.kind===(landmarks?'landmarks':joints?'joints':'bones'))return
+   exercise.leave();release();selected=null;ghost=false;saved=null;autoSolo=false;view='dorsal';changeMode('rotate')
+   landmarks=k.kind==='landmarks';joints=k.kind==='joints';press('kind',k.kind)
+   root.classList.toggle('landmark-mode',landmarks)
    root.classList.toggle('joint-mode',joints)
-   $('.directory strong').textContent=joints?'Joint directory':'Bone directory'
-   search.placeholder=$('[data-jump]').textContent=joints?'Find joint':'Find bone'
-   $('[data-next]').textContent=joints?'Next joint':'Next bone'
-   $('.selection .set').setAttribute('aria-label',joints?'Participant visibility':'Bone visibility')
-   $('.guide').textContent=joints?'Tap a finger joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
-   $('.joint-ring').hidden=true
+   $('.directory strong').textContent=landmarks?'Landmark directory':joints?'Joint directory':'Bone directory'
+   search.placeholder=$('[data-jump]').textContent=landmarks?'Find landmark':joints?'Find joint':'Find bone'
+   $('[data-next]').textContent=landmarks?'Next landmark':joints?'Next joint':'Next bone'
+   $('.selection .set').setAttribute('aria-label',landmarks?'Parent bone visibility':joints?'Participant visibility':'Bone visibility')
+   $('.guide').textContent=landmarks?'Tap a dot or feature · Drag to rotate · Pinch or scroll to zoom':joints?'Tap a finger joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
+   $('.landmark-pin').hidden=$('.joint-ring').hidden=true
    load(side);return
   }
   if(e.detail&&actionEpoch!==exercise.epoch)return
-  if(exercise.active&&('commit' in k||'option' in k))paint()
+  if(exercise.active&&'option' in k)paint()
   if(exercise.click(b))return
   if('jump' in k){search.focus();search.scrollIntoView({block:'center'});return}
   if(k.id){
    select(k.id,true)
-   if(root.clientWidth<870&&e.detail>0)box.scrollIntoView({block:'center'})
+   if(root.clientWidth<870&&e.detail>0){
+    const textOnly=landmarks&&(!current()?.attachment||flat)
+    const destination=textOnly?$('.teaching .info'):$('.selection')
+    destination.scrollIntoView({block:textOnly?'start':'end'})
+   }
+  }
+  if('reference' in k&&landmarks&&current()?.attachment&&!flat){
+   showSelection();inspector();redraw()
+   live.textContent=current().label+' · '+title(view)+' view fitted'
   }
   if(k.view){if(data)reference(k.view);else{view=k.view;still()}}
   if('reset' in k){if(data)reference('dorsal',true);else load(side)}
@@ -374,7 +472,11 @@ export function mount(root,records){
   if(tapping&&!lost&&!pending&&gpu&&Math.hypot(e.clientX-origin[0],e.clientY-origin[1])<5){
    paint()
    if(exercise.active)exercise.pick(e.clientX,e.clientY)
-   else if(joints){
+   else if(landmarks){
+    const hit=landmarkPick(e.clientX,e.clientY,state())
+    if(hit.id)select(hit.id)
+    else live.textContent='No distinct landmark here. Zoom in or use the directory.'
+   }else if(joints){
     const hit=jointPick(e.clientX,e.clientY,state())
     select(hit.id||null)
     if(!hit.id)live.textContent='No distinct joint region here. Try dorsal or palmar view, or use the directory.'

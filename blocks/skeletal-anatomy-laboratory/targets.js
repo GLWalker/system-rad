@@ -63,7 +63,7 @@ export function project(t,{matrix,cam,canvas,gpu,side,view,solo,enabled}){
  const fx=(1+u)/2,fy=(1-v)/2,box=canvas.getBoundingClientRect()
  const x=fx*box.width,y=fy*box.height
  if(Math.min(x,y,box.width-x,box.height-y)<12||Math.abs(dot(cam.e,t.a.normal))<.35)return null
- if(!front(t.mesh,t.p,cam.e)||gpu.region(box.left+x,box.top+y,2.5).id!==t.item.id)return null
+ if(!front(t.mesh,t.p,cam.e)||gpu.region(box.left+x,box.top+y,1).id!==t.item.id)return null
  return [fx,fy]
 }
 
@@ -126,4 +126,106 @@ export function jointPick(x,y,s){
  if(matches.length!==1||distance>r)return {status:'ambiguous'}
  const pos=jointPosition(t,s)
  return pos?{id:t.item.id,pos}:{status:'unsupported'}
+}
+
+// Teaching samples on the retained surface. The anchor is independent of any contour.
+export function landmarkTargets(registry,data,meshes){
+ check(registry.version===1&&registry.side===data.side&&registry.revision==='trial.1')
+ const targets=[]
+ for(const item of registry.items){
+  if(item.status==='held'){check(!item.attachment&&!item.views.length);continue}
+  const a=item.attachment,b=data.items.find(i=>i.id===item.parent),mesh=meshes.find(m=>m.id===item.parent)
+  check(b&&mesh&&item.id!==b.id&&b.sha===registry.sha&&b.revision===registry.revision&&a.topology===b.topology)
+  check(a.frame==='frame.gltf'&&a.pose==='retained.1'&&['dorsal','palmar','ulnar'].includes(a.view))
+  check(a.view!=='ulnar'||item.status==='explore')
+  check(item.status==='technical-only'?item.views.length===1&&item.views[0]===a.view:item.status==='explore'&&!item.views.length)
+  const {v,normal}=triangle(mesh,a.triangle),w=a.weights
+  check(vector(w)&&w.every(n=>n>0)&&Math.abs(w.reduce((x,y)=>x+y)-1)<1e-9)
+  const p=[0,1,2].map(j=>w.reduce((s,x,i)=>s+x*v[i][j],0))
+  const c=a.contours
+  if(c){
+   check(['patch','curve'].includes(a.shape)&&vector(c.axis)&&Math.abs(dot(c.axis,c.axis)-1)<1e-6)
+   check(c.levels.length===2&&c.levels.every(Number.isFinite)&&c.levels[0]<c.levels[1])
+   check(margin(p,c)>0)
+  }else check(a.shape==='point')
+  targets.push({item,mesh,p,normal,a:{...a,side:data.side,kind:'landmark'}})
+ }
+ return targets
+}
+// The two level curves intersect the actual mesh. Units are millimetres.
+function margin(p,{axis,levels}){
+ const d=1000*dot(p,axis)
+ return Math.min(d-levels[0],levels[1]-d)
+}
+export function landmarkPosition(t,s,practice=false){
+ if(!s.enabled||!s.matrix||s.side!==t.a.side)return null
+ if(practice&&(s.solo||s.ghost||s.cam.rotated||!t.item.views.includes(s.view)))return null
+ const [u,v,z]=s.matrix.map(row=>dot(row,t.p)+row[3])
+ if(![u,v,z].every(n=>Math.abs(n)<1)||Math.abs(dot(s.cam.e,t.normal))<.3)return null
+ const box=s.canvas.getBoundingClientRect(),fx=(1+u)/2,fy=(1-v)/2
+ const x=box.left+fx*box.width,y=box.top+fy*box.height
+ if(Math.min(x-box.left,y-box.top,box.right-x,box.bottom-y)<10)return null
+ if(s.covered(x,y)||s.gpu.region(x,y,1).id!==t.mesh.id||!front(t.mesh,t.p,s.cam.e))return null
+ return [fx,fy]
+}
+// Recover the front triangle under an orthographic pick. A parent ID alone never selects a feature.
+function surface(mesh,rows,x,y){
+ const points=[]
+ for(let i=0;i<mesh.v.length/3;i++){
+  const p=vertex(mesh,i)
+  points.push(rows.map(r=>dot(r,p)+r[3]))
+ }
+ let depth=Infinity,hit
+ for(let i=0;i<mesh.f.length;i+=3){
+  const ids=mesh.f.subarray(i,i+3),[a,b,c]=Array.from(ids,n=>points[n])
+  const u=diff(b,a),v=diff(c,a),det=u[0]*v[1]-u[1]*v[0]
+  if(Math.abs(det)<1e-14)continue
+  const s=((x-a[0])*v[1]-(y-a[1])*v[0])/det,h=((y-a[1])*u[0]-(x-a[0])*u[1])/det
+  const z=a[2]+s*u[2]+h*v[2]
+  if(s<0||h<0||s+h>1||z>=depth)continue
+  depth=z
+  hit=[0,1,2].map(k=>ids.reduce((n,id,j)=>n+[1-s-h,s,h][j]*mesh.v[id*3+k],0))
+ }
+ return hit
+}
+// Uniform visible pins can be selected without identifying the expected answer.
+// Keep the hit tolerance separate from both the rendered size and the anatomical extent.
+export function pinPick(x,y,pins){
+ const near=[]
+ for(const {id,pos,u,v} of pins){
+  const d=Math.hypot(u-x,v-y)
+  if(d<=13)near.push({id,pos,d})
+ }
+ near.sort((a,b)=>a.d-b.d)
+ if(!near.length||near[0].d>10)return null
+ if(near[1]&&near[1].d-near[0].d<3)return {status:'ambiguous'}
+ return near[0]
+}
+export function landmarkPick(x,y,s,practice=false){
+ const miss={status:'unsupported'},edge={status:'ambiguous'}
+ if(!s.enabled||s.covered(x,y))return miss
+ if(s.pins?.length){
+  const rect=s.canvas.getBoundingClientRect()
+  const pick=pinPick(x-rect.left,y-rect.top,s.pins)
+  if(pick)return pick
+ }
+ const hit=s.gpu.region(x,y,1)
+ if(!hit.id)return hit.status==='ambiguous'?edge:miss
+ const list=s.targets.filter(t=>t.mesh.id===hit.id)
+ if(!list.length)return miss
+ const b=s.canvas.getBoundingClientRect(),pos=[(x-b.left)/b.width,(y-b.top)/b.height]
+ const p=surface(list[0].mesh,s.matrix,2*pos[0]-1,1-2*pos[1])
+ if(!p)return miss
+ const matches=[]
+ for(const t of list){
+  const c=t.a.contours
+  if(practice||!c){
+   if(!landmarkPosition(t,s,practice))continue
+  }
+  const d=c?margin(p,c):(practice?3:2)-1000*Math.hypot(...diff(p,t.p))
+  if(d>=-.25)matches.push({t,d})
+ }
+ if(!matches.length)return miss
+ if(matches.length!==1||matches[0].d<.25)return edge
+ return {id:matches[0].t.item.id,pos}
 }

@@ -71,9 +71,17 @@ export function matrix(c,aspect){
  })
 }
 const vert='#version 300 es\n'+
- 'layout(location=0)in vec3 p;layout(location=1)in vec3 n;uniform vec4 x,y,z;out vec3 N;void main(){vec4 q=vec4(p,1.);gl_Position=vec4(dot(q,x),dot(q,y),dot(q,z),1.);N=vec3(dot(n,normalize(x.xyz)),dot(n,normalize(y.xyz)),dot(n,-normalize(z.xyz)));}'
-const frag='#version 300 es\n'+
- 'precision highp float;in vec3 N;uniform vec3 tint;uniform float code;out vec4 pixel;void main(){vec3 a=normalize(N);if(a.z<0.)a=-a;float d=max(0.,dot(a,normalize(vec3(-.52,.68,.77))));float fill=max(0.,dot(a,normalize(vec3(.8,-.18,.48))));float rim=pow(1.-abs(a.z),3.);pixel=vec4(tint*(.37+.58*d+.19*fill)+vec3(.1,.13,.14)*rim,code/255.);}'
+ 'layout(location=0)in vec3 p;layout(location=1)in vec3 n;uniform vec4 x,y,z;uniform vec3 axis;out float level;out vec3 N;void main(){level=1000.*dot(axis,p);vec4 q=vec4(p,1.);gl_Position=vec4(dot(q,x),dot(q,y),dot(q,z),1.);N=vec3(dot(n,normalize(x.xyz)),dot(n,normalize(y.xyz)),dot(n,-normalize(z.xyz)));}'
+const frag=`#version 300 es
+precision highp float;in vec3 N;in float level;uniform vec3 tint;uniform vec4 contour;uniform float code;out vec4 pixel;void main(){vec3 a=normalize(N);if(a.z<0.)a=-a;float d=max(0.,dot(a,normalize(vec3(-.52,.68,.77))));float fill=max(0.,dot(a,normalize(vec3(.8,-.18,.48))));float rim=pow(1.-abs(a.z),3.);vec3 material=tint;
+ if(contour.w>0.){
+  float d=min(level-contour.x,contour.y-level)/max(.00001,fwidth(level));
+  if(contour.w==1.)material=mix(tint,vec3(.22,.96,1.),.82*smoothstep(-.4,.4,d));
+  float edge=abs(d)/contour.z;
+  material=mix(material,vec3(.015,.24,.30),1.-smoothstep(.85,1.2,edge));
+  material=mix(material,vec3(.24,1.,1.),1.-smoothstep(.25,.7,edge));
+ }
+ pixel=vec4(material*(.37+.58*d+.19*fill)+vec3(.1,.13,.14)*rim,code/255.);}`
 const quad='#version 300 es\n'+
  'out vec2 uv;void main(){uv=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(uv*2.-1.,0.,1.);}'
 const finish='#version 300 es\n'+
@@ -98,7 +106,7 @@ export function renderer(canvas){
  }
  const model=program(vert,frag),display=program(quad,finish)
  const loc=(p,k)=>g.getUniformLocation(p,k)
- const U=Object.fromEntries(['x','y','z','code','tint'].map(k=>[k,loc(model,k)]))
+ const U=Object.fromEntries(['x','y','z','code','tint','axis','contour'].map(k=>[k,loc(model,k)]))
  const A=Object.fromEntries(['base','light','accent','selected','pixel','ghost','members'].map(k=>[k,loc(display,k)]))
  const fb=own('Framebuffer'),tex=own('Texture'),depth=own('Renderbuffer')
  g.bindTexture(g.TEXTURE_2D,tex)
@@ -132,7 +140,7 @@ export function renderer(canvas){
   })
   g.bindVertexArray(null)
  }
- function draw(camera,selected,only,colors,ghost=false){
+ function draw(camera,selected,only,colors,ghost=false,landmark=null){
   resize()
   g.bindFramebuffer(g.FRAMEBUFFER,fb);g.enable(g.DEPTH_TEST)
   g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
@@ -146,8 +154,12 @@ export function renderer(canvas){
   for(let item of items){
    const highlighted=Array.isArray(selected)?selected.includes(item.id):selected===item.id
    if(only&&!highlighted)continue
-   if(highlighted){members|=1<<item.code;if(!Array.isArray(selected))mark=item.code;if(ghost)g.depthRange(0,.49)}
-   g.uniform3fv(U.tint,highlighted?[.22,.96,1]:[1,.935,.8])
+   if(highlighted){members|=1<<item.code;if(!landmark&&!Array.isArray(selected))mark=item.code;if(ghost)g.depthRange(0,.49)}
+   // Shade the original fragments in-place, retaining their lighting, depth and bone IDs.
+   const c=highlighted&&landmark?.contours
+   if(c)g.uniform3fv(U.axis,c.axis)
+   g.uniform4f(U.contour,c?c.levels[0]:0,c?c.levels[1]:0,ratio,c?(landmark.shape==='patch'?1:2):0)
+   g.uniform3fv(U.tint,highlighted&&!landmark?[.22,.96,1]:[1,.935,.8])
    g.uniform1f(U.code,item.code);g.bindVertexArray(item.vao);g.drawElements(g.TRIANGLES,item.count,g.UNSIGNED_INT,0)
    if(ghost&&highlighted)g.depthRange(.5,1)
   }

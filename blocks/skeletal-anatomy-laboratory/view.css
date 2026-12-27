@@ -62,6 +62,9 @@
 .sr-hand-wrist .bones button:hover{background:var(--control);color:var(--control-ink)}
 .sr-hand-wrist .bones button[aria-pressed=true]{color:var(--on-primary);background:var(--primary);font-weight:700}
 .sr-hand-wrist .bones button[aria-pressed=true]::after{content:"✓"}
+.sr-hand-wrist .landmark-mode .bones button{gap:.45rem}
+.sr-hand-wrist .feature-type{flex:none;margin-left:auto;font-size:.77rem;border:1px solid currentColor;border-radius:.35rem;padding:.16rem .35rem}
+.sr-hand-wrist .location-note{font-size:.87rem}
 .sr-hand-wrist .bones h3{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--aqua);margin:.7rem 0 .15rem}
 .sr-hand-wrist .status{padding:0 var(--pad) var(--gap);color:var(--muted);font-size:var(--wp--preset--font-size--small,.875rem)}
 .sr-hand-wrist details{border-bottom:1px solid var(--edge);padding-block:.3rem}
@@ -78,16 +81,17 @@
 .sr-hand-wrist .practice .note{color:var(--aqua);font-size:.88rem}
 .sr-hand-wrist .practice:has(.task[hidden]) .commit,.sr-hand-wrist .identifying [data-mode],.sr-hand-wrist .identifying .source{display:none}
 .sr-hand-wrist .brief{display:none;background:var(--panel);padding:.6rem .9rem;font-weight:600}
-.sr-hand-wrist .pin{position:absolute;z-index:2;width:12px;height:12px;border:1px solid white;box-shadow:0 0 0 1px #101d2b,0 2px 5px #0009;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);pointer-events:none}
-.sr-hand-wrist .pin::after{content:"";width:8px;height:8px;border-radius:50%;background:#ff573d;box-shadow:0 0 0 1.5px #101d2b}
+.sr-hand-wrist :is(.pin,.landmark-pin){position:absolute;z-index:2;width:12px;height:12px;border:1px solid white;box-shadow:0 0 0 1px #101d2b,0 2px 5px #0009;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);pointer-events:none}
+.sr-hand-wrist :is(.pin,.landmark-pin)::after{content:"";width:8px;height:8px;border-radius:50%;background:#ff573d;box-shadow:0 0 0 1.5px #101d2b}
 .sr-hand-wrist .joint-ring,.sr-hand-wrist .joint-mode .pin:not(.aim){
  position:absolute;z-index:2;width:16px;height:16px;border:3px solid #ff573d;box-shadow:0 0 0 1px #101d2b,inset 0 0 0 1px #101d2b;
  border-radius:50%;transform:translate(-50%,-50%);pointer-events:none
 }
 .sr-hand-wrist .joint-mode .pin:not(.aim)::after{display:none}
+.sr-hand-wrist .landmark-mode .pin.aim{border-color:#38f5ff}
 .sr-hand-wrist .pin.aim::after{width:4px;height:4px;background:white}
 .sr-hand-wrist .identifying .status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.sr-hand-wrist .practice .choices button[aria-pressed=true]::after{content:" ✓"}
+.sr-hand-wrist .practice .choices button[aria-pressed=true]::after{content:" ×"}
 .sr-hand-wrist .practice .choices{margin-top:.5rem}
 .sr-hand-wrist .practice .choices button{text-align:left}
 .sr-hand-wrist .status{overflow-wrap:anywhere}
@@ -110,7 +114,7 @@
 @container hw (max-width:870px){
  .sr-hand-wrist .bar .set{flex:1 1 42%;display:grid;grid-template-columns:1fr 1fr}
  .sr-hand-wrist .bar .set span{grid-column:1/-1}
- .sr-hand-wrist .bar .subject{flex-basis:100%}
+ .sr-hand-wrist .bar .subject{flex-basis:100%;grid-template-columns:1fr 1fr 1.4fr}
  .sr-hand-wrist .bar .subject+.set{padding-left:0;border-left:0}
  .sr-hand-wrist .bar .set+.set{padding-left:var(--gap)}
  .sr-hand-wrist .selection .set{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}
@@ -145,4 +149,20 @@
  .sr-hand-wrist .tools button:last-child{margin-left:0}
  .sr-hand-wrist .guide{font-size:.78rem}
  .sr-hand-wrist .info,.sr-hand-wrist .directory{padding:.8rem}
+}
+
+.sr-hand-wrist .dots{position:absolute;inset:0;pointer-events:none;z-index:1}
+.sr-hand-wrist .dots i{position:absolute;width:7px;height:7px;transform:translate(-50%,-50%);border-radius:50%;background:#e4fcff;border:1.5px solid #143d51;box-shadow:0 0 0 1px #ffffffb0}
+.sr-hand-wrist .selection strong{flex-basis:13rem}
+.sr-hand-wrist .limit:empty,.sr-hand-wrist .note:empty{display:none}
+.sr-hand-wrist .practice .note{font-size:1rem;font-weight:600}
+@container hw (max-width:870px){
+ .sr-hand-wrist .identifying .work{display:contents}
+ .sr-hand-wrist .identifying .layout{gap:.4rem}
+ .sr-hand-wrist .identifying .tools{order:2}
+ .sr-hand-wrist .identifying .stage{height:clamp(315px,46svh,460px)}
+ .sr-hand-wrist .identifying .prompt,.sr-hand-wrist .identifying .method{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .sr-hand-wrist .identifying .info{padding:.65rem;gap:.35rem}
+ .sr-hand-wrist .identifying .choices{margin:0}
+ .sr-hand-wrist .dots i{width:6px;height:6px}
 }

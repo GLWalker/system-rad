@@ -18,7 +18,7 @@ When System Rad uses a source, record it here under the relevant module or asset
 
 The read-only PHP catalog accepts an explicit metadata provider. The versioned contract is in [catalog.v1.json](src/Anatomy/catalog.v1.json). Synthetic fixtures exercise identity, provenance, geometry and review decisions.
 
-Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name it provide unscored practice with 41 technical bone targets. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
+Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name It provide unscored practice with all 58 bilateral bone and segment targets. Select once for feedback, retry a miss or choose Show answer for assistance. Next advances when you are ready. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
 
 The plugin includes both trial models, sided snapshots, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
 
@@ -38,6 +38,23 @@ The following Kenhub articles informed the original relationship descriptions an
 - [Distal radioulnar](https://www.kenhub.com/en/library/anatomy/distal-radioulnar-joint), [radiocarpal](https://www.kenhub.com/en/library/anatomy/the-wrist-joint), [midcarpal](https://www.kenhub.com/en/library/anatomy/midcarpal-joint) and [intercarpal](https://www.kenhub.com/en/library/anatomy/intercarpal-joints) relationships distinguish individual contacts from wrist complexes.
 - [Carpometacarpal joints](https://www.kenhub.com/en/library/anatomy/carpometacarpal-cmc-joints) and [metacarpal anatomy](https://www.kenhub.com/en/library/anatomy/the-metacarpal-bones) inform base relationships.
 - [Metacarpophalangeal joints](https://www.kenhub.com/en/library/anatomy/metacarpophalangeal-mcp-joints) and [interphalangeal joints](https://www.kenhub.com/en/library/anatomy/interphalangeal-joints-of-the-hand) inform digit levels and participant pairs.
+
+### Hand & Wrist landmarks
+
+Choose Landmarks for 64 entries per side. The private Anatomical Landmark Visualization Reference informed the localized cyan treatment and point-only convention. The private Anatomical Landmark Identification directive defines instructional scope. All coordinates come from the retained BodyParts3D teaching meshes credited above. No third-party illustrations or annotations are included.
+
+The two sides were sampled separately. Triangle weights attach 53 point locations per side. Ten further features per side have bounded patches. Transverse profiles at millimetre intervals along each bone’s principal axis identified narrow shaft sections between the flares of the metacarpals and proximal phalanges. The two stored levels bound a conservative teaching sample on that particular mesh. The renderer traces each level on the actual triangles. These edges have no claim to be exact anatomical junctions. Points represent individual samples at end expansions, shaft locations or prominences. For each distal phalanx, the tuft pin samples the terminal expansion near the tip along the bone’s own axis. The dorsal radial tubercle pin marks the distal dorsal prominence. Selecting the ulnar notch exposes the radius in isolation because the ulnar head normally covers it. This location is available in Explore only. The trapezium tubercle remains text only because the ridge and adjacent groove are difficult to distinguish on this model.
+
+Per side, 60 dorsal features and two palmar prominences (hook of hamate and scaphoid tubercle) support unscored practice. Explore and Locate show neutral dots at visible choices in the supported views. A tap can select a distinct dot or a supported surface. Close calls require clarification. Name It shows just the requested point or teaching patch. Hidden targets, ghosting and isolation cannot qualify answers.
+
+The educational recognition revision and the [Bones Inc. study workflow](https://github.com/GLWalker/bones-inc) informed direct feedback and repetition. No code or art from that project is required. The Hand Anatomy and Finger Positioning lesson informed coverage of distal tufts. The 210 bilateral practice targets are educational approximations. Independent scientific review remains pending. No target is approved for scoring, clinical measurement or use as a calibrated phantom.
+
+Sources used for terminology and anatomical relationships only, with original teaching descriptions and local mesh analysis by WSFive.
+
+- [Radius and ulna](https://www.kenhub.com/en/library/anatomy/the-radius-and-the-ulna) and [ulnar styloid](https://www.kenhub.com/en/library/anatomy/styloid-process-of-ulna) informed the distal forearm entries.
+- [Distal radius anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC4849245/) and [Lister’s tubercle](https://pmc.ncbi.nlm.nih.gov/articles/PMC4023390/) informed the notch and dorsal prominence. [Trapezium anatomy](https://www.kenhub.com/en/library/anatomy/trapezium-bone) informed the tubercle hold.
+- [Carpal bones](https://www.kenhub.com/en/library/anatomy/carpal-bones) informed palmar prominences.
+- [Metacarpals](https://www.kenhub.com/en/library/anatomy/the-metacarpal-bones), [phalanges](https://www.kenhub.com/en/library/anatomy/the-phalanges) and [AO Surgery Reference](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/thumb/distal-phalanx-diaphyseal-and-distal-simple/definition) informed end, shaft and tuft distinctions.
 
 ### Magnetic Field Laboratory — Field Explorer
 

@@ -1,0 +1,3660 @@
+{
+  "right": {
+    "side": "right",
+    "version": 1,
+    "revision": "trial.1",
+    "sha": "ee9f530812c4d30df80158b31da25272116ab43ad644a1e2e004999202edf79b",
+    "items": [
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-base.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-base.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.right",
+        "label": "Distal phalanx I · base",
+        "group": "Distal phalanges",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d94d4fe297c28401821eac0bf9d349ce4155afc553a35c88ebca158e2ed1d8db",
+          "shape": "point",
+          "triangle": 167,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.right",
+        "label": "Distal phalanx I · shaft",
+        "group": "Distal phalanges",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d94d4fe297c28401821eac0bf9d349ce4155afc553a35c88ebca158e2ed1d8db",
+          "shape": "point",
+          "triangle": 154,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-tuft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-tuft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.right",
+        "label": "Distal phalanx I · tuft",
+        "group": "Distal phalanges",
+        "region": "Thumb · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d94d4fe297c28401821eac0bf9d349ce4155afc553a35c88ebca158e2ed1d8db",
+          "shape": "point",
+          "triangle": 40,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.right",
+        "label": "Distal phalanx II · base",
+        "group": "Distal phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "db081d8e32b6ad34f72baad0a72d97c00e7eed174ec04c48539ab7601cfa5dad",
+          "shape": "point",
+          "triangle": 90,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.right",
+        "label": "Distal phalanx II · shaft",
+        "group": "Distal phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "db081d8e32b6ad34f72baad0a72d97c00e7eed174ec04c48539ab7601cfa5dad",
+          "shape": "point",
+          "triangle": 102,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-tuft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-tuft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.right",
+        "label": "Distal phalanx II · tuft",
+        "group": "Distal phalanges",
+        "region": "Index · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "db081d8e32b6ad34f72baad0a72d97c00e7eed174ec04c48539ab7601cfa5dad",
+          "shape": "point",
+          "triangle": 129,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.right",
+        "label": "Distal phalanx III · base",
+        "group": "Distal phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6c2392caa4ac30bf41b8183e310c90a1df14e29deb18c97fea9afc3f9f44f473",
+          "shape": "point",
+          "triangle": 128,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.right",
+        "label": "Distal phalanx III · shaft",
+        "group": "Distal phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6c2392caa4ac30bf41b8183e310c90a1df14e29deb18c97fea9afc3f9f44f473",
+          "shape": "point",
+          "triangle": 139,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-tuft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-tuft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.right",
+        "label": "Distal phalanx III · tuft",
+        "group": "Distal phalanges",
+        "region": "Middle · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6c2392caa4ac30bf41b8183e310c90a1df14e29deb18c97fea9afc3f9f44f473",
+          "shape": "point",
+          "triangle": 148,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-base.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-base.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.right",
+        "label": "Distal phalanx IV · base",
+        "group": "Distal phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c1d4159ceeb8ee651c6743b2dbd226968920b7f14d4ddf95c312ea01ac661b0a",
+          "shape": "point",
+          "triangle": 80,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.right",
+        "label": "Distal phalanx IV · shaft",
+        "group": "Distal phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c1d4159ceeb8ee651c6743b2dbd226968920b7f14d4ddf95c312ea01ac661b0a",
+          "shape": "point",
+          "triangle": 108,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-tuft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-tuft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.right",
+        "label": "Distal phalanx IV · tuft",
+        "group": "Distal phalanges",
+        "region": "Ring · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c1d4159ceeb8ee651c6743b2dbd226968920b7f14d4ddf95c312ea01ac661b0a",
+          "shape": "point",
+          "triangle": 60,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-base.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-base.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.right",
+        "label": "Distal phalanx V · base",
+        "group": "Distal phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "7f1f11fe502d2cd1380c358bdba163292b8332949009b832a6b3f4dc66ce1021",
+          "shape": "point",
+          "triangle": 62,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.right",
+        "label": "Distal phalanx V · shaft",
+        "group": "Distal phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "7f1f11fe502d2cd1380c358bdba163292b8332949009b832a6b3f4dc66ce1021",
+          "shape": "point",
+          "triangle": 126,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-tuft.right",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-tuft.left",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.right",
+        "label": "Distal phalanx V · tuft",
+        "group": "Distal phalanges",
+        "region": "Little · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "7f1f11fe502d2cd1380c358bdba163292b8332949009b832a6b3f4dc66ce1021",
+          "shape": "point",
+          "triangle": 145,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.hamate-prominence.right",
+        "other": "wsfive.anatomy.landmark.hamate-prominence.left",
+        "parent": "wsfive.anatomy.bone.hamate.right",
+        "label": "Hook of hamate",
+        "group": "Carpals",
+        "region": "Hook-shaped projection on the palm side of the wrist.",
+        "source": "carpal-bones",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "palmar"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "b34a46b2a45d0265b2d447ec0aebd274f8508006c74d29b25eda457b5cb3a395",
+          "shape": "point",
+          "triangle": 254,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "palmar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-base.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-base.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.right",
+        "label": "Metacarpal I · base",
+        "group": "Metacarpals",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a23560efeb92b4ad5b7a236aa6388db3345c8cb650c991f8c77159c06e1a21be",
+          "shape": "point",
+          "triangle": 476,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-shaft.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-shaft.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.right",
+        "label": "Metacarpal I · shaft",
+        "group": "Metacarpals",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a23560efeb92b4ad5b7a236aa6388db3345c8cb650c991f8c77159c06e1a21be",
+          "shape": "patch",
+          "triangle": 393,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.632379413172097,
+              -0.6571274230155865,
+              0.4102192434747642
+            ],
+            "levels": [
+              -278.74504649915605,
+              -260.74504649915605
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-head.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-head.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.right",
+        "label": "Metacarpal I · head",
+        "group": "Metacarpals",
+        "region": "Thumb · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a23560efeb92b4ad5b7a236aa6388db3345c8cb650c991f8c77159c06e1a21be",
+          "shape": "point",
+          "triangle": 207,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-base.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-base.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.right",
+        "label": "Metacarpal II · base",
+        "group": "Metacarpals",
+        "region": "Index · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "22720cca1af0d629d78857d8021ece08cc9f6a428042ec36961aebd82efd4aea",
+          "shape": "point",
+          "triangle": 439,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-shaft.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-shaft.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.right",
+        "label": "Metacarpal II · shaft",
+        "group": "Metacarpals",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "22720cca1af0d629d78857d8021ece08cc9f6a428042ec36961aebd82efd4aea",
+          "shape": "patch",
+          "triangle": 460,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.25923331809007627,
+              -0.9428204825480966,
+              0.20949373374825295
+            ],
+            "levels": [
+              -626.3522912115682,
+              -600.3522912115682
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-head.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-head.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.right",
+        "label": "Metacarpal II · head",
+        "group": "Metacarpals",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "22720cca1af0d629d78857d8021ece08cc9f6a428042ec36961aebd82efd4aea",
+          "shape": "point",
+          "triangle": 219,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-base.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-base.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.right",
+        "label": "Metacarpal III · base",
+        "group": "Metacarpals",
+        "region": "Middle · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "58357d1bd92968df36edbec3c803771fa3600dbf6f8a831fefe70184e73a5341",
+          "shape": "point",
+          "triangle": 369,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-shaft.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-shaft.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.right",
+        "label": "Metacarpal III · shaft",
+        "group": "Metacarpals",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "58357d1bd92968df36edbec3c803771fa3600dbf6f8a831fefe70184e73a5341",
+          "shape": "patch",
+          "triangle": 304,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.12183684335628195,
+              -0.948819170987887,
+              0.29137255252826344
+            ],
+            "levels": [
+              -659.789356821089,
+              -640.789356821089
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-head.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-head.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.right",
+        "label": "Metacarpal III · head",
+        "group": "Metacarpals",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "58357d1bd92968df36edbec3c803771fa3600dbf6f8a831fefe70184e73a5341",
+          "shape": "point",
+          "triangle": 188,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-base.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-base.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.right",
+        "label": "Metacarpal IV · base",
+        "group": "Metacarpals",
+        "region": "Ring · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "be9c58efec7b2fa75974b649b0d666e6cc48be11ebd5b0c63c9816d45a890e43",
+          "shape": "point",
+          "triangle": 296,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-shaft.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-shaft.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.right",
+        "label": "Metacarpal IV · shaft",
+        "group": "Metacarpals",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "be9c58efec7b2fa75974b649b0d666e6cc48be11ebd5b0c63c9816d45a890e43",
+          "shape": "patch",
+          "triangle": 398,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.045623123838509645,
+              -0.9632153451874439,
+              0.26482962328004306
+            ],
+            "levels": [
+              -717.561775539181,
+              -701.561775539181
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-head.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-head.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.right",
+        "label": "Metacarpal IV · head",
+        "group": "Metacarpals",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "be9c58efec7b2fa75974b649b0d666e6cc48be11ebd5b0c63c9816d45a890e43",
+          "shape": "point",
+          "triangle": 421,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-base.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-base.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.right",
+        "label": "Metacarpal V · base",
+        "group": "Metacarpals",
+        "region": "Little · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fdd3ca36aa11ab8d58a2568cb90e497f29c46b73e1ce1f5276f37f4a69b218b1",
+          "shape": "point",
+          "triangle": 197,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-shaft.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-shaft.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.right",
+        "label": "Metacarpal V · shaft",
+        "group": "Metacarpals",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fdd3ca36aa11ab8d58a2568cb90e497f29c46b73e1ce1f5276f37f4a69b218b1",
+          "shape": "patch",
+          "triangle": 253,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.18179934621963365,
+              -0.9408805593032559,
+              0.285819472463487
+            ],
+            "levels": [
+              -732.5341286058256,
+              -712.5341286058256
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-head.right",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-head.left",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.right",
+        "label": "Metacarpal V · head",
+        "group": "Metacarpals",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fdd3ca36aa11ab8d58a2568cb90e497f29c46b73e1ce1f5276f37f4a69b218b1",
+          "shape": "point",
+          "triangle": 403,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+        "label": "Middle phalanx II · base",
+        "group": "Middle phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2406eae53d05c930fbfa84bcc15f9f96927b377c08e41c645a81c699b8be52d2",
+          "shape": "point",
+          "triangle": 218,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+        "label": "Middle phalanx II · shaft",
+        "group": "Middle phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2406eae53d05c930fbfa84bcc15f9f96927b377c08e41c645a81c699b8be52d2",
+          "shape": "point",
+          "triangle": 134,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-head.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-head.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.right",
+        "label": "Middle phalanx II · head",
+        "group": "Middle phalanges",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2406eae53d05c930fbfa84bcc15f9f96927b377c08e41c645a81c699b8be52d2",
+          "shape": "point",
+          "triangle": 94,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+        "label": "Middle phalanx III · base",
+        "group": "Middle phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a56c5f2bf5a1c459d5f62707350600ed3e1623bd05d912da37bfc9560f943af0",
+          "shape": "point",
+          "triangle": 158,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+        "label": "Middle phalanx III · shaft",
+        "group": "Middle phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a56c5f2bf5a1c459d5f62707350600ed3e1623bd05d912da37bfc9560f943af0",
+          "shape": "point",
+          "triangle": 225,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-head.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-head.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.right",
+        "label": "Middle phalanx III · head",
+        "group": "Middle phalanges",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a56c5f2bf5a1c459d5f62707350600ed3e1623bd05d912da37bfc9560f943af0",
+          "shape": "point",
+          "triangle": 184,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-base.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-base.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+        "label": "Middle phalanx IV · base",
+        "group": "Middle phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "022c7c4c8e113811df8df46959e815d86e15828760384ed32d0b11d405921405",
+          "shape": "point",
+          "triangle": 255,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+        "label": "Middle phalanx IV · shaft",
+        "group": "Middle phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "022c7c4c8e113811df8df46959e815d86e15828760384ed32d0b11d405921405",
+          "shape": "point",
+          "triangle": 281,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-head.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-head.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.right",
+        "label": "Middle phalanx IV · head",
+        "group": "Middle phalanges",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "022c7c4c8e113811df8df46959e815d86e15828760384ed32d0b11d405921405",
+          "shape": "point",
+          "triangle": 163,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-base.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-base.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+        "label": "Middle phalanx V · base",
+        "group": "Middle phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "53bc51947775b8fc9aec073df027712e0f22da08e23f4951f9b47606a1d26331",
+          "shape": "point",
+          "triangle": 79,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+        "label": "Middle phalanx V · shaft",
+        "group": "Middle phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "53bc51947775b8fc9aec073df027712e0f22da08e23f4951f9b47606a1d26331",
+          "shape": "point",
+          "triangle": 128,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-head.right",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-head.left",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.right",
+        "label": "Middle phalanx V · head",
+        "group": "Middle phalanges",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "53bc51947775b8fc9aec073df027712e0f22da08e23f4951f9b47606a1d26331",
+          "shape": "point",
+          "triangle": 135,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-base.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-base.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+        "label": "Proximal phalanx I · base",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2f8e3457acaac735ba6f4c355ea2c26d9d7e0e4e6934806e7bf457b229104c76",
+          "shape": "point",
+          "triangle": 300,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+        "label": "Proximal phalanx I · shaft",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2f8e3457acaac735ba6f4c355ea2c26d9d7e0e4e6934806e7bf457b229104c76",
+          "shape": "patch",
+          "triangle": 159,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.3652852622904968,
+              -0.8447029249594956,
+              0.3912079315635558
+            ],
+            "levels": [
+              -461.6353922691182,
+              -451.6353922691182
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-head.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-head.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.right",
+        "label": "Proximal phalanx I · head",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "2f8e3457acaac735ba6f4c355ea2c26d9d7e0e4e6934806e7bf457b229104c76",
+          "shape": "point",
+          "triangle": 128,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+        "label": "Proximal phalanx II · base",
+        "group": "Proximal phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4f3e844d60a685cbe6306ba26e489a8ae05b727b4ea90e8dab1ae917eafaa578",
+          "shape": "point",
+          "triangle": 295,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+        "label": "Proximal phalanx II · shaft",
+        "group": "Proximal phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4f3e844d60a685cbe6306ba26e489a8ae05b727b4ea90e8dab1ae917eafaa578",
+          "shape": "patch",
+          "triangle": 303,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.2918202395502156,
+              -0.8574444078169217,
+              0.4238278368540029
+            ],
+            "levels": [
+              -461.445135876778,
+              -442.445135876778
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-head.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-head.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.right",
+        "label": "Proximal phalanx II · head",
+        "group": "Proximal phalanges",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4f3e844d60a685cbe6306ba26e489a8ae05b727b4ea90e8dab1ae917eafaa578",
+          "shape": "point",
+          "triangle": 102,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-base.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-base.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+        "label": "Proximal phalanx III · base",
+        "group": "Proximal phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "b791bb551c3d3ca1c549a946c849f3ed15e5241f79202fdbaf9fa589e5ab606b",
+          "shape": "point",
+          "triangle": 344,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+        "label": "Proximal phalanx III · shaft",
+        "group": "Proximal phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "b791bb551c3d3ca1c549a946c849f3ed15e5241f79202fdbaf9fa589e5ab606b",
+          "shape": "patch",
+          "triangle": 283,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.15326688238651223,
+              -0.8413175241892739,
+              0.5183571030241119
+            ],
+            "levels": [
+              -479.3280853328614,
+              -458.3280853328614
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-head.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-head.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.right",
+        "label": "Proximal phalanx III · head",
+        "group": "Proximal phalanges",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "b791bb551c3d3ca1c549a946c849f3ed15e5241f79202fdbaf9fa589e5ab606b",
+          "shape": "point",
+          "triangle": 295,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-base.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-base.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+        "label": "Proximal phalanx IV · base",
+        "group": "Proximal phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "91de84eac8ae5d600c702d9ccf5c6a6e58afec32ad399d743e216a4745d9b91e",
+          "shape": "point",
+          "triangle": 315,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+        "label": "Proximal phalanx IV · shaft",
+        "group": "Proximal phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "91de84eac8ae5d600c702d9ccf5c6a6e58afec32ad399d743e216a4745d9b91e",
+          "shape": "patch",
+          "triangle": 347,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.02370924435021617,
+              -0.8807341980493113,
+              0.4730170653568196
+            ],
+            "levels": [
+              -553.7424128406839,
+              -532.7424128406839
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-head.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-head.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.right",
+        "label": "Proximal phalanx IV · head",
+        "group": "Proximal phalanges",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "91de84eac8ae5d600c702d9ccf5c6a6e58afec32ad399d743e216a4745d9b91e",
+          "shape": "point",
+          "triangle": 279,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-base.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-base.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+        "label": "Proximal phalanx V · base",
+        "group": "Proximal phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3383c87639c3148871c99cf529c9a10569f6cb2e4a4bf9263f06e000e1e95611",
+          "shape": "point",
+          "triangle": 64,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-shaft.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-shaft.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+        "label": "Proximal phalanx V · shaft",
+        "group": "Proximal phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3383c87639c3148871c99cf529c9a10569f6cb2e4a4bf9263f06e000e1e95611",
+          "shape": "patch",
+          "triangle": 126,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.12716318657798903,
+              -0.8923778432105728,
+              0.43300266618830247
+            ],
+            "levels": [
+              -609.0936759172541,
+              -596.0936759172541
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-head.right",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-head.left",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.right",
+        "label": "Proximal phalanx V · head",
+        "group": "Proximal phalanges",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3383c87639c3148871c99cf529c9a10569f6cb2e4a4bf9263f06e000e1e95611",
+          "shape": "point",
+          "triangle": 248,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.radial-styloid.right",
+        "other": "wsfive.anatomy.landmark.radial-styloid.left",
+        "parent": "wsfive.anatomy.bone.radius.right",
+        "label": "Radial styloid process",
+        "group": "Distal forearm",
+        "region": "Distal projection on the thumb side.",
+        "source": "radius-ulna",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0b54197dcb3bd9a0b720a13c9aade3df81161951d2b40f931d2f069f2ffc0761",
+          "shape": "point",
+          "triangle": 148,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.ulnar-notch.right",
+        "other": "wsfive.anatomy.landmark.ulnar-notch.left",
+        "parent": "wsfive.anatomy.bone.radius.right",
+        "label": "Ulnar notch of radius",
+        "group": "Distal forearm",
+        "region": "Medial concavity facing the ulnar head.",
+        "source": "radius-ulna",
+        "limitation": "The ulnar head covers this region in the full assembly.",
+        "status": "explore",
+        "views": [],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0b54197dcb3bd9a0b720a13c9aade3df81161951d2b40f931d2f069f2ffc0761",
+          "shape": "point",
+          "triangle": 219,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "ulnar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.dorsal-tubercle.right",
+        "other": "wsfive.anatomy.landmark.dorsal-tubercle.left",
+        "parent": "wsfive.anatomy.bone.radius.right",
+        "label": "Dorsal tubercle of radius",
+        "group": "Distal forearm",
+        "region": "Lister’s tubercle · Raised area on the back of the distal radius.",
+        "source": "radius-ulna",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0b54197dcb3bd9a0b720a13c9aade3df81161951d2b40f931d2f069f2ffc0761",
+          "shape": "point",
+          "triangle": 4,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.scaphoid-prominence.right",
+        "other": "wsfive.anatomy.landmark.scaphoid-prominence.left",
+        "parent": "wsfive.anatomy.bone.scaphoid.right",
+        "label": "Scaphoid tubercle",
+        "group": "Carpals",
+        "region": "Prominence on the palm side near the base of the thumb.",
+        "source": "carpal-bones",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "palmar"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d468e8116d788c6a277679e9f763a8390c18cce21554284e209909e9327ebb71",
+          "shape": "point",
+          "triangle": 9,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "palmar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.trapezium-prominence.right",
+        "other": "wsfive.anatomy.landmark.trapezium-prominence.left",
+        "parent": "wsfive.anatomy.bone.trapezium.right",
+        "label": "Trapezium tubercle",
+        "group": "Carpals",
+        "region": "Palmar prominence beside the groove.",
+        "source": "carpal-bones",
+        "limitation": "The ridge cannot be distinguished reliably from the adjacent groove.",
+        "status": "held",
+        "views": []
+      },
+      {
+        "id": "wsfive.anatomy.landmark.ulnar-styloid.right",
+        "other": "wsfive.anatomy.landmark.ulnar-styloid.left",
+        "parent": "wsfive.anatomy.bone.ulna.right",
+        "label": "Ulnar styloid process",
+        "group": "Distal forearm",
+        "region": "Distal projection on the little-finger side, toward the back of the wrist.",
+        "source": "radius-ulna",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "71bc071bc18ae0b9021268e3c34d5fc6f02915bd04d1e7bc4d28fc25da5abb33",
+          "shape": "point",
+          "triangle": 43,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      }
+    ]
+  },
+  "left": {
+    "side": "left",
+    "version": 1,
+    "revision": "trial.1",
+    "sha": "7a59ca53ef81afef12bcf63830f29b1d1b780cd26eb31f3dbb8108c79aa1fced",
+    "items": [
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-base.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-base.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.left",
+        "label": "Distal phalanx I · base",
+        "group": "Distal phalanges",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0100fb7adafec7d551f0a618df15771d127e661c22428e41b523d0614dddd717",
+          "shape": "point",
+          "triangle": 82,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.left",
+        "label": "Distal phalanx I · shaft",
+        "group": "Distal phalanges",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0100fb7adafec7d551f0a618df15771d127e661c22428e41b523d0614dddd717",
+          "shape": "point",
+          "triangle": 147,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-i-tuft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-i-tuft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-i.left",
+        "label": "Distal phalanx I · tuft",
+        "group": "Distal phalanges",
+        "region": "Thumb · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "0100fb7adafec7d551f0a618df15771d127e661c22428e41b523d0614dddd717",
+          "shape": "point",
+          "triangle": 233,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.left",
+        "label": "Distal phalanx II · base",
+        "group": "Distal phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a09dc3532dd2f6d98634233c82daee192520b8538de5793dbf3aacd308acabc8",
+          "shape": "point",
+          "triangle": 198,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.left",
+        "label": "Distal phalanx II · shaft",
+        "group": "Distal phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a09dc3532dd2f6d98634233c82daee192520b8538de5793dbf3aacd308acabc8",
+          "shape": "point",
+          "triangle": 211,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-tuft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-ii-tuft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-ii.left",
+        "label": "Distal phalanx II · tuft",
+        "group": "Distal phalanges",
+        "region": "Index · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a09dc3532dd2f6d98634233c82daee192520b8538de5793dbf3aacd308acabc8",
+          "shape": "point",
+          "triangle": 239,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.left",
+        "label": "Distal phalanx III · base",
+        "group": "Distal phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4d2156239bea274c7db8934f59e9e5fd6a65873ae2055be6f9df43d30147e962",
+          "shape": "point",
+          "triangle": 94,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.left",
+        "label": "Distal phalanx III · shaft",
+        "group": "Distal phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4d2156239bea274c7db8934f59e9e5fd6a65873ae2055be6f9df43d30147e962",
+          "shape": "point",
+          "triangle": 180,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-tuft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iii-tuft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iii.left",
+        "label": "Distal phalanx III · tuft",
+        "group": "Distal phalanges",
+        "region": "Middle · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "4d2156239bea274c7db8934f59e9e5fd6a65873ae2055be6f9df43d30147e962",
+          "shape": "point",
+          "triangle": 180,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-base.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-base.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.left",
+        "label": "Distal phalanx IV · base",
+        "group": "Distal phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c46fb82076331c4dfb477e0f14d506dcf7d13217d640b0082fae7f75e631155d",
+          "shape": "point",
+          "triangle": 115,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.left",
+        "label": "Distal phalanx IV · shaft",
+        "group": "Distal phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c46fb82076331c4dfb477e0f14d506dcf7d13217d640b0082fae7f75e631155d",
+          "shape": "point",
+          "triangle": 171,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-tuft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-iv-tuft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-iv.left",
+        "label": "Distal phalanx IV · tuft",
+        "group": "Distal phalanges",
+        "region": "Ring · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "c46fb82076331c4dfb477e0f14d506dcf7d13217d640b0082fae7f75e631155d",
+          "shape": "point",
+          "triangle": 193,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-base.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-base.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.left",
+        "label": "Distal phalanx V · base",
+        "group": "Distal phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6692c1268733f942aa78f7cf7b74dd8f1d0c7c4d58fa8585688e86af557a16fe",
+          "shape": "point",
+          "triangle": 35,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.left",
+        "label": "Distal phalanx V · shaft",
+        "group": "Distal phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6692c1268733f942aa78f7cf7b74dd8f1d0c7c4d58fa8585688e86af557a16fe",
+          "shape": "point",
+          "triangle": 117,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-distal-phalanx-v-tuft.left",
+        "other": "wsfive.anatomy.landmark.manual-distal-phalanx-v-tuft.right",
+        "parent": "wsfive.anatomy.bone.manual-distal-phalanx-v.left",
+        "label": "Distal phalanx V · tuft",
+        "group": "Distal phalanges",
+        "region": "Little · Terminal expansion at the fingertip.",
+        "source": "distal-tuft",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "6692c1268733f942aa78f7cf7b74dd8f1d0c7c4d58fa8585688e86af557a16fe",
+          "shape": "point",
+          "triangle": 134,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.hamate-prominence.left",
+        "other": "wsfive.anatomy.landmark.hamate-prominence.right",
+        "parent": "wsfive.anatomy.bone.hamate.left",
+        "label": "Hook of hamate",
+        "group": "Carpals",
+        "region": "Hook-shaped projection on the palm side of the wrist.",
+        "source": "carpal-bones",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "palmar"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "1e02f705ad0e05b2d4160c4050f3cf0157a0b0b557c748dccc2a796744caab90",
+          "shape": "point",
+          "triangle": 156,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "palmar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-base.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-base.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.left",
+        "label": "Metacarpal I · base",
+        "group": "Metacarpals",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d32b0aa9aeaacbd76672c5ed5afe977aa669268f12088951c580c8c2090ec4a4",
+          "shape": "point",
+          "triangle": 176,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-shaft.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-shaft.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.left",
+        "label": "Metacarpal I · shaft",
+        "group": "Metacarpals",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d32b0aa9aeaacbd76672c5ed5afe977aa669268f12088951c580c8c2090ec4a4",
+          "shape": "patch",
+          "triangle": 261,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.6369606693925408,
+              -0.6237652247835207,
+              0.45298791374358993
+            ],
+            "levels": [
+              -245.78196933843822,
+              -228.78196933843822
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-i-head.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-i-head.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-i.left",
+        "label": "Metacarpal I · head",
+        "group": "Metacarpals",
+        "region": "Thumb · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "d32b0aa9aeaacbd76672c5ed5afe977aa669268f12088951c580c8c2090ec4a4",
+          "shape": "point",
+          "triangle": 524,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-base.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-base.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.left",
+        "label": "Metacarpal II · base",
+        "group": "Metacarpals",
+        "region": "Index · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "27d9ac0264f244bf8ec0065488201860108af772bbe391f53017731039aa9601",
+          "shape": "point",
+          "triangle": 379,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-shaft.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-shaft.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.left",
+        "label": "Metacarpal II · shaft",
+        "group": "Metacarpals",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "27d9ac0264f244bf8ec0065488201860108af772bbe391f53017731039aa9601",
+          "shape": "patch",
+          "triangle": 497,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.26327062858960143,
+              -0.9423523037640331,
+              0.20654469664616268
+            ],
+            "levels": [
+              -625.2404847214984,
+              -598.2404847214984
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-ii-head.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-ii-head.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-ii.left",
+        "label": "Metacarpal II · head",
+        "group": "Metacarpals",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "27d9ac0264f244bf8ec0065488201860108af772bbe391f53017731039aa9601",
+          "shape": "point",
+          "triangle": 602,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-base.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-base.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.left",
+        "label": "Metacarpal III · base",
+        "group": "Metacarpals",
+        "region": "Middle · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "9ae217a8b2ebce16cf282ae0ffd4ea669254e71dcfc0e4b4e571497ed99158a7",
+          "shape": "point",
+          "triangle": 172,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-shaft.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-shaft.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.left",
+        "label": "Metacarpal III · shaft",
+        "group": "Metacarpals",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "9ae217a8b2ebce16cf282ae0ffd4ea669254e71dcfc0e4b4e571497ed99158a7",
+          "shape": "patch",
+          "triangle": 427,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.1285410771685644,
+              -0.9473052839429679,
+              0.29341078796471953
+            ],
+            "levels": [
+              -656.5346212256057,
+              -638.5346212256057
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iii-head.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iii-head.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iii.left",
+        "label": "Metacarpal III · head",
+        "group": "Metacarpals",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "9ae217a8b2ebce16cf282ae0ffd4ea669254e71dcfc0e4b4e571497ed99158a7",
+          "shape": "point",
+          "triangle": 576,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-base.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-base.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.left",
+        "label": "Metacarpal IV · base",
+        "group": "Metacarpals",
+        "region": "Ring · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "408432a514b8f8a6fef6f19aeb374f969e01ab1748dd38c66ad5f74495a117eb",
+          "shape": "point",
+          "triangle": 85,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-shaft.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-shaft.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.left",
+        "label": "Metacarpal IV · shaft",
+        "group": "Metacarpals",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "408432a514b8f8a6fef6f19aeb374f969e01ab1748dd38c66ad5f74495a117eb",
+          "shape": "patch",
+          "triangle": 185,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.022822668380418316,
+              -0.9641135094884322,
+              0.2645075927641699
+            ],
+            "levels": [
+              -711.6600625426211,
+              -697.6600625426211
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-iv-head.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-iv-head.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-iv.left",
+        "label": "Metacarpal IV · head",
+        "group": "Metacarpals",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "408432a514b8f8a6fef6f19aeb374f969e01ab1748dd38c66ad5f74495a117eb",
+          "shape": "point",
+          "triangle": 213,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-base.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-base.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.left",
+        "label": "Metacarpal V · base",
+        "group": "Metacarpals",
+        "region": "Little · Expanded proximal end.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "cb06d43bb150968e172fe2c52450569b3edc5ca694d77fd65c4712f18d84e148",
+          "shape": "point",
+          "triangle": 214,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-shaft.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-shaft.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.left",
+        "label": "Metacarpal V · shaft",
+        "group": "Metacarpals",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "metacarpals",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "cb06d43bb150968e172fe2c52450569b3edc5ca694d77fd65c4712f18d84e148",
+          "shape": "patch",
+          "triangle": 233,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.19942269484774391,
+              -0.9394137148868401,
+              0.2788054179211195
+            ],
+            "levels": [
+              -736.2935656450793,
+              -718.2935656450793
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.metacarpal-v-head.left",
+        "other": "wsfive.anatomy.landmark.metacarpal-v-head.right",
+        "parent": "wsfive.anatomy.bone.metacarpal-v.left",
+        "label": "Metacarpal V · head",
+        "group": "Metacarpals",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "metacarpals",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "cb06d43bb150968e172fe2c52450569b3edc5ca694d77fd65c4712f18d84e148",
+          "shape": "point",
+          "triangle": 168,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+        "label": "Middle phalanx II · base",
+        "group": "Middle phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "ff04ff22b7a3af0303b3321ea3d7cde6881679d6c960af3bcb4107eb93fafa88",
+          "shape": "point",
+          "triangle": 203,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+        "label": "Middle phalanx II · shaft",
+        "group": "Middle phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "ff04ff22b7a3af0303b3321ea3d7cde6881679d6c960af3bcb4107eb93fafa88",
+          "shape": "point",
+          "triangle": 208,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-head.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-ii-head.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-ii.left",
+        "label": "Middle phalanx II · head",
+        "group": "Middle phalanges",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "ff04ff22b7a3af0303b3321ea3d7cde6881679d6c960af3bcb4107eb93fafa88",
+          "shape": "point",
+          "triangle": 205,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+        "label": "Middle phalanx III · base",
+        "group": "Middle phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "feb61d744806c4b7085de66261c4e5f949589ace75e5bab9f1b2e61c7ff952e4",
+          "shape": "point",
+          "triangle": 103,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+        "label": "Middle phalanx III · shaft",
+        "group": "Middle phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "feb61d744806c4b7085de66261c4e5f949589ace75e5bab9f1b2e61c7ff952e4",
+          "shape": "point",
+          "triangle": 286,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-head.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iii-head.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iii.left",
+        "label": "Middle phalanx III · head",
+        "group": "Middle phalanges",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "feb61d744806c4b7085de66261c4e5f949589ace75e5bab9f1b2e61c7ff952e4",
+          "shape": "point",
+          "triangle": 244,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-base.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-base.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+        "label": "Middle phalanx IV · base",
+        "group": "Middle phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "900d49c4812d2f6aafc0ebbb1bd0813758f978cadacb1200d60dcf090449aed3",
+          "shape": "point",
+          "triangle": 229,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+        "label": "Middle phalanx IV · shaft",
+        "group": "Middle phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "900d49c4812d2f6aafc0ebbb1bd0813758f978cadacb1200d60dcf090449aed3",
+          "shape": "point",
+          "triangle": 310,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-head.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-iv-head.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-iv.left",
+        "label": "Middle phalanx IV · head",
+        "group": "Middle phalanges",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "900d49c4812d2f6aafc0ebbb1bd0813758f978cadacb1200d60dcf090449aed3",
+          "shape": "point",
+          "triangle": 329,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-base.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-base.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+        "label": "Middle phalanx V · base",
+        "group": "Middle phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fc967d9df498731d17f37ac5e03ebcba9b1cd7318c66fb8241a88d0089e719c4",
+          "shape": "point",
+          "triangle": 53,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+        "label": "Middle phalanx V · shaft",
+        "group": "Middle phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fc967d9df498731d17f37ac5e03ebcba9b1cd7318c66fb8241a88d0089e719c4",
+          "shape": "point",
+          "triangle": 66,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-middle-phalanx-v-head.left",
+        "other": "wsfive.anatomy.landmark.manual-middle-phalanx-v-head.right",
+        "parent": "wsfive.anatomy.bone.manual-middle-phalanx-v.left",
+        "label": "Middle phalanx V · head",
+        "group": "Middle phalanges",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "fc967d9df498731d17f37ac5e03ebcba9b1cd7318c66fb8241a88d0089e719c4",
+          "shape": "point",
+          "triangle": 97,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-base.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-base.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+        "label": "Proximal phalanx I · base",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a69ea1c5051c5930d0135729d30c2eb91d6f442113a8f427d7f7f7765b825994",
+          "shape": "point",
+          "triangle": 59,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+        "label": "Proximal phalanx I · shaft",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a69ea1c5051c5930d0135729d30c2eb91d6f442113a8f427d7f7f7765b825994",
+          "shape": "patch",
+          "triangle": 274,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.33860080859602504,
+              -0.8444896047717941,
+              0.41495397317111854
+            ],
+            "levels": [
+              -466.19897222349795,
+              -457.19897222349795
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-head.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-i-head.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-i.left",
+        "label": "Proximal phalanx I · head",
+        "group": "Proximal phalanges",
+        "region": "Thumb · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "a69ea1c5051c5930d0135729d30c2eb91d6f442113a8f427d7f7f7765b825994",
+          "shape": "point",
+          "triangle": 310,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+        "label": "Proximal phalanx II · base",
+        "group": "Proximal phalanges",
+        "region": "Index · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3bf5013f609ea116ee09bc8330ea1461e4c1bf9575931e34026d0f0fbe6404df",
+          "shape": "point",
+          "triangle": 135,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+        "label": "Proximal phalanx II · shaft",
+        "group": "Proximal phalanges",
+        "region": "Index · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3bf5013f609ea116ee09bc8330ea1461e4c1bf9575931e34026d0f0fbe6404df",
+          "shape": "patch",
+          "triangle": 263,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.2971334810589353,
+              -0.8609084705183382,
+              0.41297493849333655
+            ],
+            "levels": [
+              -463.73716902247764,
+              -445.73716902247764
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-head.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-ii-head.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-ii.left",
+        "label": "Proximal phalanx II · head",
+        "group": "Proximal phalanges",
+        "region": "Index · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3bf5013f609ea116ee09bc8330ea1461e4c1bf9575931e34026d0f0fbe6404df",
+          "shape": "point",
+          "triangle": 269,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-base.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-base.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+        "label": "Proximal phalanx III · base",
+        "group": "Proximal phalanges",
+        "region": "Middle · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "e6d8fa01a352b058289b5ccfee6b5fb2a43014b9373850327ace3bfc05c0fdf6",
+          "shape": "point",
+          "triangle": 128,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+        "label": "Proximal phalanx III · shaft",
+        "group": "Proximal phalanges",
+        "region": "Middle · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "e6d8fa01a352b058289b5ccfee6b5fb2a43014b9373850327ace3bfc05c0fdf6",
+          "shape": "patch",
+          "triangle": 256,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.14419161745837206,
+              -0.8358296460133803,
+              0.5297146215651269
+            ],
+            "levels": [
+              -475.1954340055668,
+              -454.1954340055668
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-head.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iii-head.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iii.left",
+        "label": "Proximal phalanx III · head",
+        "group": "Proximal phalanges",
+        "region": "Middle · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "e6d8fa01a352b058289b5ccfee6b5fb2a43014b9373850327ace3bfc05c0fdf6",
+          "shape": "point",
+          "triangle": 411,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-base.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-base.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+        "label": "Proximal phalanx IV · base",
+        "group": "Proximal phalanges",
+        "region": "Ring · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3d21025eef54f599ccdc0e3ecc8e5269cc77959aed0cdb197ceeace1a539d9fe",
+          "shape": "point",
+          "triangle": 243,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+        "label": "Proximal phalanx IV · shaft",
+        "group": "Proximal phalanges",
+        "region": "Ring · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3d21025eef54f599ccdc0e3ecc8e5269cc77959aed0cdb197ceeace1a539d9fe",
+          "shape": "patch",
+          "triangle": 275,
+          "weights": [
+            0.45,
+            0.1,
+            0.45
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              0.01940848966912348,
+              -0.8649962055337135,
+              0.5014029067935695
+            ],
+            "levels": [
+              -539.440669678236,
+              -518.440669678236
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-head.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-iv-head.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-iv.left",
+        "label": "Proximal phalanx IV · head",
+        "group": "Proximal phalanges",
+        "region": "Ring · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3d21025eef54f599ccdc0e3ecc8e5269cc77959aed0cdb197ceeace1a539d9fe",
+          "shape": "point",
+          "triangle": 364,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-base.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-base.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+        "label": "Proximal phalanx V · base",
+        "group": "Proximal phalanges",
+        "region": "Little · Expanded proximal end.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "763d1b834157aec336dae3345038a283cea128f19b6c5e80110780ae84e195cb",
+          "shape": "point",
+          "triangle": 126,
+          "weights": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-shaft.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-shaft.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+        "label": "Proximal phalanx V · shaft",
+        "group": "Proximal phalanges",
+        "region": "Little · Body between the proximal and distal ends.",
+        "source": "phalanges",
+        "limitation": "Cyan marks a conservative shaft core between flares. Exact transitions are unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "763d1b834157aec336dae3345038a283cea128f19b6c5e80110780ae84e195cb",
+          "shape": "patch",
+          "triangle": 50,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal",
+          "contours": {
+            "axis": [
+              -0.1419474960858117,
+              -0.8677091419844701,
+              0.4763735438409051
+            ],
+            "levels": [
+              -588.1289583416659,
+              -576.1289583416659
+            ]
+          }
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-head.left",
+        "other": "wsfive.anatomy.landmark.manual-proximal-phalanx-v-head.right",
+        "parent": "wsfive.anatomy.bone.manual-proximal-phalanx-v.left",
+        "label": "Proximal phalanx V · head",
+        "group": "Proximal phalanges",
+        "region": "Little · Distal end facing the next phalanx.",
+        "source": "phalanges",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "763d1b834157aec336dae3345038a283cea128f19b6c5e80110780ae84e195cb",
+          "shape": "point",
+          "triangle": 81,
+          "weights": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.radial-styloid.left",
+        "other": "wsfive.anatomy.landmark.radial-styloid.right",
+        "parent": "wsfive.anatomy.bone.radius.left",
+        "label": "Radial styloid process",
+        "group": "Distal forearm",
+        "region": "Distal projection on the thumb side.",
+        "source": "radius-ulna",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3a47581cc3386d86fe584eb67b08158af3de85592afdb13720f4ab7e53e32c2c",
+          "shape": "point",
+          "triangle": 52,
+          "weights": [
+            0.2,
+            0.2,
+            0.6
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.ulnar-notch.left",
+        "other": "wsfive.anatomy.landmark.ulnar-notch.right",
+        "parent": "wsfive.anatomy.bone.radius.left",
+        "label": "Ulnar notch of radius",
+        "group": "Distal forearm",
+        "region": "Medial concavity facing the ulnar head.",
+        "source": "radius-ulna",
+        "limitation": "The ulnar head covers this region in the full assembly.",
+        "status": "explore",
+        "views": [],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3a47581cc3386d86fe584eb67b08158af3de85592afdb13720f4ab7e53e32c2c",
+          "shape": "point",
+          "triangle": 180,
+          "weights": [
+            0.45,
+            0.45,
+            0.1
+          ],
+          "view": "ulnar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.dorsal-tubercle.left",
+        "other": "wsfive.anatomy.landmark.dorsal-tubercle.right",
+        "parent": "wsfive.anatomy.bone.radius.left",
+        "label": "Dorsal tubercle of radius",
+        "group": "Distal forearm",
+        "region": "Lister’s tubercle · Raised area on the back of the distal radius.",
+        "source": "radius-ulna",
+        "limitation": "Approximate educational location only.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "3a47581cc3386d86fe584eb67b08158af3de85592afdb13720f4ab7e53e32c2c",
+          "shape": "point",
+          "triangle": 8,
+          "weights": [
+            0.2,
+            0.6,
+            0.2
+          ],
+          "view": "dorsal"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.scaphoid-prominence.left",
+        "other": "wsfive.anatomy.landmark.scaphoid-prominence.right",
+        "parent": "wsfive.anatomy.bone.scaphoid.left",
+        "label": "Scaphoid tubercle",
+        "group": "Carpals",
+        "region": "Prominence on the palm side near the base of the thumb.",
+        "source": "carpal-bones",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "palmar"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "92b9102afa449aa27664da984ac002e3c960e90e14e5bd44926d18f51ecba92f",
+          "shape": "point",
+          "triangle": 275,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "palmar"
+        }
+      },
+      {
+        "id": "wsfive.anatomy.landmark.trapezium-prominence.left",
+        "other": "wsfive.anatomy.landmark.trapezium-prominence.right",
+        "parent": "wsfive.anatomy.bone.trapezium.left",
+        "label": "Trapezium tubercle",
+        "group": "Carpals",
+        "region": "Palmar prominence beside the groove.",
+        "source": "carpal-bones",
+        "limitation": "The ridge cannot be distinguished reliably from the adjacent groove.",
+        "status": "held",
+        "views": []
+      },
+      {
+        "id": "wsfive.anatomy.landmark.ulnar-styloid.left",
+        "other": "wsfive.anatomy.landmark.ulnar-styloid.right",
+        "parent": "wsfive.anatomy.bone.ulna.left",
+        "label": "Ulnar styloid process",
+        "group": "Distal forearm",
+        "region": "Distal projection on the little-finger side, toward the back of the wrist.",
+        "source": "radius-ulna",
+        "limitation": "Point location only. Surface extent unverified.",
+        "status": "technical-only",
+        "views": [
+          "dorsal"
+        ],
+        "attachment": {
+          "frame": "frame.gltf",
+          "pose": "retained.1",
+          "topology": "5601e30c3a9d606a2993cac2217b52eb904577bb655f90532929292e7124a282",
+          "shape": "point",
+          "triangle": 56,
+          "weights": [
+            0.1,
+            0.45,
+            0.45
+          ],
+          "view": "dorsal"
+        }
+      }
+    ]
+  }
+}

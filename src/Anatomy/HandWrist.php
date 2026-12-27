@@ -9,6 +9,7 @@ defined( 'ABSPATH' ) || exit;
 /** Digest-pinned teaching derivatives exported from the validated M2 catalog. */
 final class HandWrist {
 	private const FILES = [
+		'landmarks.json' => 'e86315dccf98a8dd01208da6083424c0fd5b8785a416281092acca16c6f68ac7',
 		'joints.json' => 'f862f336bed087269715db561b0ee3c70603ea77728865f72eef5a693f60fc9a',
 		'left-dorsal.png' => 'bfc7ec6e05795d7ac16c73c96010355a258201e0ad3b63dd51d3ff756cd8ab60',
 		'left-palmar.png' => 'b00d35769411602560d165ab2938bd956d6958f445af4cd4c36807992c368d1d',
@@ -16,7 +17,7 @@ final class HandWrist {
 		'left-ulnar.png' => 'b1f867897f9a91051ecba1bf1fa21727d34c6f013619df25735b1afd7e276df9',
 		'left.glb' => '7a59ca53ef81afef12bcf63830f29b1d1b780cd26eb31f3dbb8108c79aa1fced',
 		'left.json' => '3401d8e25f6b036f8907756b0ad7393e6075743c33d0deb1a91f6f545fd0a3ef',
-		'pairs.json' => '7ff9c9d0d40afce795d646851050a4adec39062258b33fed979f342ed9fce9a7',
+		'pairs.json' => '7c772ab7faad681bb23a950ca87012ed842bafd2822116ebce66acb56c7a5846',
 		'right-dorsal.png' => '4ea393d45a816d6de4ebddc8c2b9be7d3839f8e49a269296db4f432d17cac80f',
 		'right-palmar.png' => 'aacada7e2572fa71da70b0e69cf19f16a63a045ffa03cc91a8646da0e2ee8cb7',
 		'right-radial.png' => 'add0e2e1bfc07fe396c52bd18c3d0d8c4961d1acf22eae0f7fed38fb07d6c269',
@@ -26,7 +27,7 @@ final class HandWrist {
 	];
 
 	public static function valid_request( string $key ): bool {
-		return 1 === preg_match( '~\A(?:(?:catalog|practice|geometry|joints)/(?:right|left)|(?:plate|still)/(?:right|left)/(?:dorsal|palmar|radial|ulnar))\z~D', $key );
+		return 1 === preg_match( '~\A(?:(?:catalog|practice|geometry|joints|landmarks)/(?:right|left)|(?:plate|still)/(?:right|left)/(?:dorsal|palmar|radial|ulnar))\z~D', $key );
 	}
 
 	private static function demand( bool $ok ): void {
@@ -52,6 +53,10 @@ final class HandWrist {
 		self::demand( self::valid_request( 'catalog/' . $side ) );
 		$data = $this->records( $side );
 		self::demand( $data['side'] === $side && 29 === count( $data['items'] ) );
+		$views = array_column( $this->records( 'pairs' )[ $side ], 'view', 'target' );
+		foreach ( $data['items'] as $index => $bone ) {
+			$data['items'][ $index ]['reference'] = $views[ $bone['id'] ];
+		}
 		foreach ( $data['items'] as $item ) {
 			self::demand( 'trial.1' === $item['revision'] && self::FILES[ $side . '.glb' ] === $item['sha'] );
 		}
@@ -95,11 +100,49 @@ final class HandWrist {
 
 	/** Read-only relationship graph for catalog consumers. No spatial approvals are imported. */
 	public function joint_catalog(): Catalog {
+		return $this->relationship_catalog( 'joint' );
+	}
+
+	public function landmarks( string $side ): array {
+		$bones = array_column( $this->snapshot( $side )['items'], null, 'id' );
+		$registry = $this->records( 'landmarks' );
+		$data = $registry[ $side ];
+		$opposite = 'left' === $side ? 'right' : 'left';
+		$others = array_column( $registry[ $opposite ]['items'], null, 'id' );
+		self::demand( 1 === $data['version'] && $side === $data['side'] && 'trial.1' === $data['revision']
+			&& self::FILES[ $side . '.glb' ] === $data['sha'] );
+		$seen = [];
+		foreach ( $data['items'] as $row ) {
+			$id = $row['id'];
+			$bone = $bones[ $row['parent'] ];
+			$other = $others[ $row['other'] ];
+			self::demand( ! isset( $seen[ $id ] ) && $id !== $bone['id'] && $other['other'] === $id
+				&& $bone['other'] === $other['parent'] && $other['label'] === $row['label'] );
+			$seen[ $id ] = true;
+			$a = $row['attachment'] ?? null;
+			if ( 'held' === $row['status'] ) {
+				self::demand( null === $a && [] === $row['views'] );
+				continue;
+			}
+			self::demand( $a['topology'] === $bone['topology'] && 'frame.gltf' === $a['frame']
+				&& 'retained.1' === $a['pose'] && in_array( $a['view'], [ 'dorsal', 'palmar', 'ulnar' ], true )
+				&& ( 'ulnar' !== $a['view'] || 'explore' === $row['status'] )
+				&& in_array( $row['status'], [ 'technical-only', 'explore' ], true )
+				&& $row['views'] === ( 'technical-only' === $row['status'] ? [ $a['view'] ] : [] ) );
+		}
+		return $data;
+	}
+
+	public function landmark_catalog(): Catalog {
+		return $this->relationship_catalog( 'landmark' );
+	}
+
+	private function relationship_catalog( string $kind ): Catalog {
 		$region = 'wsfive.anatomy.region.hand-wrist';
 		$db = [
 			'schema' => 1,
 			'versions' => [
-				'content' => 'joints.1', 'terminology' => 'teaching.1', 'geometry' => 'trial.1',
+				'content' => $kind . 's.1', 'terminology' => 'teaching.1', 'geometry' => 'trial.1',
 				'transforms' => 'retained.1', 'annotations' => 'none',
 			],
 			'concepts' => [ [
@@ -110,7 +153,7 @@ final class HandWrist {
 			'frames' => [], 'representations' => [], 'annotations' => [], 'reviews' => [], 'migrations' => [],
 		];
 		foreach ( [ 'right', 'left' ] as $side ) {
-			$rows = [ 'bone' => $this->snapshot( $side ), 'joint' => $this->joints( $side ) ];
+			$rows = [ 'bone' => $this->snapshot( $side ), $kind => 'joint' === $kind ? $this->joints( $side ) : $this->landmarks( $side ) ];
 			foreach ( $rows as $category => $snapshot ) {
 				foreach ( $snapshot['items'] as $row ) {
 					$id = $row['id'];
@@ -118,11 +161,15 @@ final class HandWrist {
 					$concept = substr( $id, 0, -strlen( $side ) - 1 );
 					$reference = $row['source'] ?? 'BodyParts3D 4.0 PART-OF';
 					if ( 'right' === $side ) {
-						$db['concepts'][] = [
+						$definition = [
 							'id' => $concept, 'category' => $category, 'label' => $row['label'],
 							'definition' => $row['region'], 'lifecycle' => 'active', 'group' => $row['group'],
 							'classification' => $row['classification'] ?? null, 'scope' => $row['scope'] ?? null,
 						];
+						if ( isset( $row['parent'] ) ) {
+							$definition['parent'] = substr( $row['parent'], 0, -strlen( $side ) - 1 );
+						}
+						$db['concepts'][] = $definition;
 						$db['terms'][] = [
 							'id' => 'term.' . $concept, 'concept' => $concept, 'label' => $row['label'],
 							'language' => 'en', 'kind' => 'preferred', 'authority' => 'WSFive teaching vocabulary',
@@ -133,12 +180,12 @@ final class HandWrist {
 						'id' => $id, 'concept' => $concept, 'side' => $side, 'regions' => [ $region ],
 						'missing' => isset( $row['limitation'] ) ? [ $row['limitation'] ] : [],
 					];
-					foreach ( [ 'counterpart' => [ $row['other'] ], 'participant' => $row['participants'] ?? [] ] as $type => $ids ) {
+					foreach ( [ 'counterpart' => [ $row['other'] ], 'participant' => $row['participants'] ?? [], 'landmark-of' => isset( $row['parent'] ) ? [ $row['parent'] ] : [] ] as $type => $ids ) {
 						foreach ( $ids as $to ) {
 							$db['relations'][] = [
 								'id' => "edge.$type.$id.$to", 'type' => $type, 'from' => $id, 'to' => $to,
 								'evidence' => $reference, 'review' => 'pending', 'scope' => 'regional',
-								'role' => 'participant' === $type ? 'bony context' : 'contralateral',
+								'role' => 'counterpart' === $type ? 'contralateral' : 'bony context',
 							];
 						}
 					}
@@ -165,7 +212,7 @@ final class HandWrist {
 			}
 			$seen[ $id ] = true;
 		}
-		self::demand( count( $pairs ) === ( 'right' === $side ? 20 : 21 ) );
+		self::demand( 29 === count( $pairs ) );
 		return $pairs;
 	}
 

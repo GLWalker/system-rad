@@ -47,7 +47,7 @@ expect_result( renders_lab( 'private' ), $editor );
 expect_result( renders_lab( 'trash' ), false );
 
 $provider = new HandWrist();
-foreach ( [ 'left' => 21, 'right' => 20 ] as $side => $count ) {
+foreach ( [ 'left' => 29, 'right' => 29 ] as $side => $count ) {
 	expect_result( 29 === count( $provider->snapshot( $side )['items'] ), true );
 	expect_result( $count === count( $provider->practice( $side ) ), true );
 	expect_result( str_starts_with( $provider->geometry( $side ), 'glTF' ), true );
@@ -77,6 +77,25 @@ foreach ( [ 'left', 'right' ] as $side ) {
 		foreach ( [ 'dorsal', 'palmar', 'radial', 'ulnar' ] as $view ) {
 			$context = [ 'pose' => 'retained.1', 'view' => $view, 'interaction' => 'touch' ];
 			expect_result( $catalog->eligibility( $id, 'trial', 'trial.1', $context )['eligible'], false );
+		}
+	}
+}
+
+$features = $provider->landmark_catalog();
+expect_result( HandWrist::valid_request( 'landmarks/both' ), false );
+foreach ( [ 'left' => 62, 'right' => 62 ] as $side => $count ) {
+	expect_result( HandWrist::valid_request( 'landmarks/' . $side ), true );
+	$rows = $provider->landmarks( $side )['items'];
+	expect_result( 64 === count( $features->region( 'wsfive.anatomy.region.hand-wrist', $side, 'landmark' ) ), true );
+	expect_result( $count === count( array_filter( array_column( $rows, 'views' ) ) ), true );
+	foreach ( $rows as $row ) {
+		$id = $row['id'];
+		expect_result( $row['other'] === $features->relations( $id, 'counterpart' )[0]['to'], true );
+		expect_result( $row['parent'] === $features->relations( $id, 'landmark-of' )[0]['to'], true );
+		expect_result( $features->eligibility( $id, 'trial', 'trial.1' )['eligible'], false );
+		foreach ( [ 'dorsal', 'palmar', 'radial', 'ulnar' ] as $view ) {
+			$context = [ 'pose' => 'retained.1', 'view' => $view, 'interaction' => 'touch' ];
+			expect_result( $features->eligibility( $id, 'trial', 'trial.1', $context )['eligible'], false );
 		}
 	}
 }

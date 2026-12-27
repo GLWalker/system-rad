@@ -46,12 +46,15 @@ final class SkeletalAnatomyLaboratoryModule implements Module {
 				if ( 'still' === $type ) {
 					$data = $provider->snapshot( $side );
 					$joints = $provider->joints( $side );
+					$landmarks = $provider->landmarks( $side );
 					header( 'Content-Type: text/html; charset=UTF-8' );
 					require dirname( __DIR__ ) . '/blocks/skeletal-anatomy-laboratory/static.php';
 				} else {
 					header( 'Content-Type: image/png' );
 					echo $plate; // Verified binary PNG only.
 				}
+			} elseif ( 'landmarks' === $type ) {
+				wp_send_json( $provider->landmarks( $side ) );
 			} elseif ( 'joints' === $type ) {
 				wp_send_json( $provider->joints( $side ) );
 			} elseif ( 'geometry' === $type ) {

@@ -1,8 +1,23 @@
-import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.4.0'
+import {renderer,decode,sha,preset,frameBounds,orbit,dot} from './renderer.js?ver=0.5.0'
 
-import {practice} from './practice.js?ver=0.4.0'
-import {jointTargets,jointPosition,jointPick,landmarkTargets,landmarkPosition,landmarkPick} from './targets.js?ver=0.4.0'
+import {practice} from './practice.js?ver=0.5.0'
+import {jointTargets,jointPosition,jointPick,landmarkTargets,landmarkPosition,landmarkPick} from './targets.js?ver=0.5.0'
 const cache=new Map()
+const pendingGeometry=new Map()
+// Share immutable mesh data while each block retains its own camera and GPU.
+async function regionalGeometry(hash,records,side,snapshot,signal){
+ if(!pendingGeometry.has(hash)){
+  const job=(async()=>{
+   const bytes=await (await records.get('geometry/'+side)).arrayBuffer()
+   if(globalThis.crypto?.subtle&&hash!==await sha(bytes))throw Error('Integrity failure')
+   return decode(bytes,snapshot)
+  })().finally(()=>pendingGeometry.delete(hash))
+  pendingGeometry.set(hash,job)
+ }
+ const value=await pendingGeometry.get(hash)
+ if(signal.aborted)throw Error('Load cancelled')
+ return value
+}
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n))
 const title=s=>s[0].toUpperCase()+s.slice(1)
 const views=['dorsal','palmar','radial','ulnar']
@@ -27,20 +42,38 @@ const ui='<div class="bar"><h2 class="lab-title">Hand &amp; Wrist</h2><button da
 '<button data-reading>Study by text</button></div></aside></div>'+
 '<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model Info &amp; Data Sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections. Pins mark approximate teaching locations on a general model. The model does not support clinical measurement. Cyan marks a local teaching region. Its edges do not establish exact anatomical transitions. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied. In Joints, cyan identifies participants. A ring marks an approximate region between bone ends in eligible views. It does not trace cartilage, a joint space or a surface.</p><p class="credit"></p></details>'
 
-function check(data,side){
- if(data.version!==1||data.side!==side||data.items.length!==29)throw Error('Invalid side')
+function check(data,side,region,arm){
+ const count=arm?3:29
+ if((data.region||'hand-wrist')!==region)throw Error('Region mismatch')
+ if(data.version!==1||data.side!==side||!data.items.length||data.items.length>count||((arm||region==='hand-wrist')&&data.items.length!==count))throw Error('Invalid side')
  const ids=new Set(),loc=new Set(),hash=data.items[0].sha
  for(const i of data.items){
-  if(!i.id||ids.has(i.id)||i.sha!==hash||i.revision!=='trial.1'||loc.has(i.node)||!Number.isInteger(i.node)||i.node<0||i.node>=29||i.primitive!==0)throw Error('Invalid binding')
+  if(!i.id||ids.has(i.id)||i.sha!==hash||i.revision!==(arm?'arm.1':'trial.1')||loc.has(i.node)||!Number.isInteger(i.node)||i.node<0||i.node>=count||i.primitive!==0)throw Error('Invalid binding')
   ids.add(i.id);loc.add(i.node)
  }
 }
 export function mount(root,records){
+ const region=root.dataset.region||'hand-wrist',arm=['forearm','elbow'].includes(region)
+ const label=region==='hand-wrist'?'Hand & Wrist':title(region)
+ const initial=arm?'anterior':'dorsal'
  root.innerHTML=ui
+ root.querySelector('.lab-title').textContent=label
+ if(region!=='hand-wrist'&&!arm){
+  root.querySelector('.fallback p').textContent='Static Hand & Wrist overview. Use the '+label+' directory below.'
+ }
+ if(arm){
+  root.querySelector('[aria-label="Reference view"]').innerHTML=controls(['anterior','posterior','lateral','medial'],'view')
+  root.querySelector('.source p').textContent='BodyParts3D 4.0 · Complete radius and ulna with the distal 83 mm of humerus. Fixed pose, reduced teaching meshes. The cut end is open.'
+  root.querySelector('.source p:nth-of-type(2)').textContent='Pins and joint rings indicate approximate teaching locations. No cartilage, clinical measurement, simulated projections or formal scoring.'
+ }
+ if(region!=='hand-wrist'){
+  const c=root.querySelector('canvas')
+  c.setAttribute('aria-label',c.getAttribute('aria-label').replace('Hand and wrist',label))
+ }
  const $=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)]
  const canvas=$('canvas'),image=$('img'),box=$('.stage'),search=$('input'),live=$('.status')
  const stop=new AbortController(),pointers=new Map()
- let generation=0,loadHandle,disposed=false,gpu,data,meshes,cam,saved,ghost=false,selected=null,side='right',view='dorsal',mode='rotate',pending=false,flat=false,lost=false
+ let generation=0,loadHandle,disposed=false,gpu,data,meshes,cam,saved,ghost=false,selected=null,side='right',view=initial,mode='rotate',pending=false,flat=false,lost=false
  let timing={};let dirty=0,token=null,matrix=null,renderCount=0,colors,tapping=false,origin,listenCount=0
  const listen=(el,type,fn,opts={})=>{el.addEventListener(type,fn,{...opts,signal:stop.signal});listenCount++}
  let actionEpoch=0
@@ -49,6 +82,7 @@ export function mount(root,records){
  function describe(item){
   if(landmarks)return data.items.find(b=>b.id===item.parent).label+' · '+item.region
   if(joints)return item.region+'.'
+  if(arm)return item.region
   const digit=['I','II','III','IV','V'].indexOf(item.label.split(' ').pop())
   if(digit>=0)return ['Thumb','Index finger','Middle finger','Ring finger','Little finger'][digit]+' · '+item.group
   if(item.cropped)return item.label.includes('radius')?'Forearm · Thumb side of the wrist':'Forearm · Little-finger side of the wrist'
@@ -60,7 +94,7 @@ export function mount(root,records){
   const r=el.getBoundingClientRect()
   return x>r.left-8&&x<r.right+8&&y>r.top-8&&y<r.bottom+8
  })
- const state=()=>({describe,pins,data,side,meshes,matrix,cam,canvas,gpu,view,joints,landmarks,ghost,covered,targets,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed})
+ const state=()=>({describe,initial,label,arm,pins,data,side,meshes,matrix,cam,canvas,gpu,view,joints,landmarks,ghost,covered,targets,solo:!!saved,pending,enabled:!!gpu&&!pending&&!lost&&!flat&&!disposed})
  const exercise=practice(root,state,
   (next,active)=>{
    release();saved=null;autoSolo=false;ghost=false;selected=null;search.value='';view=next;changeMode(active?'pan':'rotate')
@@ -85,7 +119,7 @@ export function mount(root,records){
  function axes(){
   if(!cam)return
   const a=data.axes
-  const options=[['Radial','Ulnar',a.radial],['Distal','Proximal',a.distal],['Palmar','Dorsal',a.palmar]]
+  const options=arm?[['Lateral','Medial',a.radial],['Distal','Proximal',a.distal],['Anterior','Posterior',a.palmar]]:[['Radial','Ulnar',a.radial],['Distal','Proximal',a.distal],['Palmar','Dorsal',a.palmar]]
   const describe=v=>{
    const [pair,s]=options.map(o=>[o,dot(v,[o[2][0],o[2][2],-o[2][1]])]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))[0]
    return (Math.abs(s)<.99?'≈ ':'')+pair[s>0?0:1]
@@ -159,7 +193,7 @@ export function mount(root,records){
   plateRequest=new AbortController()
   const {signal}=plateRequest
   image.removeAttribute('src')
-  image.alt=title(side)+' hand and wrist · '+view+' static reference'
+  image.alt=title(side)+' '+label+' · '+view+' static reference'
   $('.badge').textContent=title(side)+' · '+title(view)+' · Static';$('.orient').textContent=''
   press('view',view)
   try{
@@ -185,7 +219,7 @@ export function mount(root,records){
   press('visibility',saved?'solo':ghost?'ghost':'full')
   list.replaceChildren()
   $('.info h2').textContent=item?item.label:'Select a bone'
-  $('.meta').textContent=title(side)+' · '+(item?describe(item):'Hand & wrist')
+  $('.meta').textContent=title(side)+' · '+(item?describe(item):label)
   for(const x of item?.related||[]){
    const li=document.createElement('li')
    li.textContent=title(x.label)+' · '+(x.type==='joint'?'bony context only':'unverified '+x.type)
@@ -196,7 +230,7 @@ export function mount(root,records){
   $('.limit').textContent=item?(item.cropped?'Distal segment only.':''):'Tap a bone or choose one from the directory.'
   if(joints){
    $('.info h2').textContent=item?.label||'Select a joint'
-   $('.limit').textContent=item?item.classification+' · '+item.participants.map(id=>data.items.find(i=>i.id===id).label).join(', '):'Tap where two finger bones meet. Cyan shows the bones that participate.'
+   $('.limit').textContent=item?item.classification+' · '+item.participants.map(id=>data.items.find(i=>i.id===id).label).join(', '):region==='wrist'?'Choose a joint from the directory. Wrist joints are for context only.':'Tap where two bones meet. Cyan shows the bones that participate.'
   }
   const ref=$('[data-reference]')
   ref.hidden=!landmarks||!item?.attachment||flat
@@ -214,8 +248,8 @@ export function mount(root,records){
   const query=search.value.trim().toLowerCase(),items=entries()
   const forearm=items.filter(i=>i.group==='Forearm').length
   const list=$('.bones');list.replaceChildren()
-  for(const group of joints||landmarks?new Set(items.map(i=>i.group)):['Carpals','Metacarpals','Phalanges','Forearm']){
-   const name=group==='Forearm'?'Distal Forearm':group
+  for(const group of arm||joints||landmarks?new Set(items.map(i=>i.group)):['Carpals','Metacarpals','Phalanges','Forearm']){
+   const name=!arm&&group==='Forearm'?'Distal Forearm':group
    const category=items.filter(i=>i.group===group)
    const rows=category.filter(i=>(i.label+' '+name+(landmarks?' '+i.region+' '+data.items.find(b=>b.id===i.parent).label:joints?' '+i.participants.map(id=>data.items.find(b=>b.id===id).label).join(' '):'')).toLowerCase().includes(query))
    if(!rows.length)continue
@@ -232,7 +266,7 @@ export function mount(root,records){
     b.dataset.id=i.id;b.setAttribute('aria-pressed',String(i.id===selected));list.append(b);count++
    }
   }
-  $('.count').textContent=query?count+' of '+items.length+' entries match':landmarks&&flat?items.length+' landmarks · Text only':landmarks?items.length+' landmarks · '+items.filter(i=>i.views.length).length+' practice targets':joints?items.length+' joint records · '+items.filter(i=>i.views.length).length+' practice regions':(items.length-forearm)+' hand bones · '+forearm+' distal forearm segments'
+  $('.count').textContent=query?count+' of '+items.length+' entries match':landmarks&&flat?items.length+' landmarks · Text only':landmarks?items.length+' landmarks · '+items.filter(i=>i.views.length).length+' practice targets':joints?items.length+' joint records · '+items.filter(i=>i.views.length).length+' practice regions':arm?items.length+' bones · distal humerus segment only':(items.length-forearm)+' hand bones · '+forearm+' distal forearm segments'
  }
  function showSelection(){
   const item=current()
@@ -242,7 +276,7 @@ export function mount(root,records){
   if(landmarks&&!a)return
   // The notch faces the head of the ulna. Expose it only as an Explore aid.
   if(landmarks&&a.view==='ulnar'&&!saved){saved=cam;ghost=false;autoSolo=true}
-  view=landmarks?a.view:joints?(item.views.includes(view)?view:'dorsal'):item.reference
+  view=landmarks?a.view:joints?(item.views.includes(view)?view:initial):item.reference
   cam=fit()
  }
  function select(id,viaList=false){
@@ -293,30 +327,35 @@ export function mount(root,records){
  }
  async function load(next){
   const start=performance.now();let decodeMS=0
-  if(exercise.active){exercise.leave();selected=null;saved=null;autoSolo=false;view='dorsal';changeMode('rotate');inspector()}
+  if(exercise.active){exercise.leave();selected=null;saved=null;autoSolo=false;view=initial;changeMode('rotate');inspector()}
   $('[data-practice]').disabled=true
   const seq=++generation,old=current(),wasSolo=!!saved,automatic=autoSolo
   loadHandle?.abort();loadHandle=new AbortController()
   const signal=loadHandle.signal
-  clearPlate();image.removeAttribute('src');pending=true;release();live.textContent='Loading '+next+' hand…';$('.work').setAttribute('aria-busy','true')
+  clearPlate();image.removeAttribute('src');pending=true;release();live.textContent='Loading '+next+' '+label+'…';$('.work').setAttribute('aria-busy','true')
   $('.bones').inert=true
   let snapshot,entry,hash,nextRegistry
   try{
    snapshot=await (await records.get('catalog/'+next,signal)).json()
-   check(snapshot,next)
+   check(snapshot,next,region,arm)
    if(landmarks)nextRegistry=await (await records.get('landmarks/'+next,signal)).json()
    if(joints)nextRegistry=await (await records.get('joints/'+next,signal)).json()
    hash=snapshot.items[0].sha
    if(disposed||seq!==generation)return
-   entry=cache.get(hash)
-   if(!entry){
+   const cacheKey=hash+(arm?'':region)
+   entry=cache.get(cacheKey)
+   if(!entry&&arm){
+    const value=await regionalGeometry(hash,records,next,snapshot,signal)
+    if(disposed||seq!==generation)return
+    entry=cache.get(cacheKey)||{value,refs:0}
+   }else if(!entry){
     const bytes=await (await records.get('geometry/'+next,signal)).arrayBuffer()
     // PHP always verifies the container and streams. Repeat on secure origins.
     if(globalThis.crypto?.subtle&&hash!==await sha(bytes))throw Error('Integrity failure')
     const decodeStart=performance.now(),value=await decode(bytes,snapshot)
     decodeMS=performance.now()-decodeStart
     if(disposed||seq!==generation)return
-    entry=cache.get(hash)||{value,refs:0}
+    entry=cache.get(cacheKey)||{value,refs:0}
    }
    if(entry.value.some((v,i)=>v.id!==snapshot.items[i].id))throw Error('Unknown binding')
   }catch(e){
@@ -339,7 +378,7 @@ export function mount(root,records){
    }
   }
   if(!entry){gpu?.dispose();gpu=null;fallback('Unable to verify the interactive model. Showing the static reference.');return}
-  token=hash;entry.refs++;cache.set(hash,entry);meshes=entry.value
+  token=hash+(arm?'':region);entry.refs++;cache.set(token,entry);meshes=entry.value
   try{
    if(lost)throw Error('Context unavailable')
    if(landmarks)targets=landmarkTargets(registry,data,meshes)
@@ -352,7 +391,7 @@ export function mount(root,records){
    cam=fit()
    if(wasSolo&&selected){saved=cam;cam=fit();autoSolo=automatic}
    if(selected)showSelection()
-   paint();inspector();$('[data-practice]').disabled=false
+   paint();inspector();$('[data-practice]').disabled=(joints||landmarks)&&!targets.some(t=>t.item.views.length)
    timing={decodeMS,loadMS:performance.now()-start}
    live.textContent=title(side)+' · '+(selected?current().label+(saved?' isolated':' selected'):old?'No counterpart available. Selection cleared.':'Directory ready')
   }catch{gpu?.dispose();gpu=null;fallback('3D rendering is unavailable. Static reference active.')}
@@ -386,7 +425,7 @@ export function mount(root,records){
   if(pending)return
   if(k.kind){
    if(k.kind===(landmarks?'landmarks':joints?'joints':'bones'))return
-   exercise.leave();release();selected=null;ghost=false;saved=null;autoSolo=false;view='dorsal';changeMode('rotate')
+   exercise.leave();release();selected=null;ghost=false;saved=null;autoSolo=false;view=initial;changeMode('rotate')
    landmarks=k.kind==='landmarks';joints=k.kind==='joints';press('kind',k.kind)
    root.classList.toggle('landmark-mode',landmarks)
    root.classList.toggle('joint-mode',joints)
@@ -394,7 +433,7 @@ export function mount(root,records){
    search.placeholder=$('[data-jump]').textContent=landmarks?'Find landmark':joints?'Find joint':'Find bone'
    $('[data-next]').textContent=landmarks?'Next landmark':joints?'Next joint':'Next bone'
    $('.selection .set').setAttribute('aria-label',landmarks?'Parent bone visibility':joints?'Participant visibility':'Bone visibility')
-   $('.guide').textContent=landmarks?'Tap a dot or feature · Drag to rotate · Pinch or scroll to zoom':joints?'Tap a finger joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
+   $('.guide').textContent=landmarks?'Tap a dot or feature · Drag to rotate · Pinch or scroll to zoom':joints?(region==='wrist'?'Choose a wrist relationship in the directory':'Tap a joint · Cyan shows participants · Ring shows approximate region'):$('.guide').dataset.explore
    $('.landmark-pin').hidden=$('.joint-ring').hidden=true
    load(side);return
   }
@@ -415,7 +454,7 @@ export function mount(root,records){
    live.textContent=current().label+' · '+title(view)+' view fitted'
   }
   if(k.view){if(data)reference(k.view);else{view=k.view;still()}}
-  if('reset' in k){if(data)reference('dorsal',true);else load(side)}
+  if('reset' in k){if(data)reference(initial,true);else load(side)}
   if('static' in k&&flat){records.open('still/'+side+'/'+view);return}
   if('retry' in k){if(lost){location.reload()}else load(side)}
   if(k.mode)changeMode(k.mode)
@@ -442,7 +481,7 @@ export function mount(root,records){
   }else if(e.target===canvas){
    if(e.key.startsWith('Arrow'))step(e.key.slice(5),e.shiftKey||mode==='pan')
    else if(['+','=','-'].includes(e.key))zoom(e.key==='-'?.8:1.25)
-   else if(e.key==='Home')reference('dorsal',true)
+   else if(e.key==='Home')reference(initial,true)
    else return
    e.preventDefault()
   }
@@ -479,7 +518,7 @@ export function mount(root,records){
    }else if(joints){
     const hit=jointPick(e.clientX,e.clientY,state())
     select(hit.id||null)
-    if(!hit.id)live.textContent='No distinct joint region here. Try dorsal or palmar view, or use the directory.'
+    if(!hit.id)live.textContent='No distinct joint region here. Use the directory to find an available view.'
    }else select(gpu.hit(e.clientX,e.clientY))
   }
   tapping=false

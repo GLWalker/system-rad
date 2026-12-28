@@ -1,4 +1,4 @@
-import {resolve,project,jointPosition,jointPick,landmarkPosition,landmarkPick} from './targets.js?ver=0.4.0'
+import {resolve,project,jointPosition,jointPick,landmarkPosition,landmarkPick} from './targets.js?ver=0.5.0'
 const cap=s=>s[0].toUpperCase()+s.slice(1)
 export function practice(root,state,reset,reveal,announce,records,redraw){
  const $=s=>root.querySelector(s),canvas=$('canvas'),panel=$('.practice'),pin=$('.pin'),hint=$('.prompt')
@@ -18,8 +18,8 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   $('[data-jump]').hidden=active
   $('[data-explore-mode]').setAttribute('aria-pressed',String(!active))
   $('[data-practice]').setAttribute('aria-pressed',String(active))
-  canvas.setAttribute('aria-label',active?'Hand and wrist. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)
-  $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':state().landmarks?'Tap a feature · Zoom for detail · Use the directory for hidden landmarks':state().joints?'Tap a finger joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
+  canvas.setAttribute('aria-label',active?state().label+'. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)
+  $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':state().landmarks?'Tap a feature · Zoom for detail · Use the directory for hidden landmarks':state().joints?'Tap a joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
  }
  $('.guide').dataset.explore=$('.guide').textContent
  function leave(){
@@ -29,7 +29,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   $('.choices').replaceChildren();hint.textContent='';$('.note').textContent='';$('.outcome').textContent=''
  }
  function exit(){
-  leave();reset('dorsal',false);announce('Practice ended. Explore restored.');$('[data-explore-mode]').focus()
+  leave();reset(state().initial,false);announce('Practice ended. Explore restored.');$('[data-explore-mode]').focus()
  }
  function showPrompt(){
   $('.task').hidden=false;$('.result').hidden=true;$('.choices').replaceChildren();$('.outcome').textContent=''
@@ -39,11 +39,11 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   const joint=q.a.kind==='joint'
   $('.method').textContent=form==='locate'?'Tap a bone or aim with the arrow keys and press Space.':'Choose the structure at the dot. It marks a visible bone surface only.'
   if(joint){
-   hint.textContent=form==='locate'?'Locate '+q.item.label+' on the '+q.a.side+' hand.':'Which '+q.a.side+' joint is marked?'
-   $('.method').textContent=form==='locate'?'Choose the meeting of two bone ends. Use arrows and Space for keyboard selection.':'Name the joint indicated by the ring between bone ends.'
+   hint.textContent=form==='locate'?'Locate '+q.item.label+' on the '+q.a.side+' '+(state().arm?state().label.toLowerCase():'hand')+'.':'Which '+q.a.side+' joint is marked?'
+   $('.method').textContent=form==='locate'?'Choose where the two bones meet. Use arrows and Space for keyboard selection.':'Name the joint indicated by the ring between bone ends.'
   }
   if(state().landmarks){
-   hint.textContent=form==='locate'?'Locate '+q.item.label+' on the '+q.a.side+' hand.':'Which '+q.a.side+' landmark is indicated?'
+   hint.textContent=form==='locate'?'Locate '+q.item.label+' on the '+q.a.side+' '+(state().arm?state().label.toLowerCase():'hand')+'.':'Which '+q.a.side+' landmark is indicated?'
    $('.method').textContent=form==='locate'?'Tap a dot or feature. Use arrows to aim and Space to choose.':'Choose the feature indicated by the dot or cyan highlight.'
   }
   $('.scope').textContent=retry?'Assisted retry · Unscored':'Practice · Unscored'
@@ -54,7 +54,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
    const peers=others.filter(i=>i.group===q.item.group)
    const source=peers.length>=3?peers:others
    const pos=Math.floor(Math.random()*source.length)
-   const distractors=peers.length<3?[...peers,...others.filter(i=>i.group!==q.item.group).slice(0,3-peers.length)]:[0,1,2].map(i=>source[(pos+i)%source.length])
+   const distractors=others.length<=3?others:peers.length<3?[...peers,...others.filter(i=>i.group!==q.item.group).slice(0,3-peers.length)]:[0,1,2].map(i=>source[(pos+i)%source.length])
    options=[q.item,...distractors].sort((a,b)=>a.label.localeCompare(b.label))
    for(const [i,o] of options.entries()){
     const b=document.createElement('button')
@@ -75,7 +75,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   const {data,meshes,side,pending,enabled}=state()
   if(pending||!enabled)return
   const stamp=++epoch;active=true;form='locate';index=0;controller=new AbortController()
-  display();$('.task').hidden=$('.result').hidden=true;$('.brief').hidden=true;reset('dorsal',true)
+  display();$('.task').hidden=$('.result').hidden=true;$('.brief').hidden=true;reset(state().initial,true)
   $('.scope').textContent='Practice · Unscored';status('Checking practice views…')
   try{
    pool=[]

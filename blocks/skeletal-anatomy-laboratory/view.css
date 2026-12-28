@@ -166,3 +166,5 @@
  .sr-hand-wrist .identifying .choices{margin:0}
  .sr-hand-wrist .dots i{width:6px;height:6px}
 }
+/* Leave the distal forearm unobstructed in narrow views. */
+.sr-hand-wrist [data-region="forearm"] .orient{top:10px;bottom:auto}

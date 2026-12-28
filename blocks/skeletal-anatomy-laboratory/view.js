@@ -41,7 +41,7 @@ async function bind( block ) {
 	} );
 	references.hidden = true;
 	try {
-		const { mount } = await import( './explore.js?ver=0.4.0' );
+		const { mount } = await import( './explore.js?ver=0.5.0' );
 		if ( stop.signal.aborted || ! block.isConnected ) return;
 		viewer = mount( host, records );
 	} catch {

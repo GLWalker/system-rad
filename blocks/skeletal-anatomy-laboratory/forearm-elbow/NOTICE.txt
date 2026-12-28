@@ -1,0 +1,13 @@
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+
+WSFive arm.1 adapts BodyParts3D 4.0 PART-OF (99% polygon reduction).
+Radius, ulna and humerus source IDs in order
+Right FJ3349, FJ3391, FJ3368
+Left FJ3277, FJ3286, FJ3262
+Native millimetres converted to glTF metres with original relationships.
+Complete forearm bones and uncapped distal 83 mm of humerus along native Z.
+Original materials omitted. Display normals and static plates derived from
+the fixed teaching meshes. No clinical measurement or formal scoring.

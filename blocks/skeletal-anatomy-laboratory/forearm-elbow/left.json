@@ -1,0 +1,1056 @@
+{
+ "catalog": {
+  "version": 1,
+  "side": "left",
+  "axes": {
+   "distal": [
+    0,
+    0,
+    -1
+   ],
+   "palmar": [
+    0,
+    -1,
+    0
+   ],
+   "radial": [
+    1,
+    0,
+    0
+   ]
+  },
+  "items": [
+   {
+    "id": "wsfive.anatomy.bone.radius.left",
+    "other": "wsfive.anatomy.bone.radius.right",
+    "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+    "revision": "arm.1",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f",
+    "group": "Forearm",
+    "label": "Radius",
+    "region": "Lateral bone on the thumb side. Broad at the wrist.",
+    "cropped": false,
+    "related": [],
+    "reference": "anterior"
+   },
+   {
+    "id": "wsfive.anatomy.bone.ulna.left",
+    "other": "wsfive.anatomy.bone.ulna.right",
+    "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+    "revision": "arm.1",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc",
+    "group": "Forearm",
+    "label": "Ulna",
+    "region": "Medial bone on the little-finger side. Broad at the elbow.",
+    "cropped": false,
+    "related": [],
+    "reference": "anterior"
+   },
+   {
+    "id": "wsfive.anatomy.bone.humerus.left",
+    "other": "wsfive.anatomy.bone.humerus.right",
+    "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+    "revision": "arm.1",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21",
+    "group": "Upper arm",
+    "label": "Distal humerus",
+    "region": "Lower end of the upper arm bone. Only the distal segment is shown.",
+    "cropped": true,
+    "related": [],
+    "reference": "anterior"
+   }
+  ],
+  "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "terms": "https://creativecommons.org/licenses/by/4.0/",
+  "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+ },
+ "practice": [
+  {
+   "frame": "frame.gltf",
+   "pose": "retained.1",
+   "shape": "point",
+   "view": "anterior",
+   "triangle": 476,
+   "weights": [
+    0.6,
+    0.2,
+    0.2
+   ],
+   "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f",
+   "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+   "revision": "arm.1",
+   "version": 1,
+   "kind": "bone",
+   "target": "wsfive.anatomy.bone.radius.left",
+   "parent": "wsfive.anatomy.bone.radius.left",
+   "side": "left",
+   "node": 0,
+   "mesh": 0,
+   "primitive": 0,
+   "rule": "opaque-interior.1",
+   "review": "technical-only",
+   "uncertainty": "Bone recognition only",
+   "evidence": "arm-depth.1/59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f/anterior",
+   "lps": [
+    227.12160050868988,
+    -82.12174028158188,
+    1008.2859992980957
+   ],
+   "normal": [
+    -0.8094325316076402,
+    0.15082538090160752,
+    0.5675127146162733
+   ]
+  },
+  {
+   "frame": "frame.gltf",
+   "pose": "retained.1",
+   "shape": "point",
+   "view": "anterior",
+   "triangle": 511,
+   "weights": [
+    0.6,
+    0.2,
+    0.2
+   ],
+   "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc",
+   "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+   "revision": "arm.1",
+   "version": 1,
+   "kind": "bone",
+   "target": "wsfive.anatomy.bone.ulna.left",
+   "parent": "wsfive.anatomy.bone.ulna.left",
+   "side": "left",
+   "node": 1,
+   "mesh": 1,
+   "primitive": 0,
+   "rule": "opaque-interior.1",
+   "review": "technical-only",
+   "uncertainty": "Bone recognition only",
+   "evidence": "arm-depth.1/c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc/anterior",
+   "lps": [
+    211.6730034351349,
+    -71.87979966402054,
+    1004.9940109252929
+   ],
+   "normal": [
+    0.08720723021780656,
+    -0.21173999946704752,
+    0.9734274865769064
+   ]
+  },
+  {
+   "frame": "frame.gltf",
+   "pose": "retained.1",
+   "shape": "point",
+   "view": "anterior",
+   "triangle": 904,
+   "weights": [
+    0.2,
+    0.2,
+    0.6
+   ],
+   "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21",
+   "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+   "revision": "arm.1",
+   "version": 1,
+   "kind": "bone",
+   "target": "wsfive.anatomy.bone.humerus.left",
+   "parent": "wsfive.anatomy.bone.humerus.left",
+   "side": "left",
+   "node": 2,
+   "mesh": 2,
+   "primitive": 0,
+   "rule": "opaque-interior.1",
+   "review": "technical-only",
+   "uncertainty": "Bone recognition only",
+   "evidence": "arm-depth.1/6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21/anterior",
+   "lps": [
+    207.84259736537933,
+    -71.24734073877335,
+    1069.1519975662231
+   ],
+   "normal": [
+    0.25089714236094046,
+    0.0629878867687677,
+    0.9659622922637917
+   ]
+  }
+ ],
+ "joints": {
+  "version": 1,
+  "side": "left",
+  "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+  "revision": "arm.1",
+  "items": [
+   {
+    "id": "wsfive.anatomy.joint.elbow-complex.left",
+    "other": "wsfive.anatomy.joint.elbow-complex.right",
+    "label": "Elbow joint complex",
+    "group": "Elbow",
+    "region": "The distal humerus, radial head and proximal ulna meet here",
+    "classification": "Joint group",
+    "participants": [
+     "wsfive.anatomy.bone.radius.left",
+     "wsfive.anatomy.bone.ulna.left",
+     "wsfive.anatomy.bone.humerus.left"
+    ],
+    "source": "upper-limb",
+    "scope": "group",
+    "membership": "both",
+    "views": [],
+    "status": "context-only",
+    "limitation": "Multiple interfaces share this region."
+   },
+   {
+    "id": "wsfive.anatomy.joint.humeroradial.left",
+    "other": "wsfive.anatomy.joint.humeroradial.right",
+    "label": "Humeroradial joint",
+    "group": "Elbow",
+    "region": "Capitulum and radial head",
+    "classification": "Elbow articulation",
+    "participants": [
+     "wsfive.anatomy.bone.humerus.left",
+     "wsfive.anatomy.bone.radius.left"
+    ],
+    "source": "upper-limb",
+    "scope": "individual",
+    "membership": "elbow",
+    "views": [
+     "anterior"
+    ],
+    "status": "technical-only",
+    "limitation": "Approximate meeting of bone ends.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "rule": "opposed-ends.1",
+     "anchors": [
+      {
+       "parent": "wsfive.anatomy.bone.humerus.left",
+       "vertices": [
+        691,
+        692,
+        683,
+        690,
+        632
+       ],
+       "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+      },
+      {
+       "parent": "wsfive.anatomy.bone.radius.left",
+       "vertices": [
+        276,
+        314,
+        313,
+        301,
+        315
+       ],
+       "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+      }
+     ]
+    }
+   },
+   {
+    "id": "wsfive.anatomy.joint.humeroulnar.left",
+    "other": "wsfive.anatomy.joint.humeroulnar.right",
+    "label": "Humeroulnar joint",
+    "group": "Elbow",
+    "region": "Trochlea and trochlear notch",
+    "classification": "Hinge",
+    "participants": [
+     "wsfive.anatomy.bone.humerus.left",
+     "wsfive.anatomy.bone.ulna.left"
+    ],
+    "source": "upper-limb",
+    "scope": "individual",
+    "membership": "elbow",
+    "views": [
+     "anterior"
+    ],
+    "status": "technical-only",
+    "limitation": "Approximate meeting of bone ends.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "rule": "opposed-ends.1",
+     "anchors": [
+      {
+       "parent": "wsfive.anatomy.bone.humerus.left",
+       "vertices": [
+        258,
+        255,
+        245,
+        256,
+        265
+       ],
+       "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+      },
+      {
+       "parent": "wsfive.anatomy.bone.ulna.left",
+       "vertices": [
+        371,
+        407,
+        373,
+        335,
+        334
+       ],
+       "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+      }
+     ]
+    }
+   },
+   {
+    "id": "wsfive.anatomy.joint.proximal-radioulnar.left",
+    "other": "wsfive.anatomy.joint.proximal-radioulnar.right",
+    "label": "Proximal radioulnar joint",
+    "group": "Elbow",
+    "region": "Radial head and radial notch of the ulna",
+    "classification": "Pivot",
+    "participants": [
+     "wsfive.anatomy.bone.radius.left",
+     "wsfive.anatomy.bone.ulna.left"
+    ],
+    "source": "upper-limb",
+    "scope": "individual",
+    "membership": "both",
+    "views": [
+     "anterior"
+    ],
+    "status": "technical-only",
+    "limitation": "Approximate meeting of bone ends.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "rule": "opposed-ends.1",
+     "anchors": [
+      {
+       "parent": "wsfive.anatomy.bone.radius.left",
+       "vertices": [
+        219,
+        231,
+        270,
+        227,
+        277
+       ],
+       "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+      },
+      {
+       "parent": "wsfive.anatomy.bone.ulna.left",
+       "vertices": [
+        263,
+        274,
+        264,
+        265,
+        262
+       ],
+       "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+      }
+     ]
+    }
+   },
+   {
+    "id": "wsfive.anatomy.joint.distal-radioulnar.left",
+    "other": "wsfive.anatomy.joint.distal-radioulnar.right",
+    "label": "Distal radioulnar joint",
+    "group": "Wrist end",
+    "region": "Ulnar head and ulnar notch of the radius",
+    "classification": "Pivot",
+    "participants": [
+     "wsfive.anatomy.bone.radius.left",
+     "wsfive.anatomy.bone.ulna.left"
+    ],
+    "source": "upper-limb",
+    "scope": "individual",
+    "membership": "forearm",
+    "views": [
+     "anterior"
+    ],
+    "status": "technical-only",
+    "limitation": "Approximate meeting of bone ends.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "rule": "opposed-ends.1",
+     "anchors": [
+      {
+       "parent": "wsfive.anatomy.bone.radius.left",
+       "vertices": [
+        92,
+        88,
+        333,
+        144,
+        59
+       ],
+       "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+      },
+      {
+       "parent": "wsfive.anatomy.bone.ulna.left",
+       "vertices": [
+        414,
+        2,
+        41,
+        421,
+        57
+       ],
+       "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "landmarks": {
+  "version": 1,
+  "side": "left",
+  "sha": "ab0d5d1641342dc63c79e7e5546eacc2b117c28f83131ae12df425f643ff516e",
+  "revision": "arm.1",
+  "items": [
+   {
+    "id": "wsfive.anatomy.landmark.radial-head.left",
+    "other": "wsfive.anatomy.landmark.radial-head.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Head of radius",
+    "group": "Radius",
+    "region": "Disc-shaped proximal end beneath the capitulum.",
+    "source": "radius",
+    "scope": "both",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 583,
+     "weights": [
+      0.6,
+      0.2,
+      0.2
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radial-neck.left",
+    "other": "wsfive.anatomy.landmark.radial-neck.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Neck of radius",
+    "group": "Radius",
+    "region": "Narrow segment immediately below the head.",
+    "source": "radius",
+    "scope": "both",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 481,
+     "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radial-tuberosity.left",
+    "other": "wsfive.anatomy.landmark.radial-tuberosity.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Radial tuberosity",
+    "group": "Radius",
+    "region": "Medial prominence just distal to the neck.",
+    "source": "radius",
+    "scope": "both",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 473,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.olecranon.left",
+    "other": "wsfive.anatomy.landmark.olecranon.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Olecranon",
+    "group": "Ulna",
+    "region": "Posterior projection forming the point of the elbow.",
+    "source": "ulna",
+    "scope": "both",
+    "status": "technical-only",
+    "views": [
+     "posterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "posterior",
+     "triangle": 491,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.coronoid-process.left",
+    "other": "wsfive.anatomy.landmark.coronoid-process.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Coronoid process",
+    "group": "Ulna",
+    "region": "Anterior projection below the trochlea.",
+    "source": "ulna",
+    "scope": "both",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 796,
+     "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.trochlear-notch.left",
+    "other": "wsfive.anatomy.landmark.trochlear-notch.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Trochlear notch",
+    "group": "Ulna",
+    "region": "Between the olecranon and coronoid process.",
+    "source": "ulna",
+    "scope": "both",
+    "status": "held",
+    "views": [],
+    "limitation": "The trochlea occupies this notch in the assembled elbow."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radial-notch.left",
+    "other": "wsfive.anatomy.landmark.radial-notch.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Radial notch",
+    "group": "Ulna",
+    "region": "Lateral concavity facing the head of the radius.",
+    "source": "ulna",
+    "scope": "both",
+    "status": "held",
+    "views": [],
+    "limitation": "The radial head obscures the notch."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulnar-tuberosity.left",
+    "other": "wsfive.anatomy.landmark.ulnar-tuberosity.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Ulnar tuberosity",
+    "group": "Ulna",
+    "region": "Rough area just below the coronoid process.",
+    "source": "ulna",
+    "scope": "both",
+    "status": "held",
+    "views": [],
+    "limitation": "The model lacks a distinct roughened area."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radius-shaft.left",
+    "other": "wsfive.anatomy.landmark.radius-shaft.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Radius shaft",
+    "group": "Radius",
+    "region": "Long middle portion between the expanded ends.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 308,
+     "weights": [
+      0.2,
+      0.2,
+      0.6
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radius-interosseous-border.left",
+    "other": "wsfive.anatomy.landmark.radius-interosseous-border.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Interosseous border of radius",
+    "group": "Radius",
+    "region": "Edge of the shaft facing the other forearm bone.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "held",
+    "views": [],
+    "limitation": "Edge definition varies along the reduced shaft."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulna-shaft.left",
+    "other": "wsfive.anatomy.landmark.ulna-shaft.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Ulna shaft",
+    "group": "Ulna",
+    "region": "Long middle portion between the expanded ends.",
+    "source": "ulna",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 289,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulna-interosseous-border.left",
+    "other": "wsfive.anatomy.landmark.ulna-interosseous-border.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Interosseous border of ulna",
+    "group": "Ulna",
+    "region": "Edge of the shaft facing the other forearm bone.",
+    "source": "ulna",
+    "scope": "forearm",
+    "status": "held",
+    "views": [],
+    "limitation": "Edge definition varies along the reduced shaft."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.distal-radius.left",
+    "other": "wsfive.anatomy.landmark.distal-radius.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Distal radius",
+    "group": "Radius",
+    "region": "Broad end next to the wrist.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 257,
+     "weights": [
+      0.2,
+      0.2,
+      0.6
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radial-styloid.left",
+    "other": "wsfive.anatomy.landmark.radial-styloid.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Radial styloid process",
+    "group": "Radius",
+    "region": "Distal projection on the thumb side.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 160,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.dorsal-tubercle.left",
+    "other": "wsfive.anatomy.landmark.dorsal-tubercle.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Dorsal tubercle of radius",
+    "group": "Radius",
+    "region": "Lister\u2019s tubercle on the posterior distal radius.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "posterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "posterior",
+     "triangle": 38,
+     "weights": [
+      0.6,
+      0.2,
+      0.2
+     ],
+     "topology": "59196cffccc3e0e63d2f6902f4e3ec78392aeedea81b0faceb0a49024a0c990f"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulnar-notch.left",
+    "other": "wsfive.anatomy.landmark.ulnar-notch.right",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "label": "Ulnar notch of radius",
+    "group": "Radius",
+    "region": "Medial surface of the distal radius facing the ulnar head.",
+    "source": "radius",
+    "scope": "forearm",
+    "status": "held",
+    "views": [],
+    "limitation": "Covered by the ulnar head. Use Hand & Wrist isolation for this feature."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulnar-head.left",
+    "other": "wsfive.anatomy.landmark.ulnar-head.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Head of ulna",
+    "group": "Ulna",
+    "region": "Rounded distal end beside the ulnar notch.",
+    "source": "ulna",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 185,
+     "weights": [
+      0.6,
+      0.2,
+      0.2
+     ],
+     "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.ulnar-styloid.left",
+    "other": "wsfive.anatomy.landmark.ulnar-styloid.right",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "label": "Ulnar styloid process",
+    "group": "Ulna",
+    "region": "Small projection beside the distal head.",
+    "source": "ulna",
+    "scope": "forearm",
+    "status": "technical-only",
+    "views": [
+     "posterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "posterior",
+     "triangle": 48,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "c2e07bbff8fb844a9bbf90b12dddbcbbea750cf3cabbbb1d51f5a1880dc166fc"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.medial-epicondyle.left",
+    "other": "wsfive.anatomy.landmark.medial-epicondyle.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Medial epicondyle",
+    "group": "Humerus",
+    "region": "Prominent projection on the ulnar side.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 58,
+     "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.lateral-epicondyle.left",
+    "other": "wsfive.anatomy.landmark.lateral-epicondyle.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Lateral epicondyle",
+    "group": "Humerus",
+    "region": "Outer projection above the capitulum.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 1686,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.trochlea.left",
+    "other": "wsfive.anatomy.landmark.trochlea.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Trochlea",
+    "group": "Humerus",
+    "region": "Medial pulley-shaped surface facing the ulna.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 392,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.capitulum.left",
+    "other": "wsfive.anatomy.landmark.capitulum.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Capitulum",
+    "group": "Humerus",
+    "region": "Rounded lateral surface above the radial head.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 1321,
+     "weights": [
+      0.2,
+      0.2,
+      0.6
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.olecranon-fossa.left",
+    "other": "wsfive.anatomy.landmark.olecranon-fossa.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Olecranon fossa",
+    "group": "Humerus",
+    "region": "Posterior hollow above the trochlea.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "posterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "posterior",
+     "triangle": 997,
+     "weights": [
+      0.2,
+      0.2,
+      0.6
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.coronoid-fossa.left",
+    "other": "wsfive.anatomy.landmark.coronoid-fossa.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Coronoid fossa",
+    "group": "Humerus",
+    "region": "Anterior depression above the trochlea.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 880,
+     "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.radial-fossa.left",
+    "other": "wsfive.anatomy.landmark.radial-fossa.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Radial fossa",
+    "group": "Humerus",
+    "region": "Shallow depression above the capitulum.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "technical-only",
+    "views": [
+     "anterior"
+    ],
+    "limitation": "Approximate teaching location.",
+    "attachment": {
+     "frame": "frame.gltf",
+     "pose": "retained.1",
+     "shape": "point",
+     "view": "anterior",
+     "triangle": 1474,
+     "weights": [
+      0.2,
+      0.6,
+      0.2
+     ],
+     "topology": "6acd600b8e8274d524dd1032d7f521517338740bd3fd126c199213628ce99e21"
+    }
+   },
+   {
+    "id": "wsfive.anatomy.landmark.medial-supracondylar-ridge.left",
+    "other": "wsfive.anatomy.landmark.medial-supracondylar-ridge.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Medial supracondylar ridge",
+    "group": "Humerus",
+    "region": "Ridge above the medial epicondyle.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "held",
+    "views": [],
+    "limitation": "The ridge merges with the shaft on this model."
+   },
+   {
+    "id": "wsfive.anatomy.landmark.lateral-supracondylar-ridge.left",
+    "other": "wsfive.anatomy.landmark.lateral-supracondylar-ridge.right",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "label": "Lateral supracondylar ridge",
+    "group": "Humerus",
+    "region": "Ridge above the lateral epicondyle.",
+    "source": "humerus",
+    "scope": "elbow",
+    "status": "held",
+    "views": [],
+    "limitation": "The ridge merges with the shaft on this model."
+   }
+  ]
+ }
+}

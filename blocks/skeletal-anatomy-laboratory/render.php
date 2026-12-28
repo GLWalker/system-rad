@@ -1,5 +1,6 @@
 <?php
-/** Public hand and wrist instrument. */
+/** Regional anatomy instrument. */
+use SystemRad\Anatomy\Regional;
 use SystemRad\SkeletalAnatomyLaboratoryModule as Laboratory;
 
 defined( 'ABSPATH' ) || exit;
@@ -12,18 +13,26 @@ $status  = get_post_status( $page_id );
 if ( 'publish' !== $status && ( ! in_array( $status, [ 'private', 'draft' ], true ) || ! current_user_can( 'edit_post', $page_id ) ) ) {
 	return;
 }
+$raw = $block->parsed_block['attrs'] ?? $attributes ?? [];
+$region = array_key_exists( 'region', $raw ) ? $raw['region'] : 'hand-wrist';
+if ( ! is_string( $region ) || ! isset( Regional::LABELS[ $region ] ) ) {
+	return;
+}
+$label = Regional::LABELS[ $region ];
+$initial = Regional::arm( $region ) ? 'anterior' : 'dorsal';
 ?>
 <section <?php echo get_block_wrapper_attributes( [ 'class' => 'sr-hand-wrist' ] ); ?>>
 	<div class="references">
-		<h2><?php esc_html_e( 'Hand & wrist', 'system-rad' ); ?></h2>
+		<h2><?php echo esc_attr( $label ); ?></h2>
 		<p class="status" role="status"></p>
 		<noscript><?php esc_html_e( 'JavaScript is disabled. Choose a static reference.', 'system-rad' ); ?></noscript>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php', 'relative' ) ); ?>">
 			<input type="hidden" name="action" value="<?php echo esc_attr( Laboratory::ACTION ); ?>">
-			<button name="resource" value="still/right/dorsal"><?php esc_html_e( 'Right hand · static', 'system-rad' ); ?></button>
-			<button name="resource" value="still/left/dorsal"><?php esc_html_e( 'Left hand · static', 'system-rad' ); ?></button>
+			<input type="hidden" name="region" value="<?php echo esc_attr( $region ); ?>">
+			<button name="resource" value="still/right/<?php echo esc_attr( $initial ); ?>"><?php esc_html_e( 'Right · static', 'system-rad' ); ?></button>
+			<button name="resource" value="still/left/<?php echo esc_attr( $initial ); ?>"><?php esc_html_e( 'Left · static', 'system-rad' ); ?></button>
 		</form>
 		<small><?php esc_html_e( 'Provisional model · Fixed pose · No clinical interpretation', 'system-rad' ); ?></small>
 	</div>
-	<div data-host></div>
+	<div data-host data-region="<?php echo esc_attr( $region ); ?>"></div>
 </section>

@@ -5,6 +5,7 @@ declare( strict_types=1 );
 namespace SystemRad;
 
 use SystemRad\Anatomy\HandWrist;
+use SystemRad\Anatomy\Regional;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -27,19 +28,23 @@ final class SkeletalAnatomyLaboratoryModule implements Module {
 
 		// Public, read-only resources. No account, session or mutation.
 		if ( 'POST' !== ( $_SERVER['REQUEST_METHOD'] ?? '' )
+			|| ( isset( $_SERVER['HTTP_ORIGIN'] ) && ! is_allowed_http_origin( $_SERVER['HTTP_ORIGIN'] ) )
 			|| 'same-origin' !== ( $_SERVER['HTTP_SEC_FETCH_SITE'] ?? 'same-origin' ) ) {
 			status_header( 403 );
 			exit;
 		}
 
 		$key = $_POST['resource'] ?? null;
-		if ( ! is_string( $key ) || ! HandWrist::valid_request( $key ) ) {
+		$region = $_POST['region'] ?? 'hand-wrist';
+		if ( ! is_string( $region ) || ! is_string( $key ) || ! Regional::accepts( $region, $key ) ) {
 			status_header( 404 );
 			exit;
 		}
 
 		try {
-			$provider = new HandWrist();
+			$arm = Regional::arm( $region );
+			$label = Regional::LABELS[ $region ];
+			$provider = 'hand-wrist' === $region ? new HandWrist() : new Regional( $region );
 			[ $type, $side, $view ] = array_pad( explode( '/', $key ), 3, '' );
 			if ( 'plate' === $type || 'still' === $type ) {
 				$plate = $provider->plate( $side, $view );
@@ -47,6 +52,8 @@ final class SkeletalAnatomyLaboratoryModule implements Module {
 					$data = $provider->snapshot( $side );
 					$joints = $provider->joints( $side );
 					$landmarks = $provider->landmarks( $side );
+					// Keep the Origin header on subsequent same-site static form posts.
+					header( 'Referrer-Policy: same-origin' );
 					header( 'Content-Type: text/html; charset=UTF-8' );
 					require dirname( __DIR__ ) . '/blocks/skeletal-anatomy-laboratory/static.php';
 				} else {

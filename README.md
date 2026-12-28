@@ -31,6 +31,14 @@ The plugin includes both trial models, sided snapshots, practice recipes and eig
 - [Z-Anatomy license pointer](https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97/License.txt) informed the provenance review. Object rights remain unresolved. No Z-Anatomy assets are included.
 - The private Skeletal Anatomy Laboratory Technical Foundation, Anatomical Source Acquisition and Geometry Evaluation, and WSFive Anatomical Core directive define the evaluation scope, evidence requirements and review rules.
 
+### Regional anatomy block
+
+Block version 0.5.0 supports the optional string attribute `region`. Omitting it opens `hand-wrist`. The other values are `fingers`, `thumb`, `hand`, `wrist`, `forearm` and `elbow`. The four smaller hand configurations use the existing family, with region-specific directories and practice. Their static plates show the full hand for context. Wrist joints are Explore-only.
+
+Forearm and Elbow share one model per side. Forearm frames both ends and Elbow opens on the proximal forearm and distal humerus. Anterior, posterior, lateral and medial are anatomical camera views. Joint rings denote approximate relationships. Practice is unscored. The wrist end shows the distal radioulnar relationship without carpals or cartilage.
+
+The private Forearm & Elbow Anatomical Expansion directive defines regional scope. [Bones of the Upper Limb](https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/) informed terminology and identifying relationships. Descriptions and educational locations are original. [Source and adaptations](blocks/skeletal-anatomy-laboratory/forearm-elbow/NOTICE.txt) document the six BodyParts3D 4.0 PART-OF records, the open distal humerus crop and the derived plates. BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. [Publisher terms](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html).
+
 ### Hand & Wrist joints
 
 Choose Joints in the Hand & Wrist block. Each side has 31 directory entries. Cyan identifies the participating bones. The orange ring marks an approximate region between bone ends. It does not delineate a surface or joint space. Only the 14 digit joints per side support unscored Locate and Name It in dorsal and palmar views. Use the directory for wrist groups, carpal contacts and metacarpal bases. Use Study by text or the static directory for nonspatial study.

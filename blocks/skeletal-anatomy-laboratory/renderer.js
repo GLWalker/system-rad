@@ -24,7 +24,8 @@ export async function decode(buffer,data){
  const dv=new DataView(buffer),u=i=>dv.getUint32(i,true),n=u(12)
  invariant(u(0)===0x46546c67&&u(4)===2&&u(8)===buffer.byteLength&&u(16)===0x4e4f534a&&u(24+n)===0x004e4942&&u(20+n)===buffer.byteLength-28-n)
  const j=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,20,n)))
- invariant(j.asset.version==='2.0'&&j.nodes.length===29&&j.meshes.length===29&&new Set(j.scenes[j.scene].nodes).size===29)
+ const count=data.items[0].revision==='arm.1'?3:29
+ invariant(j.asset.version==='2.0'&&j.nodes.length===count&&j.meshes.length===count&&new Set(j.scenes[j.scene].nodes).size===count)
  function read(index,position){
   const a=j.accessors[index],b=j.bufferViews[a.bufferView],T=position?Float32Array:Uint32Array
   invariant(!a.sparse&&!b.byteStride&&b.buffer===0&&a.type===(position?'VEC3':'SCALAR')&&a.componentType===(position?5126:5125))
@@ -46,6 +47,17 @@ export async function decode(buffer,data){
 }
 export function preset(data,meshes,view,aspect){
  const {radial,distal,palmar}=data.axes
+ if(data.region==='forearm'||data.region==='elbow'){
+  const e=unit(vec({anterior:palmar,posterior:[0,1,0],lateral:radial,medial:radial.map(x=>-x)}[view]))
+  const up=[0,1,0],r=unit(cross(up,e))
+  // Frame the proximal forearm without translating or clipping the meshes.
+  const focus=data.region==='elbow'?meshes.map(({v})=>{
+   const points=[]
+   for(let i=0;i<v.length;i+=3)if(v[i+1]>=.969)points.push(v[i],v[i+1],v[i+2])
+   return {v:points}
+  }):meshes
+  return frameBounds(focus,{e,r,up,view,rotated:false})
+ }
  const e=unit(vec({dorsal:palmar.map(x=>-x),palmar,radial,ulnar:radial.map(x=>-x)}[view]))
  const r=unit(cross(vec(distal),e)),up=unit(cross(e,r))
  return frameBounds(meshes,{e,r,up,view,rotated:false})

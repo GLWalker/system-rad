@@ -1,5 +1,11 @@
 # System Rad release notes
 
+## Regional Skeletal Anatomy Laboratory · M8 and M8-R1
+
+- The owner accepted all seven configurations together on one WordPress Page. Select the block and open **Block → Laboratory settings → Anatomical region** to choose Hand & Wrist, Fingers, Thumb, Hand, Wrist, Forearm or Elbow. Existing blocks default to Hand & Wrist.
+- Forearm and Elbow share bilateral models with independent views and practice sessions. The family supports 52 distinct unscored practice targets. Context and text entries remain separate from practice. No targets are approved for formal scoring.
+- Fixed-pose models support educational recognition. Independent anatomical qualification, physical device checks and screen-reader review remain open.
+
 ## Hand & Wrist milestone · 2026-12-27
 
 - The owner accepted [M6-R2](https://github.com/GLWalker/system-rad/commit/1f8584945b3868274f7e1393f39dcc140bea3752) as the reference implementation for the WSFive Anatomical Core.

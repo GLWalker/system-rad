@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 
-const rows = JSON.parse( execFileSync( 'php', [ fileURLToPath( new URL( 'regions.php', import.meta.url ) ) ] ) );
+const rows = JSON.parse( execFileSync( 'php', [ fileURLToPath( new URL( 'regions.php', import.meta.url ) ) ], { maxBuffer: 4 * 1024 * 1024 } ) );
 const read = name => readFileSync( new URL( '../blocks/skeletal-anatomy-laboratory/' + name, import.meta.url ) );
 const moduleURL = code => 'data:text/javascript;base64,' + Buffer.from( code ).toString( 'base64' );
 

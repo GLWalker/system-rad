@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
 	<p><?php esc_html_e( 'Static reference only. Use the directory below. The image does not support selection or practice. Use Back to return.', 'system-rad' ); ?></p>
 	<form method="post">
 		<input type="hidden" name="action" value="<?php echo esc_attr( self::ACTION ); ?>">
-		<?php $options = $arm ? [ 'left', 'right', 'anterior', 'posterior', 'lateral', 'medial' ] : [ 'left', 'right', 'dorsal', 'palmar', 'radial', 'ulnar' ]; ?>
+		<?php $options = array_merge( [ 'left', 'right' ], \SystemRad\Anatomy\Regional::views( $region ) ); ?>
 		<input type="hidden" name="region" value="<?php echo esc_attr( $region ); ?>">
 		<?php foreach ( $options as $option ) :
 			$resource = in_array( $option, [ 'left', 'right' ], true ) ? "still/$option/$view" : "still/$side/$option";
@@ -58,7 +58,7 @@ defined( 'ABSPATH' ) || exit;
 			<p><?php echo esc_html( $labels[ $feature['parent'] ] . ' · ' . $feature['region'] ); ?></p>
 		</details>
 	<?php endforeach; ?>
-	<p><?php if ( $arm ) { esc_html_e( 'BodyParts3D 4.0 · Complete forearm bones and uncapped distal humerus segment. Fixed pose for recognition only.', 'system-rad' ); } else { esc_html_e( 'BodyParts3D 4.0 PART-OF · Publisher reports 99% polygon reduction. Radius and ulna show the uncapped distal 30% only. Both sides were supplied. Specimen independence is unknown. Fixed pose, no clinical projections or verified landmarks, surfaces, disc or cartilage.', 'system-rad' ); } ?></p>
+	<p><?php if ( isset( $data['revision'] ) ) { esc_html_e( 'BodyParts3D 4.0 · Reduced fixed geometry. Partial bones have open ends. Recognition only.', 'system-rad' ); } elseif ( $arm ) { esc_html_e( 'BodyParts3D 4.0 · Complete forearm bones and uncapped distal humerus segment. Fixed pose for recognition only.', 'system-rad' ); } else { esc_html_e( 'BodyParts3D 4.0 PART-OF · Publisher reports 99% polygon reduction. Radius and ulna show the uncapped distal 30% only. Both sides were supplied. Specimen independence is unknown. Fixed pose, no clinical projections or verified landmarks, surfaces, disc or cartilage.', 'system-rad' ); } ?></p>
 	<p><?php echo esc_html( $data['credit'] ); ?>
 		<a href="<?php echo esc_url( $data['notice'] ); ?>" rel="noreferrer">Publisher notice</a>
 		<a href="<?php echo esc_url( $data['terms'] ); ?>" rel="noreferrer">License</a>

@@ -1,0 +1,1830 @@
+{
+ "tibia-fibula": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.tibia.left",
+     "other": "wsfive.anatomy.bone.tibia.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3",
+     "group": "Leg",
+     "label": "Tibia",
+     "region": "Broad medial bone between knee and ankle.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.fibula.left",
+     "other": "wsfive.anatomy.bone.fibula.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c",
+     "group": "Leg",
+     "label": "Fibula",
+     "region": "Slender lateral bone alongside the tibia.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.patella.left",
+     "other": "wsfive.anatomy.bone.patella.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b",
+     "group": "Knee",
+     "label": "Patella",
+     "region": "Sesamoid bone anterior to the distal femur.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.femur.left",
+     "other": "wsfive.anatomy.bone.femur.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 3,
+     "mesh": 3,
+     "primitive": 0,
+     "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93",
+     "group": "Thigh",
+     "label": "Distal femur",
+     "region": "Thigh bone shown only near the knee.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.talus.left",
+     "other": "wsfive.anatomy.bone.talus.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 4,
+     "mesh": 4,
+     "primitive": 0,
+     "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+     "group": "Hindfoot",
+     "label": "Talus",
+     "region": "Hindfoot bone beneath the distal tibia.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "tibia-fibula",
+   "meshCount": 5,
+   "revision": "lower-leg.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     31.9662,
+     -122.751,
+     -31.3056
+    ],
+    [
+     120.108,
+     -48.534,
+     423.13
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 670,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "tibia-fibula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.tibia.left",
+    "parent": "wsfive.anatomy.bone.tibia.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3/anterior",
+    "lps": [
+     72.64270037412643,
+     -107.96542018651962,
+     336.65839433670044
+    ],
+    "normal": [
+     -0.49506166011346947,
+     -0.13266472043544575,
+     0.8586699159965258
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 1075,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "tibia-fibula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.fibula.left",
+    "parent": "wsfive.anatomy.bone.fibula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c/anterior",
+    "lps": [
+     109.3327984213829,
+     -76.89544260501862,
+     341.2324011325836
+    ],
+    "normal": [
+     0.23639861419165195,
+     -0.4014750334147995,
+     0.8848352913129381
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 207,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "tibia-fibula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.patella.left",
+    "parent": "wsfive.anatomy.bone.patella.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b/anterior",
+    "lps": [
+     81.92153871059418,
+     -121.45359963178636,
+     382.777202129364
+    ],
+    "normal": [
+     0.06305126885321284,
+     -0.29908376575038054,
+     0.9521415013329539
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 913,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "tibia-fibula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.femur.left",
+    "parent": "wsfive.anatomy.bone.femur.left",
+    "side": "left",
+    "node": 3,
+    "mesh": 3,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93/anterior",
+    "lps": [
+     76.38193964958191,
+     -107.96499997377396,
+     428.02579402923584
+    ],
+    "normal": [
+     -0.12808760852351822,
+     -0.10678257474434262,
+     0.985997487965205
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 917,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "tibia-fibula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.talus.left",
+    "parent": "wsfive.anatomy.bone.talus.left",
+    "side": "left",
+    "node": 4,
+    "mesh": 4,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0/anterior",
+    "lps": [
+     68.94851922988892,
+     -104.67280149459839,
+     -12.801140174269676
+    ],
+    "normal": [
+     -0.221884864274709,
+     0.0069425990032663,
+     0.975048156413248
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "tibia-fibula",
+   "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+   "revision": "lower-leg.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.talocrural.left",
+     "other": "wsfive.anatomy.joint.talocrural.right",
+     "label": "Talocrural joint",
+     "group": "Articulations",
+     "region": "Tibial component above the talar dome. The fibula forms the lateral wall.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.talus.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "tibia-fibula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         471,
+         467,
+         468,
+         465,
+         470
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.talus.left",
+        "vertices": [
+         433,
+         434,
+         397,
+         437,
+         485
+        ],
+        "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.distal-tibiofibular.left",
+     "other": "wsfive.anatomy.joint.distal-tibiofibular.right",
+     "label": "Distal tibiofibular joint",
+     "group": "Articulations",
+     "region": "Distal tibia and fibula.",
+     "classification": "Syndesmosis",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.fibula.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "tibia-fibula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         183,
+         184,
+         121,
+         122,
+         187
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.fibula.left",
+        "vertices": [
+         521,
+         520,
+         523,
+         517,
+         519
+        ],
+        "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.tibiofemoral.left",
+     "other": "wsfive.anatomy.joint.tibiofemoral.right",
+     "label": "Tibiofemoral joint",
+     "group": "Articulations",
+     "region": "Femoral condyles and tibial plateau. Ring samples the medial component only.",
+     "classification": "Knee articulation",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.femur.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "tibia-fibula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         762,
+         817,
+         815,
+         812,
+         875
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.femur.left",
+        "vertices": [
+         66,
+         111,
+         71,
+         65,
+         141
+        ],
+        "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.patellofemoral.left",
+     "other": "wsfive.anatomy.joint.patellofemoral.right",
+     "label": "Patellofemoral joint",
+     "group": "Articulations",
+     "region": "Patella and anterior femoral surface.",
+     "classification": "Knee articulation",
+     "participants": [
+      "wsfive.anatomy.bone.patella.left",
+      "wsfive.anatomy.bone.femur.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "tibia-fibula",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.proximal-tibiofibular.left",
+     "other": "wsfive.anatomy.joint.proximal-tibiofibular.right",
+     "label": "Proximal tibiofibular joint",
+     "group": "Articulations",
+     "region": "Fibular head and lateral tibial condyle.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.fibula.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "tibia-fibula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         69,
+         68,
+         70,
+         71,
+         4
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.fibula.left",
+        "vertices": [
+         489,
+         490,
+         547,
+         493,
+         495
+        ],
+        "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "tibia-fibula",
+   "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+   "revision": "lower-leg.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.tibia-shaft.left",
+     "other": "wsfive.anatomy.landmark.tibia-shaft.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibia shaft",
+     "group": "Tibia",
+     "region": "Long body of the tibia.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 798,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibia-interosseous-border.left",
+     "other": "wsfive.anatomy.landmark.tibia-interosseous-border.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibia interosseous border",
+     "group": "Tibia",
+     "region": "Margin facing the other bone of the leg.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibula-shaft.left",
+     "other": "wsfive.anatomy.landmark.fibula-shaft.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibula shaft",
+     "group": "Fibula",
+     "region": "Long body of the fibula.",
+     "source": "fibula",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 855,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibula-interosseous-border.left",
+     "other": "wsfive.anatomy.landmark.fibula-interosseous-border.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibula interosseous border",
+     "group": "Fibula",
+     "region": "Margin facing the other bone of the leg.",
+     "source": "fibula",
+     "scope": "tibia-fibula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-malleolus.left",
+     "other": "wsfive.anatomy.landmark.medial-malleolus.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Medial malleolus",
+     "group": "Tibia",
+     "region": "Projection at the inner ankle.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "medial"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "medial",
+      "triangle": 1398,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-malleolus.left",
+     "other": "wsfive.anatomy.landmark.lateral-malleolus.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Lateral malleolus",
+     "group": "Fibula",
+     "region": "Distal fibula beside the talus.",
+     "source": "fibula",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 139,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-plafond.left",
+     "other": "wsfive.anatomy.landmark.tibial-plafond.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Distal tibial articular surface",
+     "group": "Tibia",
+     "region": "Roof of the ankle above the talus.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-crest.left",
+     "other": "wsfive.anatomy.landmark.tibial-crest.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Anterior tibial crest",
+     "group": "Tibia",
+     "region": "Anterior ridge along the shin.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 285,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.tibial-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibial tuberosity",
+     "group": "Tibia",
+     "region": "Anterior prominence below the knee.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 315,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibular-head.left",
+     "other": "wsfive.anatomy.landmark.fibular-head.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibular head",
+     "group": "Fibula",
+     "region": "Expanded proximal fibula beside the lateral tibial condyle.",
+     "source": "fibula",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 983,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibular-neck.left",
+     "other": "wsfive.anatomy.landmark.fibular-neck.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibular neck",
+     "group": "Fibula",
+     "region": "Constriction below the fibular head.",
+     "source": "fibula",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 662,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-plateau.left",
+     "other": "wsfive.anatomy.landmark.tibial-plateau.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibial plateau",
+     "group": "Tibia",
+     "region": "Superior surfaces supporting the femoral condyles.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.intercondylar-eminence.left",
+     "other": "wsfive.anatomy.landmark.intercondylar-eminence.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Intercondylar eminence",
+     "group": "Tibia",
+     "region": "Elevated region between the tibial articular surfaces.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-tibial-condyle.left",
+     "other": "wsfive.anatomy.landmark.medial-tibial-condyle.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Medial tibial condyle",
+     "group": "Tibia",
+     "region": "Medial expansion of the tibia at the knee.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 1629,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-femoral-condyle.left",
+     "other": "wsfive.anatomy.landmark.medial-femoral-condyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Medial femoral condyle",
+     "group": "Distal femur",
+     "region": "Medial expansion of the femur at the knee.",
+     "source": "femur",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 238,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-tibial-condyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-tibial-condyle.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Lateral tibial condyle",
+     "group": "Tibia",
+     "region": "Lateral expansion of the tibia at the knee.",
+     "source": "tibia",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 338,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-femoral-condyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-femoral-condyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Lateral femoral condyle",
+     "group": "Distal femur",
+     "region": "Lateral expansion of the femur at the knee.",
+     "source": "femur",
+     "scope": "tibia-fibula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 976,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    }
+   ]
+  }
+ },
+ "knee": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.tibia.left",
+     "other": "wsfive.anatomy.bone.tibia.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3",
+     "group": "Leg",
+     "label": "Tibia",
+     "region": "Broad medial bone between knee and ankle.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.fibula.left",
+     "other": "wsfive.anatomy.bone.fibula.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c",
+     "group": "Leg",
+     "label": "Fibula",
+     "region": "Slender lateral bone alongside the tibia.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.patella.left",
+     "other": "wsfive.anatomy.bone.patella.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b",
+     "group": "Knee",
+     "label": "Patella",
+     "region": "Sesamoid bone anterior to the distal femur.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.femur.left",
+     "other": "wsfive.anatomy.bone.femur.right",
+     "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+     "revision": "lower-leg.1",
+     "node": 3,
+     "mesh": 3,
+     "primitive": 0,
+     "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93",
+     "group": "Thigh",
+     "label": "Distal femur",
+     "region": "Thigh bone shown only near the knee.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "knee",
+   "meshCount": 5,
+   "revision": "lower-leg.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     31.9662,
+     -122.751,
+     265.04
+    ],
+    [
+     120.108,
+     -49.7185,
+     478.056
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 670,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "knee",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.tibia.left",
+    "parent": "wsfive.anatomy.bone.tibia.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3/anterior",
+    "lps": [
+     72.64270037412643,
+     -107.96542018651962,
+     336.65839433670044
+    ],
+    "normal": [
+     -0.49506166011346947,
+     -0.13266472043544575,
+     0.8586699159965258
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 1075,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "knee",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.fibula.left",
+    "parent": "wsfive.anatomy.bone.fibula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c/anterior",
+    "lps": [
+     109.3327984213829,
+     -76.89544260501862,
+     341.2324011325836
+    ],
+    "normal": [
+     0.23639861419165195,
+     -0.4014750334147995,
+     0.8848352913129381
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 207,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "knee",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.patella.left",
+    "parent": "wsfive.anatomy.bone.patella.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b/anterior",
+    "lps": [
+     81.92153871059418,
+     -121.45359963178636,
+     382.777202129364
+    ],
+    "normal": [
+     0.06305126885321284,
+     -0.29908376575038054,
+     0.9521415013329539
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 913,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93",
+    "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+    "revision": "lower-leg.1",
+    "region": "knee",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.femur.left",
+    "parent": "wsfive.anatomy.bone.femur.left",
+    "side": "left",
+    "node": 3,
+    "mesh": 3,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93/anterior",
+    "lps": [
+     76.38193964958191,
+     -107.96499997377396,
+     428.02579402923584
+    ],
+    "normal": [
+     -0.12808760852351822,
+     -0.10678257474434262,
+     0.985997487965205
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "knee",
+   "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+   "revision": "lower-leg.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.tibiofemoral.left",
+     "other": "wsfive.anatomy.joint.tibiofemoral.right",
+     "label": "Tibiofemoral joint",
+     "group": "Articulations",
+     "region": "Femoral condyles and tibial plateau. Ring samples the medial component only.",
+     "classification": "Knee articulation",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.femur.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "knee",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         762,
+         817,
+         815,
+         812,
+         875
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.femur.left",
+        "vertices": [
+         66,
+         111,
+         71,
+         65,
+         141
+        ],
+        "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.patellofemoral.left",
+     "other": "wsfive.anatomy.joint.patellofemoral.right",
+     "label": "Patellofemoral joint",
+     "group": "Articulations",
+     "region": "Patella and anterior femoral surface.",
+     "classification": "Knee articulation",
+     "participants": [
+      "wsfive.anatomy.bone.patella.left",
+      "wsfive.anatomy.bone.femur.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "knee",
+     "views": [
+      "lateral"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.patella.left",
+        "vertices": [
+         121,
+         123,
+         148,
+         154,
+         147
+        ],
+        "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.femur.left",
+        "vertices": [
+         543,
+         544,
+         548,
+         538,
+         545
+        ],
+        "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.proximal-tibiofibular.left",
+     "other": "wsfive.anatomy.joint.proximal-tibiofibular.right",
+     "label": "Proximal tibiofibular joint",
+     "group": "Articulations",
+     "region": "Fibular head and lateral tibial condyle.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.fibula.left"
+     ],
+     "source": "lower-leg",
+     "scope": "individual",
+     "membership": "knee",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         69,
+         68,
+         70,
+         71,
+         4
+        ],
+        "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.fibula.left",
+        "vertices": [
+         489,
+         490,
+         547,
+         493,
+         495
+        ],
+        "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "knee",
+   "sha": "838ed0a2b4f7291926addef72d5ef66d2ac527312e8a7a5a7c6db846430b1c1f",
+   "revision": "lower-leg.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.tibial-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.tibial-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibial tuberosity",
+     "group": "Tibia",
+     "region": "Anterior prominence below the knee.",
+     "source": "tibia",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 315,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibular-head.left",
+     "other": "wsfive.anatomy.landmark.fibular-head.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibular head",
+     "group": "Fibula",
+     "region": "Expanded proximal fibula beside the lateral tibial condyle.",
+     "source": "fibula",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 983,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibular-neck.left",
+     "other": "wsfive.anatomy.landmark.fibular-neck.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Fibular neck",
+     "group": "Fibula",
+     "region": "Constriction below the fibular head.",
+     "source": "fibula",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 662,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9ed8dc0c3ec518f46dd50a3f0ff592cd9b73450f522d1539cffd71171855947c"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-plateau.left",
+     "other": "wsfive.anatomy.landmark.tibial-plateau.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Tibial plateau",
+     "group": "Tibia",
+     "region": "Superior surfaces supporting the femoral condyles.",
+     "source": "tibia",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.intercondylar-eminence.left",
+     "other": "wsfive.anatomy.landmark.intercondylar-eminence.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Intercondylar eminence",
+     "group": "Tibia",
+     "region": "Elevated region between the tibial articular surfaces.",
+     "source": "tibia",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-tibial-condyle.left",
+     "other": "wsfive.anatomy.landmark.medial-tibial-condyle.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Medial tibial condyle",
+     "group": "Tibia",
+     "region": "Medial expansion of the tibia at the knee.",
+     "source": "tibia",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 1629,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-femoral-condyle.left",
+     "other": "wsfive.anatomy.landmark.medial-femoral-condyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Medial femoral condyle",
+     "group": "Distal femur",
+     "region": "Medial expansion of the femur at the knee.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 238,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-femoral-epicondyle.left",
+     "other": "wsfive.anatomy.landmark.medial-femoral-epicondyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Medial femoral epicondyle",
+     "group": "Distal femur",
+     "region": "Projection above the medial femoral condyle.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "medial"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "medial",
+      "triangle": 105,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-tibial-condyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-tibial-condyle.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Lateral tibial condyle",
+     "group": "Tibia",
+     "region": "Lateral expansion of the tibia at the knee.",
+     "source": "tibia",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 336,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "128baf0bbd3c75931cb741eea95bc9035edc2895120d9543b3b40e076da6aba3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-femoral-condyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-femoral-condyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Lateral femoral condyle",
+     "group": "Distal femur",
+     "region": "Lateral expansion of the femur at the knee.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 976,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-femoral-epicondyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-femoral-epicondyle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Lateral femoral epicondyle",
+     "group": "Distal femur",
+     "region": "Projection above the lateral femoral condyle.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 1352,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.intercondylar-fossa.left",
+     "other": "wsfive.anatomy.landmark.intercondylar-fossa.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Femoral intercondylar fossa",
+     "group": "Distal femur",
+     "region": "Posterior recess separating the condyles.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 639,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "24074ecb41198af8ac45999d65485b0974cebb00b22388787a30345d3b6eda93"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-surface.left",
+     "other": "wsfive.anatomy.landmark.patellar-surface.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Patellar surface",
+     "group": "Distal femur",
+     "region": "Anterior femoral track behind the patella.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.adductor-tubercle.left",
+     "other": "wsfive.anatomy.landmark.adductor-tubercle.right",
+     "parent": "wsfive.anatomy.bone.femur.left",
+     "label": "Adductor tubercle",
+     "group": "Distal femur",
+     "region": "Small prominence superior to the medial epicondyle.",
+     "source": "femur",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-base.left",
+     "other": "wsfive.anatomy.landmark.patellar-base.right",
+     "parent": "wsfive.anatomy.bone.patella.left",
+     "label": "Base of patella",
+     "group": "Patella",
+     "region": "Broad superior margin.",
+     "source": "patella",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 177,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-apex.left",
+     "other": "wsfive.anatomy.landmark.patellar-apex.right",
+     "parent": "wsfive.anatomy.bone.patella.left",
+     "label": "Apex of patella",
+     "group": "Patella",
+     "region": "Inferior tip of the patella.",
+     "source": "patella",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 190,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-anterior-surface.left",
+     "other": "wsfive.anatomy.landmark.patellar-anterior-surface.right",
+     "parent": "wsfive.anatomy.bone.patella.left",
+     "label": "Anterior surface of patella",
+     "group": "Patella",
+     "region": "Front face of the kneecap.",
+     "source": "patella",
+     "scope": "knee",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 207,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "cfd4cde8442b30a4bd6f01fa9616d6782d62c20b7820e6b7de02a8795345244b"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-medial-facet.left",
+     "other": "wsfive.anatomy.landmark.patellar-medial-facet.right",
+     "parent": "wsfive.anatomy.bone.patella.left",
+     "label": "Medial patellar facet",
+     "group": "Patella",
+     "region": "Posterior articular area facing the femur.",
+     "source": "patella",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.patellar-lateral-facet.left",
+     "other": "wsfive.anatomy.landmark.patellar-lateral-facet.right",
+     "parent": "wsfive.anatomy.bone.patella.left",
+     "label": "Lateral patellar facet",
+     "group": "Patella",
+     "region": "Posterior articular area facing the femur.",
+     "source": "patella",
+     "scope": "knee",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ }
+}

@@ -39,7 +39,7 @@
 .sr-hand-wrist .strip{padding:.6rem .75rem;display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;justify-content:space-between}
 .sr-hand-wrist .stage{position:relative;isolation:isolate;background:var(--bg);height:clamp(420px,60svh,730px);border-block:1px solid var(--edge)}
 .sr-hand-wrist .stage canvas,.sr-hand-wrist .stage img{width:100%;height:100%;object-fit:contain;display:block}
-.sr-hand-wrist .stage canvas{touch-action:none;cursor:grab}
+.sr-hand-wrist .stage canvas{touch-action:pan-y pinch-zoom;cursor:grab}
 .sr-hand-wrist .stage canvas:active{cursor:grabbing}
 .sr-hand-wrist canvas:focus-visible{outline-offset:-4px}
 .sr-hand-wrist .badge,.sr-hand-wrist .orient{position:absolute;pointer-events:none;max-width:39%;font:600 .76rem/1.4 var(--wp--preset--font-family--body,system-ui);background:color-mix(in srgb,var(--bg) 88%,transparent);color:var(--ink);padding:.3rem .53rem;border-radius:.35rem}
@@ -48,6 +48,9 @@
 .sr-hand-wrist .tools{padding:.6rem .75rem}
 .sr-hand-wrist .tools button[data-step]{font-size:1.1rem;padding:.4rem}
 .sr-hand-wrist .tools button:last-child{margin-left:auto}
+.sr-hand-wrist .tools .zoom{display:flex;flex:1 1 12rem;min-width:0;align-items:center;gap:.45rem;font-size:.875rem;font-weight:600}
+.sr-hand-wrist .zoom input[type=range]{flex:1;width:100%;min-width:0;margin:0;padding:0;border:0;background:transparent;accent-color:var(--aqua);cursor:pointer}
+.sr-hand-wrist .zoom span{min-width:4ch;text-align:right;font-variant-numeric:tabular-nums}
 .sr-hand-wrist .guide{padding:0 .8rem .75rem;font-size:.82rem}
 .sr-hand-wrist .info,.sr-hand-wrist .directory{padding:var(--pad)}
 .sr-hand-wrist .info{display:grid;gap:var(--gap)}
@@ -143,7 +146,8 @@
  .sr-hand-wrist .bar button,.sr-hand-wrist .strip button{font-size:.835rem;padding:.3rem}
  .sr-hand-wrist .tools{display:grid;grid-template-columns:repeat(4,1fr)}
  .sr-hand-wrist .tools [data-mode]{grid-column:span 2}
- .sr-hand-wrist .tools [data-fit]{grid-column:span 2}
+ .sr-hand-wrist .tools .zoom{grid-column:span 3}
+ .sr-hand-wrist .tools [data-fit]{grid-column:span 1;padding-inline:.15rem;font-size:.82rem}
  .sr-hand-wrist .tools [data-step]{grid-row:2}
  .sr-hand-wrist .guide{display:none}
  .sr-hand-wrist .tools button:last-child{margin-left:0}
@@ -168,3 +172,8 @@
 }
 /* Leave the distal forearm unobstructed in narrow views. */
 .sr-hand-wrist [data-region="forearm"] .orient{top:10px;bottom:auto}
+
+/* Leave the full picking surface clear in focused regional views. */
+.sr-hand-wrist [data-family] .stage{margin-block:2.7rem}
+.sr-hand-wrist [data-family] .stage .badge{top:auto;bottom:calc(100% + .2rem);max-width:95%}
+.sr-hand-wrist [data-family] .stage .orient{bottom:auto;top:calc(100% + .2rem);max-width:95%}

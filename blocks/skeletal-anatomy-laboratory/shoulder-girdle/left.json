@@ -1,0 +1,2922 @@
+{
+ "humerus": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.humerus.left",
+     "other": "wsfive.anatomy.bone.humerus.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+     "group": "Upper arm",
+     "label": "Humerus",
+     "region": "Long bone between the shoulder and elbow.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.scapula.left",
+     "other": "wsfive.anatomy.bone.scapula.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+     "group": "Shoulder girdle",
+     "label": "Scapula",
+     "region": "Flat triangular bone behind the shoulder.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.clavicle.left",
+     "other": "wsfive.anatomy.bone.clavicle.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+     "group": "Shoulder girdle",
+     "label": "Clavicle",
+     "region": "Curved strut between the sternum and acromion.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.radius.left",
+     "other": "wsfive.anatomy.bone.radius.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 3,
+     "mesh": 3,
+     "primitive": 0,
+     "topology": "eb61a51d40f3046e280681671acad60e3a1ebc09c55eca158f204d5887fa18f2",
+     "group": "Forearm",
+     "label": "Proximal radius",
+     "region": "Thumb-side forearm bone at the capitulum.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.ulna.left",
+     "other": "wsfive.anatomy.bone.ulna.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 4,
+     "mesh": 4,
+     "primitive": 0,
+     "topology": "b9bc29de4ecacf58d95c0153351c00baad9948539e70ed4bb97a51bbb3e81531",
+     "group": "Forearm",
+     "label": "Proximal ulna",
+     "region": "Medial forearm bone meeting the trochlea.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "humerus",
+   "meshCount": 5,
+   "revision": "shoulder-girdle.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     8.37873,
+     -147.078,
+     988.0
+    ],
+    [
+     243.65497427797834,
+     5.0764,
+     1355.18
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 3050,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "humerus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.humerus.left",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f/anterior",
+    "lps": [
+     212.0216687520345,
+     -69.44080193837483,
+     1060.2500041325886
+    ],
+    "normal": [
+     -0.020880004637609022,
+     -0.09199276084719579,
+     0.9955407361620336
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 21431,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "humerus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.scapula.left",
+    "parent": "wsfive.anatomy.bone.scapula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683/anterior",
+    "lps": [
+     95.95102071762085,
+     -24.482619389891624,
+     1283.6219787597659
+    ],
+    "normal": [
+     -0.4271405986745441,
+     -0.18197007836310233,
+     0.8856849324361786
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 363,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "humerus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.clavicle.left",
+    "parent": "wsfive.anatomy.bone.clavicle.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac/anterior",
+    "lps": [
+     21.165920421481133,
+     -145.57920396327972,
+     1324.6339797973633
+    ],
+    "normal": [
+     -0.12542748603117787,
+     0.31906927716933664,
+     0.9393948808219765
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 242,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "eb61a51d40f3046e280681671acad60e3a1ebc09c55eca158f204d5887fa18f2",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "humerus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.radius.left",
+    "parent": "wsfive.anatomy.bone.radius.left",
+    "side": "left",
+    "node": 3,
+    "mesh": 3,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/eb61a51d40f3046e280681671acad60e3a1ebc09c55eca158f204d5887fa18f2/anterior",
+    "lps": [
+     230.83400130271912,
+     -80.59815764427185,
+     1025.204038619995
+    ],
+    "normal": [
+     0.18326885648097294,
+     -0.16415748856602255,
+     0.969259947171992
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 196,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "b9bc29de4ecacf58d95c0153351c00baad9948539e70ed4bb97a51bbb3e81531",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "humerus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.ulna.left",
+    "parent": "wsfive.anatomy.bone.ulna.left",
+    "side": "left",
+    "node": 4,
+    "mesh": 4,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/b9bc29de4ecacf58d95c0153351c00baad9948539e70ed4bb97a51bbb3e81531/anterior",
+    "lps": [
+     211.80980503559113,
+     -74.90514069795609,
+     1019.0659999847413
+    ],
+    "normal": [
+     0.03849275942274869,
+     -0.2574672487359463,
+     0.9655200273947531
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "humerus",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.humeroradial.left",
+     "other": "wsfive.anatomy.joint.humeroradial.right",
+     "label": "Humeroradial joint",
+     "group": "Articulations",
+     "region": "Capitulum and radial head",
+     "classification": "Elbow articulation",
+     "participants": [
+      "wsfive.anatomy.bone.humerus.left",
+      "wsfive.anatomy.bone.radius.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "humerus",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.humerus.left",
+        "vertices": [
+         1743,
+         1744,
+         1735,
+         1742,
+         1682
+        ],
+        "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.radius.left",
+        "vertices": [
+         94,
+         132,
+         131,
+         119,
+         133
+        ],
+        "topology": "eb61a51d40f3046e280681671acad60e3a1ebc09c55eca158f204d5887fa18f2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.humeroulnar.left",
+     "other": "wsfive.anatomy.joint.humeroulnar.right",
+     "label": "Humeroulnar joint",
+     "group": "Articulations",
+     "region": "Trochlea and trochlear notch",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.humerus.left",
+      "wsfive.anatomy.bone.ulna.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "humerus",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.humerus.left",
+        "vertices": [
+         1151,
+         1148,
+         1138,
+         1149,
+         1158
+        ],
+        "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.ulna.left",
+        "vertices": [
+         201,
+         237,
+         203,
+         165,
+         164
+        ],
+        "topology": "b9bc29de4ecacf58d95c0153351c00baad9948539e70ed4bb97a51bbb3e81531"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.glenohumeral.left",
+     "other": "wsfive.anatomy.joint.glenohumeral.right",
+     "label": "Glenohumeral joint",
+     "group": "Articulations",
+     "region": "Head of humerus and glenoid cavity",
+     "classification": "Ball and socket",
+     "participants": [
+      "wsfive.anatomy.bone.humerus.left",
+      "wsfive.anatomy.bone.scapula.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "humerus",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.humerus.left",
+        "vertices": [
+         117,
+         1972,
+         114,
+         115,
+         118
+        ],
+        "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         3551,
+         3243,
+         3014,
+         3858,
+         3859
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.acromioclavicular.left",
+     "other": "wsfive.anatomy.joint.acromioclavicular.right",
+     "label": "Acromioclavicular joint",
+     "group": "Articulations",
+     "region": "Acromion and lateral clavicle",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.scapula.left",
+      "wsfive.anatomy.bone.clavicle.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "humerus",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         2204,
+         2203,
+         2197,
+         2014,
+         2153
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.clavicle.left",
+        "vertices": [
+         558,
+         557,
+         537,
+         538,
+         536
+        ],
+        "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "humerus",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.humerus-shaft.left",
+     "other": "wsfive.anatomy.landmark.humerus-shaft.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Humeral shaft",
+     "group": "Humerus",
+     "region": "Long central part of the arm bone.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 2102,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-epicondyle.left",
+     "other": "wsfive.anatomy.landmark.medial-epicondyle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Medial epicondyle",
+     "group": "Humerus",
+     "region": "Prominent projection on the ulnar side.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1252,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-epicondyle.left",
+     "other": "wsfive.anatomy.landmark.lateral-epicondyle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Lateral epicondyle",
+     "group": "Humerus",
+     "region": "Outer projection above the capitulum.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 3629,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.trochlea.left",
+     "other": "wsfive.anatomy.landmark.trochlea.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Trochlea",
+     "group": "Humerus",
+     "region": "Medial pulley-shaped surface facing the ulna.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 2004,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.capitulum.left",
+     "other": "wsfive.anatomy.landmark.capitulum.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Capitulum",
+     "group": "Humerus",
+     "region": "Rounded lateral surface above the radial head.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 3385,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.olecranon-fossa.left",
+     "other": "wsfive.anatomy.landmark.olecranon-fossa.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Olecranon fossa",
+     "group": "Humerus",
+     "region": "Posterior hollow above the trochlea.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 3007,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.coronoid-fossa.left",
+     "other": "wsfive.anatomy.landmark.coronoid-fossa.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Coronoid fossa",
+     "group": "Humerus",
+     "region": "Anterior depression above the trochlea.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 2835,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.radial-fossa.left",
+     "other": "wsfive.anatomy.landmark.radial-fossa.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Radial fossa",
+     "group": "Humerus",
+     "region": "Shallow depression above the capitulum.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 3533,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.humeral-head.left",
+     "other": "wsfive.anatomy.landmark.humeral-head.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Head of humerus",
+     "group": "Humerus",
+     "region": "Rounded proximal surface facing the glenoid.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 216,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.greater-tubercle.left",
+     "other": "wsfive.anatomy.landmark.greater-tubercle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Greater tubercle",
+     "group": "Humerus",
+     "region": "Lateral prominence beside the head.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1936,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.anatomical-neck.left",
+     "other": "wsfive.anatomy.landmark.anatomical-neck.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Anatomical neck",
+     "group": "Humerus",
+     "region": "Rim of the head.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.surgical-neck.left",
+     "other": "wsfive.anatomy.landmark.surgical-neck.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Surgical neck",
+     "group": "Humerus",
+     "region": "Transition below the tubercles.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lesser-tubercle.left",
+     "other": "wsfive.anatomy.landmark.lesser-tubercle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Lesser tubercle",
+     "group": "Humerus",
+     "region": "Anterior projection medial to the groove.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.intertubercular-groove.left",
+     "other": "wsfive.anatomy.landmark.intertubercular-groove.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Intertubercular groove",
+     "group": "Humerus",
+     "region": "Channel between the tubercles.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.deltoid-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.deltoid-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Deltoid tuberosity",
+     "group": "Humerus",
+     "region": "Roughened area on the lateral shaft.",
+     "source": "humerus",
+     "scope": "humerus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromial-end.left",
+     "other": "wsfive.anatomy.landmark.acromial-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Acromial end",
+     "group": "Clavicle",
+     "region": "Flattened lateral end beside the acromion.",
+     "source": "clavicle",
+     "scope": "humerus",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1127,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    }
+   ]
+  }
+ },
+ "shoulder": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.humerus.left",
+     "other": "wsfive.anatomy.bone.humerus.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+     "group": "Upper arm",
+     "label": "Humerus",
+     "region": "Long bone between the shoulder and elbow.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.scapula.left",
+     "other": "wsfive.anatomy.bone.scapula.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+     "group": "Shoulder girdle",
+     "label": "Scapula",
+     "region": "Flat triangular bone behind the shoulder.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.clavicle.left",
+     "other": "wsfive.anatomy.bone.clavicle.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+     "group": "Shoulder girdle",
+     "label": "Clavicle",
+     "region": "Curved strut between the sternum and acromion.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "shoulder",
+   "meshCount": 5,
+   "revision": "shoulder-girdle.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     8.37873,
+     -147.078,
+     1210.03
+    ],
+    [
+     203.728,
+     4.49036,
+     1355.18
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 654,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "shoulder",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.humerus.left",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f/anterior",
+    "lps": [
+     164.7216022014618,
+     -100.0573992729187,
+     1313.5899782180786
+    ],
+    "normal": [
+     -0.23037590446487738,
+     -0.017526502935050738,
+     0.9729438649464096
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 21431,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "shoulder",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.scapula.left",
+    "parent": "wsfive.anatomy.bone.scapula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683/anterior",
+    "lps": [
+     95.95102071762085,
+     -24.482619389891624,
+     1283.6219787597659
+    ],
+    "normal": [
+     -0.4271405986745441,
+     -0.18197007836310233,
+     0.8856849324361786
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 363,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "shoulder",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.clavicle.left",
+    "parent": "wsfive.anatomy.bone.clavicle.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac/anterior",
+    "lps": [
+     21.165920421481133,
+     -145.57920396327972,
+     1324.6339797973633
+    ],
+    "normal": [
+     -0.12542748603117787,
+     0.31906927716933664,
+     0.9393948808219765
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "shoulder",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.glenohumeral.left",
+     "other": "wsfive.anatomy.joint.glenohumeral.right",
+     "label": "Glenohumeral joint",
+     "group": "Articulations",
+     "region": "Head of humerus and glenoid cavity",
+     "classification": "Ball and socket",
+     "participants": [
+      "wsfive.anatomy.bone.humerus.left",
+      "wsfive.anatomy.bone.scapula.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "shoulder",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.humerus.left",
+        "vertices": [
+         117,
+         1972,
+         114,
+         115,
+         118
+        ],
+        "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         3551,
+         3243,
+         3014,
+         3858,
+         3859
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.acromioclavicular.left",
+     "other": "wsfive.anatomy.joint.acromioclavicular.right",
+     "label": "Acromioclavicular joint",
+     "group": "Articulations",
+     "region": "Acromion and lateral clavicle",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.scapula.left",
+      "wsfive.anatomy.bone.clavicle.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "shoulder",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         2204,
+         2203,
+         2197,
+         2014,
+         2153
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.clavicle.left",
+        "vertices": [
+         558,
+         557,
+         537,
+         538,
+         536
+        ],
+        "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "shoulder",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.humeral-head.left",
+     "other": "wsfive.anatomy.landmark.humeral-head.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Head of humerus",
+     "group": "Humerus",
+     "region": "Rounded proximal surface facing the glenoid.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 202,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.greater-tubercle.left",
+     "other": "wsfive.anatomy.landmark.greater-tubercle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Greater tubercle",
+     "group": "Humerus",
+     "region": "Lateral prominence beside the head.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1910,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.anatomical-neck.left",
+     "other": "wsfive.anatomy.landmark.anatomical-neck.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Anatomical neck",
+     "group": "Humerus",
+     "region": "Rim of the head.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.surgical-neck.left",
+     "other": "wsfive.anatomy.landmark.surgical-neck.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Surgical neck",
+     "group": "Humerus",
+     "region": "Transition below the tubercles.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lesser-tubercle.left",
+     "other": "wsfive.anatomy.landmark.lesser-tubercle.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Lesser tubercle",
+     "group": "Humerus",
+     "region": "Anterior projection medial to the groove.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.intertubercular-groove.left",
+     "other": "wsfive.anatomy.landmark.intertubercular-groove.right",
+     "parent": "wsfive.anatomy.bone.humerus.left",
+     "label": "Intertubercular groove",
+     "group": "Humerus",
+     "region": "Channel between the tubercles.",
+     "source": "humerus",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.spine-of-scapula.left",
+     "other": "wsfive.anatomy.landmark.spine-of-scapula.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Spine of scapula",
+     "group": "Scapula",
+     "region": "Posterior ridge leading to the acromion.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 17467,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.infraspinous-fossa.left",
+     "other": "wsfive.anatomy.landmark.infraspinous-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Infraspinous fossa",
+     "group": "Scapula",
+     "region": "Broad hollow below the spine.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 20833,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.subscapular-fossa.left",
+     "other": "wsfive.anatomy.landmark.subscapular-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Subscapular fossa",
+     "group": "Scapula",
+     "region": "Broad anterior surface facing the ribs.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 19051,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.coracoid-process.left",
+     "other": "wsfive.anatomy.landmark.coracoid-process.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Coracoid process",
+     "group": "Scapula",
+     "region": "Hook projecting forward above the glenoid.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 14106,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.glenoid-cavity.left",
+     "other": "wsfive.anatomy.landmark.glenoid-cavity.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Glenoid cavity",
+     "group": "Scapula",
+     "region": "Shallow socket facing the humeral head.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.scapular-neck.left",
+     "other": "wsfive.anatomy.landmark.scapular-neck.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Scapular neck",
+     "group": "Scapula",
+     "region": "Narrow region surrounding the socket.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.superior-border.left",
+     "other": "wsfive.anatomy.landmark.superior-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Superior border",
+     "group": "Scapula",
+     "region": "Upper margin above the supraspinous fossa.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-border.left",
+     "other": "wsfive.anatomy.landmark.medial-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Medial border",
+     "group": "Scapula",
+     "region": "Long edge nearest the spine of the trunk.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-border.left",
+     "other": "wsfive.anatomy.landmark.lateral-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Lateral border",
+     "group": "Scapula",
+     "region": "Edge from the glenoid toward the inferior angle.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.superior-angle.left",
+     "other": "wsfive.anatomy.landmark.superior-angle.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Superior angle",
+     "group": "Scapula",
+     "region": "Corner at the upper medial border.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.supraspinous-fossa.left",
+     "other": "wsfive.anatomy.landmark.supraspinous-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Supraspinous fossa",
+     "group": "Scapula",
+     "region": "Hollow above the spine.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.suprascapular-notch.left",
+     "other": "wsfive.anatomy.landmark.suprascapular-notch.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Suprascapular notch",
+     "group": "Scapula",
+     "region": "Indentation near the root of the coracoid.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromion.left",
+     "other": "wsfive.anatomy.landmark.acromion.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Acromion",
+     "group": "Scapula",
+     "region": "Lateral shelf above the humeral head.",
+     "source": "scapula",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 1829,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromial-end.left",
+     "other": "wsfive.anatomy.landmark.acromial-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Acromial end",
+     "group": "Clavicle",
+     "region": "Flattened lateral end beside the acromion.",
+     "source": "clavicle",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1129,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.clavicle-shaft.left",
+     "other": "wsfive.anatomy.landmark.clavicle-shaft.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Clavicular shaft",
+     "group": "Clavicle",
+     "region": "Curved middle part of the clavicle.",
+     "source": "clavicle",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 752,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.sternal-end.left",
+     "other": "wsfive.anatomy.landmark.sternal-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Sternal end",
+     "group": "Clavicle",
+     "region": "Thick medial end facing the manubrium.",
+     "source": "clavicle",
+     "scope": "shoulder",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 226,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.conoid-tubercle.left",
+     "other": "wsfive.anatomy.landmark.conoid-tubercle.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Conoid tubercle",
+     "group": "Clavicle",
+     "region": "Inferior prominence near the lateral end.",
+     "source": "clavicle",
+     "scope": "shoulder",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ },
+ "scapula": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.scapula.left",
+     "other": "wsfive.anatomy.bone.scapula.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+     "group": "Shoulder girdle",
+     "label": "Scapula",
+     "region": "Flat triangular bone behind the shoulder.",
+     "cropped": false,
+     "related": [],
+     "reference": "posterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.clavicle.left",
+     "other": "wsfive.anatomy.bone.clavicle.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+     "group": "Shoulder girdle",
+     "label": "Clavicle",
+     "region": "Curved strut between the sternum and acromion.",
+     "cropped": false,
+     "related": [],
+     "reference": "posterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.humerus.left",
+     "other": "wsfive.anatomy.bone.humerus.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+     "group": "Upper arm",
+     "label": "Humerus",
+     "region": "Long bone between the shoulder and elbow.",
+     "cropped": false,
+     "related": [],
+     "reference": "posterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "scapula",
+   "meshCount": 5,
+   "revision": "shoulder-girdle.1",
+   "views": [
+    "posterior",
+    "anterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     57.0614,
+     -102.845,
+     1183.95
+    ],
+    [
+     166.464,
+     5.0764,
+     1349.86
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "posterior",
+    "triangle": 20877,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "scapula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.scapula.left",
+    "parent": "wsfive.anatomy.bone.scapula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683/posterior",
+    "lps": [
+     96.5435653924942,
+     -22.77226683994134,
+     1284.7633361816406
+    ],
+    "normal": [
+     0.4317488552119578,
+     0.2706793873508202,
+     -0.8604217543080536
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "posterior",
+    "triangle": 724,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "scapula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.clavicle.left",
+    "parent": "wsfive.anatomy.bone.clavicle.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac/posterior",
+    "lps": [
+     47.55240082740784,
+     -131.4052015542984,
+     1323.442029953003
+    ],
+    "normal": [
+     -0.08898971936699303,
+     -0.8813579666530633,
+     -0.46399241854168427
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "posterior",
+    "triangle": 1854,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "scapula",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.humerus.left",
+    "parent": "wsfive.anatomy.bone.humerus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f/posterior",
+    "lps": [
+     176.00039839744568,
+     -59.76928099989891,
+     1311.3040208816528
+    ],
+    "normal": [
+     -0.012183729436973989,
+     -0.4919081273046829,
+     -0.870561859392316
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "scapula",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.glenohumeral.left",
+     "other": "wsfive.anatomy.joint.glenohumeral.right",
+     "label": "Glenohumeral joint",
+     "group": "Articulations",
+     "region": "Head of humerus and glenoid cavity",
+     "classification": "Ball and socket",
+     "participants": [
+      "wsfive.anatomy.bone.humerus.left",
+      "wsfive.anatomy.bone.scapula.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "scapula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.humerus.left",
+        "vertices": [
+         117,
+         1972,
+         114,
+         115,
+         118
+        ],
+        "topology": "9bca4dba1d04075f37a56ab02bdf4fa3c12543747a1b86ea777aa94b6205089f"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         3551,
+         3243,
+         3014,
+         3858,
+         3859
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.acromioclavicular.left",
+     "other": "wsfive.anatomy.joint.acromioclavicular.right",
+     "label": "Acromioclavicular joint",
+     "group": "Articulations",
+     "region": "Acromion and lateral clavicle",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.scapula.left",
+      "wsfive.anatomy.bone.clavicle.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "scapula",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         2204,
+         2203,
+         2197,
+         2014,
+         2153
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.clavicle.left",
+        "vertices": [
+         558,
+         557,
+         537,
+         538,
+         536
+        ],
+        "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "scapula",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.spine-of-scapula.left",
+     "other": "wsfive.anatomy.landmark.spine-of-scapula.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Spine of scapula",
+     "group": "Scapula",
+     "region": "Posterior ridge leading to the acromion.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 17467,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.inferior-angle.left",
+     "other": "wsfive.anatomy.landmark.inferior-angle.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Inferior angle",
+     "group": "Scapula",
+     "region": "Lowest corner of the blade.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 24755,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.infraspinous-fossa.left",
+     "other": "wsfive.anatomy.landmark.infraspinous-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Infraspinous fossa",
+     "group": "Scapula",
+     "region": "Broad hollow below the spine.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 20833,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.subscapular-fossa.left",
+     "other": "wsfive.anatomy.landmark.subscapular-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Subscapular fossa",
+     "group": "Scapula",
+     "region": "Broad anterior surface facing the ribs.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 19051,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.coracoid-process.left",
+     "other": "wsfive.anatomy.landmark.coracoid-process.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Coracoid process",
+     "group": "Scapula",
+     "region": "Hook projecting forward above the glenoid.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 14106,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.glenoid-cavity.left",
+     "other": "wsfive.anatomy.landmark.glenoid-cavity.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Glenoid cavity",
+     "group": "Scapula",
+     "region": "Shallow socket facing the humeral head.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.scapular-neck.left",
+     "other": "wsfive.anatomy.landmark.scapular-neck.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Scapular neck",
+     "group": "Scapula",
+     "region": "Narrow region surrounding the socket.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.superior-border.left",
+     "other": "wsfive.anatomy.landmark.superior-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Superior border",
+     "group": "Scapula",
+     "region": "Upper margin above the supraspinous fossa.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.medial-border.left",
+     "other": "wsfive.anatomy.landmark.medial-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Medial border",
+     "group": "Scapula",
+     "region": "Long edge nearest the spine of the trunk.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-border.left",
+     "other": "wsfive.anatomy.landmark.lateral-border.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Lateral border",
+     "group": "Scapula",
+     "region": "Edge from the glenoid toward the inferior angle.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.superior-angle.left",
+     "other": "wsfive.anatomy.landmark.superior-angle.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Superior angle",
+     "group": "Scapula",
+     "region": "Corner at the upper medial border.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.supraspinous-fossa.left",
+     "other": "wsfive.anatomy.landmark.supraspinous-fossa.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Supraspinous fossa",
+     "group": "Scapula",
+     "region": "Hollow above the spine.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.suprascapular-notch.left",
+     "other": "wsfive.anatomy.landmark.suprascapular-notch.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Suprascapular notch",
+     "group": "Scapula",
+     "region": "Indentation near the root of the coracoid.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromion.left",
+     "other": "wsfive.anatomy.landmark.acromion.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Acromion",
+     "group": "Scapula",
+     "region": "Lateral shelf above the humeral head.",
+     "source": "scapula",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 910,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromial-end.left",
+     "other": "wsfive.anatomy.landmark.acromial-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Acromial end",
+     "group": "Clavicle",
+     "region": "Flattened lateral end beside the acromion.",
+     "source": "clavicle",
+     "scope": "scapula",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1129,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    }
+   ]
+  }
+ },
+ "clavicle": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.clavicle.left",
+     "other": "wsfive.anatomy.bone.clavicle.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+     "group": "Shoulder girdle",
+     "label": "Clavicle",
+     "region": "Curved strut between the sternum and acromion.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.scapula.left",
+     "other": "wsfive.anatomy.bone.scapula.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+     "group": "Shoulder girdle",
+     "label": "Scapula",
+     "region": "Flat triangular bone behind the shoulder.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "clavicle",
+   "meshCount": 5,
+   "revision": "shoulder-girdle.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     8.37873,
+     -147.078,
+     1277.33
+    ],
+    [
+     143.942,
+     -54.3875,
+     1355.18
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 363,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "clavicle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.clavicle.left",
+    "parent": "wsfive.anatomy.bone.clavicle.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac/anterior",
+    "lps": [
+     21.165920421481133,
+     -145.57920396327972,
+     1324.6339797973633
+    ],
+    "normal": [
+     -0.12542748603117787,
+     0.31906927716933664,
+     0.9393948808219765
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 21431,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "clavicle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.scapula.left",
+    "parent": "wsfive.anatomy.bone.scapula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683/anterior",
+    "lps": [
+     95.95102071762085,
+     -24.482619389891624,
+     1283.6219787597659
+    ],
+    "normal": [
+     -0.4271405986745441,
+     -0.18197007836310233,
+     0.8856849324361786
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "clavicle",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.acromioclavicular.left",
+     "other": "wsfive.anatomy.joint.acromioclavicular.right",
+     "label": "Acromioclavicular joint",
+     "group": "Articulations",
+     "region": "Acromion and lateral clavicle",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.scapula.left",
+      "wsfive.anatomy.bone.clavicle.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "clavicle",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         2204,
+         2203,
+         2197,
+         2014,
+         2153
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.clavicle.left",
+        "vertices": [
+         558,
+         557,
+         537,
+         538,
+         536
+        ],
+        "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "clavicle",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.acromial-end.left",
+     "other": "wsfive.anatomy.landmark.acromial-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Acromial end",
+     "group": "Clavicle",
+     "region": "Flattened lateral end beside the acromion.",
+     "source": "clavicle",
+     "scope": "clavicle",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1129,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.clavicle-shaft.left",
+     "other": "wsfive.anatomy.landmark.clavicle-shaft.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Clavicular shaft",
+     "group": "Clavicle",
+     "region": "Curved middle part of the clavicle.",
+     "source": "clavicle",
+     "scope": "clavicle",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 752,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.sternal-end.left",
+     "other": "wsfive.anatomy.landmark.sternal-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Sternal end",
+     "group": "Clavicle",
+     "region": "Thick medial end facing the manubrium.",
+     "source": "clavicle",
+     "scope": "clavicle",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 226,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.conoid-tubercle.left",
+     "other": "wsfive.anatomy.landmark.conoid-tubercle.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Conoid tubercle",
+     "group": "Clavicle",
+     "region": "Inferior prominence near the lateral end.",
+     "source": "clavicle",
+     "scope": "clavicle",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ },
+ "ac-joints": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.clavicle.left",
+     "other": "wsfive.anatomy.bone.clavicle.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+     "group": "Shoulder girdle",
+     "label": "Clavicle",
+     "region": "Curved strut between the sternum and acromion.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.scapula.left",
+     "other": "wsfive.anatomy.bone.scapula.right",
+     "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+     "revision": "shoulder-girdle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+     "group": "Shoulder girdle",
+     "label": "Scapula",
+     "region": "Flat triangular bone behind the shoulder.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "ac-joints",
+   "meshCount": 5,
+   "revision": "shoulder-girdle.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     100.4855,
+     -106.8716,
+     1303.33
+    ],
+    [
+     184.4855,
+     -22.8716,
+     1387.33
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 878,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "ac-joints",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.clavicle.left",
+    "parent": "wsfive.anatomy.bone.clavicle.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac/anterior",
+    "lps": [
+     103.22752147912979,
+     -87.02014088630676,
+     1345.2080249786375
+    ],
+    "normal": [
+     0.5469855069719282,
+     0.5015094398853498,
+     0.6702948133982132
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 14493,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683",
+    "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+    "revision": "shoulder-girdle.1",
+    "region": "ac-joints",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.scapula.left",
+    "parent": "wsfive.anatomy.bone.scapula.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683/anterior",
+    "lps": [
+     122.55220264196396,
+     -50.497400760650635,
+     1301.8519878387451
+    ],
+    "normal": [
+     -0.8158909981001355,
+     -0.2969528141038743,
+     0.49612589673887675
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "ac-joints",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.acromioclavicular.left",
+     "other": "wsfive.anatomy.joint.acromioclavicular.right",
+     "label": "Acromioclavicular joint",
+     "group": "Articulations",
+     "region": "Acromion and lateral clavicle",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.scapula.left",
+      "wsfive.anatomy.bone.clavicle.left"
+     ],
+     "source": "shoulder-girdle",
+     "scope": "individual",
+     "membership": "ac-joints",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.scapula.left",
+        "vertices": [
+         2204,
+         2203,
+         2197,
+         2014,
+         2153
+        ],
+        "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.clavicle.left",
+        "vertices": [
+         558,
+         557,
+         537,
+         538,
+         536
+        ],
+        "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "ac-joints",
+   "sha": "54290934324755b9e1cc115799703fa08fc7f956ffb9b76eba62385077f7a0ac",
+   "revision": "shoulder-girdle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.acromion.left",
+     "other": "wsfive.anatomy.landmark.acromion.right",
+     "parent": "wsfive.anatomy.bone.scapula.left",
+     "label": "Acromion",
+     "group": "Scapula",
+     "region": "Lateral shelf above the humeral head.",
+     "source": "scapula",
+     "scope": "ac-joints",
+     "status": "technical-only",
+     "views": [
+      "posterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "posterior",
+      "triangle": 910,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "00f9c6677899d96fa6777a3d9331fdb244b6b489df665fb85b9876d095f55683"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.acromial-end.left",
+     "other": "wsfive.anatomy.landmark.acromial-end.right",
+     "parent": "wsfive.anatomy.bone.clavicle.left",
+     "label": "Acromial end",
+     "group": "Clavicle",
+     "region": "Flattened lateral end beside the acromion.",
+     "source": "clavicle",
+     "scope": "ac-joints",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1129,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "e6185ecaeed2e048fac3e19f44e22d8d96aa2318fbde52de2b1f7dd13c6ff8ac"
+     }
+    }
+   ]
+  }
+ }
+}

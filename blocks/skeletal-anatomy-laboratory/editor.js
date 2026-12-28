@@ -14,7 +14,18 @@
 				{ value: 'hand', label: __( 'Hand', 'system-rad' ) },
 				{ value: 'wrist', label: __( 'Wrist', 'system-rad' ) },
 				{ value: 'forearm', label: __( 'Forearm', 'system-rad' ) },
-				{ value: 'elbow', label: __( 'Elbow', 'system-rad' ) }
+				{ value: 'elbow', label: __( 'Elbow', 'system-rad' ) },
+				{ value: 'humerus', label: __( 'Humerus', 'system-rad' ) },
+				{ value: 'shoulder', label: __( 'Shoulder', 'system-rad' ) },
+				{ value: 'scapula', label: __( 'Scapula', 'system-rad' ) },
+				{ value: 'clavicle', label: __( 'Clavicle', 'system-rad' ) },
+				{ value: 'ac-joints', label: __( 'AC Joints', 'system-rad' ) },
+				{ value: 'toes', label: __( 'Toes', 'system-rad' ) },
+				{ value: 'foot', label: __( 'Foot', 'system-rad' ) },
+				{ value: 'calcaneus', label: __( 'Calcaneus', 'system-rad' ) },
+				{ value: 'ankle', label: __( 'Ankle', 'system-rad' ) },
+				{ value: 'tibia-fibula', label: __( 'Tibia and Fibula', 'system-rad' ) },
+				{ value: 'knee', label: __( 'Knee', 'system-rad' ) }
 			];
 			const selected = options.find( option => option.value === attributes.region ) || options[ 0 ];
 			return el(

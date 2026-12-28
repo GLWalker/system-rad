@@ -1,0 +1,16 @@
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+
+BodyParts3D 4.0 PART-OF, 99% polygon reduction. shoulder-girdle.1 uses glTF metres (x,z,-y)/1000, computed normals and derived static views. Partial bones have open cuts. Fixed anatomical context only.
+FJ3368 right humerus 
+FJ3384 right scapula 
+FJ3362 right clavicle 
+FJ3349 right radius Proximal
+FJ3391 right ulna Proximal
+FJ3262 left humerus 
+FJ3279 left scapula 
+FJ3237 left clavicle 
+FJ3277 left radius Proximal
+FJ3286 left ulna Proximal

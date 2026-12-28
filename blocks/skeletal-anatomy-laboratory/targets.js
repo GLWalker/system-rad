@@ -39,8 +39,8 @@ export function attach(a,b,m){
 export function resolve(a,data,meshes){
  const item=data.items.find(i=>i.id===a.target),mesh=meshes.find(i=>i.id===a.parent)
  const arm=item?.revision==='arm.1'
- check(item&&mesh&&(arm?a.view==='anterior':['palmar','dorsal'].includes(a.view)))
- const b={...item,kind:'bone',target:item.id,parent:item.id,side:data.side,frame:'frame.gltf',pose:'retained.1',view:a.view,rule:'opaque-interior.1',evidence:(arm?'arm-depth.1/':'m4-depth.1/')+item.topology+'/'+a.view,review:'technical-only'}
+ check(item&&mesh&&(!data.revision||a.region===data.region)&&(data.views?data.views.includes(a.view):arm?a.view==='anterior':['palmar','dorsal'].includes(a.view)))
+ const b={...item,kind:'bone',target:item.id,parent:item.id,side:data.side,frame:'frame.gltf',pose:'retained.1',view:a.view,rule:'opaque-interior.1',evidence:(data.views?'regional-depth.1/':arm?'arm-depth.1/':'m4-depth.1/')+item.topology+'/'+a.view,review:'technical-only'}
  return {a,item,mesh,p:attach(a,b,mesh)}
 }
 // A matching part ID alone does not exclude occlusion by a nearer face of the same part.
@@ -71,14 +71,14 @@ export function project(t,{matrix,cam,canvas,gpu,side,view,solo,enabled}){
 // These centroids locate an instructional region between two independently bound
 // bone ends. They never qualify a joint surface, landmark or physical space.
 export function jointTargets(registry,data,meshes){
- check(registry.version===1&&registry.side===data.side&&registry.revision===(['elbow','forearm'].includes(data.region)?'arm.1':'trial.1'))
+ check((!data.revision||registry.region===data.region)&&registry.version===1&&registry.side===data.side&&registry.revision===(data.revision||(['elbow','forearm'].includes(data.region)?'arm.1':'trial.1')))
  const targets=[]
  for(const item of registry.items){
   if(item.status!=='technical-only')continue
   const a=item.attachment
   check(item.scope==='individual'&&item.participants.length===2&&new Set(item.participants).size===2)
   check(a.rule==='opposed-ends.1'&&a.frame==='frame.gltf'&&a.pose==='retained.1'&&a.anchors.length===2)
-  check(item.views.length&&item.views.every(v=>registry.revision==='arm.1'?v==='anterior':v==='dorsal'||v==='palmar'))
+  check(item.views.length&&item.views.every(v=>data.views?data.views.includes(v):registry.revision==='arm.1'?v==='anterior':v==='dorsal'||v==='palmar'))
   const ends=a.anchors.map(({parent,vertices,topology},i)=>{
    const bone=data.items.find(b=>b.id===parent),mesh=meshes.find(m=>m.id===parent)
    check(parent===item.participants[i]&&mesh&&bone&&bone.topology===topology)
@@ -104,7 +104,7 @@ function footprint(t,s){
  if(![u,v,z].every(n=>Math.abs(n)<1))return null
  const {width,height}=s.canvas.getBoundingClientRect(),x=(1+u)*width/2,y=(1-v)*height/2
  const scale=Math.hypot(...s.matrix[1].slice(0,3))*height/2
- const r=Math.min(15,scale*(s.view==='anterior'?.006:.005))
+ const r=Math.min(15,scale*(t.item.small?.003:s.view==='anterior'?.006:.005))
  if(r<4||Math.min(x,y,width-x,height-y)<Math.max(12,r))return null
  return {x,y,r,t}
 }
@@ -131,13 +131,13 @@ export function jointPick(x,y,s){
 
 // Teaching samples on the retained surface. The anchor is independent of any contour.
 export function landmarkTargets(registry,data,meshes){
- check(registry.version===1&&registry.side===data.side&&registry.revision===(['elbow','forearm'].includes(data.region)?'arm.1':'trial.1'))
+ check((!data.revision||registry.region===data.region)&&registry.version===1&&registry.side===data.side&&registry.revision===(data.revision||(['elbow','forearm'].includes(data.region)?'arm.1':'trial.1')))
  const targets=[]
  for(const item of registry.items){
   if(item.status==='held'){check(!item.attachment&&!item.views.length);continue}
   const a=item.attachment,b=data.items.find(i=>i.id===item.parent),mesh=meshes.find(m=>m.id===item.parent)
   check(b&&mesh&&item.id!==b.id&&b.sha===registry.sha&&b.revision===registry.revision&&a.topology===b.topology)
-  check(a.frame==='frame.gltf'&&a.pose==='retained.1'&&(registry.revision==='arm.1'?['anterior','posterior']:['dorsal','palmar','ulnar']).includes(a.view))
+  check(a.frame==='frame.gltf'&&a.pose==='retained.1'&&(data.views||(registry.revision==='arm.1'?['anterior','posterior']:['dorsal','palmar','ulnar'])).includes(a.view))
   check(a.view!=='ulnar'||item.status==='explore')
   check(item.status==='technical-only'?item.views.length===1&&item.views[0]===a.view:item.status==='explore'&&!item.views.length)
   const {v,normal}=triangle(mesh,a.triangle),w=a.weights

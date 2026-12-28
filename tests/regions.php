@@ -33,7 +33,7 @@ foreach ( Regional::LABELS as $region => $label ) {
 		demand( array_column( $practice, 'target' ) !== [] && ! array_diff( array_column( $practice, 'target' ), $ids ) );
 		$hash = hash( 'sha256', $provider->geometry( $side ) );
 		$arm = Regional::arm( $region );
-		$views = $arm ? [ 'anterior', 'posterior', 'lateral', 'medial' ] : [ 'dorsal', 'palmar', 'radial', 'ulnar' ];
+		$views = Regional::views( $region );
 		foreach ( $views as $view ) {
 			demand( Regional::accepts( $region, "still/$side/$view" ) );
 			demand( str_starts_with( $provider->plate( $side, $view ), "\x89PNG" ) );

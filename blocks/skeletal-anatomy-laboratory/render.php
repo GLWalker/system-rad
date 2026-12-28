@@ -19,7 +19,7 @@ if ( ! is_string( $region ) || ! isset( Regional::LABELS[ $region ] ) ) {
 	return;
 }
 $label = Regional::LABELS[ $region ];
-$initial = Regional::arm( $region ) ? 'anterior' : 'dorsal';
+$initial = Regional::views( $region )[0];
 ?>
 <section <?php echo get_block_wrapper_attributes( [ 'class' => 'sr-hand-wrist' ] ); ?>>
 	<div class="references">
@@ -34,5 +34,5 @@ $initial = Regional::arm( $region ) ? 'anterior' : 'dorsal';
 		</form>
 		<small><?php esc_html_e( 'Provisional model · Fixed pose · No clinical interpretation', 'system-rad' ); ?></small>
 	</div>
-	<div data-host data-region="<?php echo esc_attr( $region ); ?>"></div>
+	<div data-host <?php if ( isset( Regional::FAMILIES[ $region ] ) ) : ?>data-family<?php endif; ?> data-label="<?php echo esc_attr( $label ); ?>" data-region="<?php echo esc_attr( $region ); ?>"></div>
 </section>

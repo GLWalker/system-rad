@@ -1,4 +1,4 @@
-import {resolve,project,jointPosition,jointPick,landmarkPosition,landmarkPick} from './targets.js?ver=0.5.0'
+import {resolve,project,jointPosition,jointPick,landmarkPosition,landmarkPick} from './targets.js?ver=0.8.1'
 const cap=s=>s[0].toUpperCase()+s.slice(1)
 export function practice(root,state,reset,reveal,announce,records,redraw){
  const $=s=>root.querySelector(s),canvas=$('canvas'),panel=$('.practice'),pin=$('.pin'),hint=$('.prompt')
@@ -18,8 +18,8 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   $('[data-jump]').hidden=active
   $('[data-explore-mode]').setAttribute('aria-pressed',String(!active))
   $('[data-practice]').setAttribute('aria-pressed',String(active))
-  canvas.setAttribute('aria-label',active?state().label+'. Use arrow keys to aim in Locate, Space to choose, plus or minus to zoom. Escape exits Identify.':original)
-  $('.guide').textContent=active?'Drag to pan · Pinch or scroll to zoom · Changing view ends this item':state().landmarks?'Tap a feature · Zoom for detail · Use the directory for hidden landmarks':state().joints?'Tap a joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
+  canvas.setAttribute('aria-label',active?state().label+'. Use arrow keys to aim in Locate, Space to choose, use the Zoom slider. Escape exits Identify.':original)
+  $('.guide').textContent=active?'Drag to pan · Use the Zoom slider · Changing view ends this item':state().landmarks?'Tap a feature · Zoom for detail · Use the directory for hidden landmarks':state().joints?'Tap a joint · Cyan shows participants · Ring shows approximate region':$('.guide').dataset.explore
  }
  $('.guide').dataset.explore=$('.guide').textContent
  function leave(){
@@ -91,6 +91,9 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
    }
    }
    if(!pool.length)throw Error()
+   const single=!!state().data.revision&&pool.length===1
+   $('[data-form="name"]').disabled=single
+   if(single)form='locate'
    // Mix the next run without making the view or option order signal the answer.
    for(let i=pool.length-1;i>0;i--){
     const j=Math.floor(Math.random()*(i+1))
@@ -171,7 +174,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   if('exploreMode' in k){if(active)exit();return true}
   if('practice' in k){if(!active)enter();return true}
   if(!active)return false
-  if('reading' in k){exit();$('input').focus();announce('Explore the directory and inspector as a text alternative. No responses are recorded.');return true}
+  if('reading' in k){exit();$('input[type=search]').focus();announce('Explore the directory and inspector as a text alternative. No responses are recorded.');return true}
   if('reset' in k||k.view){exit();return 'reset' in k}
   if(!q)return true
   if(k.form){
@@ -184,7 +187,7 @@ export function practice(root,state,reset,reveal,announce,records,redraw){
   if('option' in k&&form==='name'&&!shown&&available&&b.isConnected){
    respond(options[Number(k.option)].id);return true
   }
-  return !('step' in k||'zoom' in k||'fit' in k)
+  return !('step' in k||'fit' in k)
  }
  function key(e){
   if(!active)return false

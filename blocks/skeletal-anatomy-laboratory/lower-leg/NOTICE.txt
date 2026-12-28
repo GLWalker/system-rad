@@ -1,0 +1,16 @@
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+
+BodyParts3D 4.0 PART-OF, 99% polygon reduction. lower-leg.1 uses glTF metres (x,z,-y)/1000, computed normals and derived static views. Partial bones have open cuts. Fixed anatomical context only.
+FJ3387 right tibia 
+FJ3366 right fibula 
+FJ3381 right patella 
+FJ3365 right femur Distal
+FJ3385 right talus 
+FJ3282 left tibia 
+FJ3260 left fibula 
+FJ3275 left patella 
+FJ3259 left femur Distal
+FJ3280 left talus 

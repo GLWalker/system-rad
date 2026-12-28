@@ -1,0 +1,5966 @@
+{
+ "toes": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-i.left",
+     "other": "wsfive.anatomy.bone.metatarsal-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 9,
+     "mesh": 9,
+     "primitive": 0,
+     "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04",
+     "group": "Metatarsals",
+     "label": "Metatarsal I",
+     "region": "Long forefoot bone leading to digit I.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 10,
+     "mesh": 10,
+     "primitive": 0,
+     "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427",
+     "group": "Phalanges",
+     "label": "Hallux proximal phalanx",
+     "region": "Hallux \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 11,
+     "mesh": 11,
+     "primitive": 0,
+     "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045",
+     "group": "Phalanges",
+     "label": "Hallux distal phalanx",
+     "region": "Hallux \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "other": "wsfive.anatomy.bone.metatarsal-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 12,
+     "mesh": 12,
+     "primitive": 0,
+     "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504",
+     "group": "Metatarsals",
+     "label": "Metatarsal II",
+     "region": "Long forefoot bone leading to digit II.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 13,
+     "mesh": 13,
+     "primitive": 0,
+     "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451",
+     "group": "Phalanges",
+     "label": "Toe II proximal phalanx",
+     "region": "Toe II \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 14,
+     "mesh": 14,
+     "primitive": 0,
+     "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936",
+     "group": "Phalanges",
+     "label": "Toe II middle phalanx",
+     "region": "Toe II \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 15,
+     "mesh": 15,
+     "primitive": 0,
+     "topology": "f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28",
+     "group": "Phalanges",
+     "label": "Toe II distal phalanx",
+     "region": "Toe II \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "other": "wsfive.anatomy.bone.metatarsal-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 16,
+     "mesh": 16,
+     "primitive": 0,
+     "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23",
+     "group": "Metatarsals",
+     "label": "Metatarsal III",
+     "region": "Long forefoot bone leading to digit III.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 17,
+     "mesh": 17,
+     "primitive": 0,
+     "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538",
+     "group": "Phalanges",
+     "label": "Toe III proximal phalanx",
+     "region": "Toe III \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 18,
+     "mesh": 18,
+     "primitive": 0,
+     "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da",
+     "group": "Phalanges",
+     "label": "Toe III middle phalanx",
+     "region": "Toe III \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 19,
+     "mesh": 19,
+     "primitive": 0,
+     "topology": "3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347",
+     "group": "Phalanges",
+     "label": "Toe III distal phalanx",
+     "region": "Toe III \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "other": "wsfive.anatomy.bone.metatarsal-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 20,
+     "mesh": 20,
+     "primitive": 0,
+     "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6",
+     "group": "Metatarsals",
+     "label": "Metatarsal IV",
+     "region": "Long forefoot bone leading to digit IV.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 21,
+     "mesh": 21,
+     "primitive": 0,
+     "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3",
+     "group": "Phalanges",
+     "label": "Toe IV proximal phalanx",
+     "region": "Toe IV \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 22,
+     "mesh": 22,
+     "primitive": 0,
+     "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb",
+     "group": "Phalanges",
+     "label": "Toe IV middle phalanx",
+     "region": "Toe IV \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 23,
+     "mesh": 23,
+     "primitive": 0,
+     "topology": "31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9",
+     "group": "Phalanges",
+     "label": "Toe IV distal phalanx",
+     "region": "Toe IV \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-v.left",
+     "other": "wsfive.anatomy.bone.metatarsal-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 24,
+     "mesh": 24,
+     "primitive": 0,
+     "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2",
+     "group": "Metatarsals",
+     "label": "Metatarsal V",
+     "region": "Long forefoot bone leading to digit V.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 25,
+     "mesh": 25,
+     "primitive": 0,
+     "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966",
+     "group": "Phalanges",
+     "label": "Toe V proximal phalanx",
+     "region": "Toe V \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 26,
+     "mesh": 26,
+     "primitive": 0,
+     "topology": "5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8",
+     "group": "Phalanges",
+     "label": "Toe V middle phalanx",
+     "region": "Toe V \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 27,
+     "mesh": 27,
+     "primitive": 0,
+     "topology": "1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287",
+     "group": "Phalanges",
+     "label": "Toe V distal phalanx",
+     "region": "Toe V \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "toes",
+   "meshCount": 28,
+   "revision": "foot-ankle.1",
+   "views": [
+    "dorsal",
+    "plantar",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     74.837,
+     -235.919,
+     -70.4799
+    ],
+    [
+     169.358,
+     -89.2924,
+     -18.3069
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 1068,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-i.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+    "side": "left",
+    "node": 9,
+    "mesh": 9,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04/dorsal",
+    "lps": [
+     92.69755929708481,
+     -180.06420135498047,
+     -46.74830064177513
+    ],
+    "normal": [
+     0.1062706926433559,
+     0.8612640183638186,
+     0.4969213524863964
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 294,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+    "side": "left",
+    "node": 10,
+    "mesh": 10,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427/dorsal",
+    "lps": [
+     100.51206052303314,
+     -197.26900458335876,
+     -52.96878069639206
+    ],
+    "normal": [
+     0.282118140945095,
+     0.8749676149269995,
+     0.39349844647551224
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 191,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+    "side": "left",
+    "node": 11,
+    "mesh": 11,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045/dorsal",
+    "lps": [
+     112.52760142087936,
+     -221.00499868392944,
+     -60.1882204413414
+    ],
+    "normal": [
+     0.05991660801441831,
+     0.9225195675900072,
+     0.38127109449523255
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 334,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-ii.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+    "side": "left",
+    "node": 12,
+    "mesh": 12,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504/dorsal",
+    "lps": [
+     99.61564242839813,
+     -131.20660185813904,
+     -19.78334076702595
+    ],
+    "normal": [
+     0.4172509661910034,
+     0.894258620259507,
+     0.16187387468099096
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 67,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+    "side": "left",
+    "node": 13,
+    "mesh": 13,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451/dorsal",
+    "lps": [
+     119.03000175952911,
+     -190.4162049293518,
+     -54.82187941670418
+    ],
+    "normal": [
+     -0.18220951551315506,
+     0.9399678994189677,
+     0.2885481597902757
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 191,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+    "side": "left",
+    "node": 14,
+    "mesh": 14,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936/dorsal",
+    "lps": [
+     132.0177972316742,
+     -211.14439964294434,
+     -60.021279752254486
+    ],
+    "normal": [
+     0.3875636114683998,
+     0.9218346413175307,
+     0.0039167757851268975
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 236,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+    "side": "left",
+    "node": 15,
+    "mesh": 15,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28/dorsal",
+    "lps": [
+     139.5632028579712,
+     -230.31559586524963,
+     -65.44002145528793
+    ],
+    "normal": [
+     0.15327536650026252,
+     0.9804923224491486,
+     -0.12305067103630522
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 675,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-iii.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+    "side": "left",
+    "node": 16,
+    "mesh": 16,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23/dorsal",
+    "lps": [
+     126.33779942989348,
+     -172.42840230464935,
+     -50.65482035279274
+    ],
+    "normal": [
+     -0.04346869196479337,
+     0.9867476756393972,
+     0.1563313706174052
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 237,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+    "side": "left",
+    "node": 17,
+    "mesh": 17,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538/dorsal",
+    "lps": [
+     132.3306659857432,
+     -182.99233416716257,
+     -56.74303323030471
+    ],
+    "normal": [
+     0.24860550121555003,
+     0.9606846137530998,
+     0.12361382472613165
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 163,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+    "side": "left",
+    "node": 18,
+    "mesh": 18,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da/dorsal",
+    "lps": [
+     144.35619711875916,
+     -203.97500395774838,
+     -61.51463910937309
+    ],
+    "normal": [
+     0.26629954702848135,
+     0.9330769376317408,
+     0.24176844234142306
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 96,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+    "side": "left",
+    "node": 19,
+    "mesh": 19,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347/dorsal",
+    "lps": [
+     150.2161979675293,
+     -216.97020232677457,
+     -65.4038205742836
+    ],
+    "normal": [
+     0.24968136966813353,
+     0.9341366611396227,
+     0.25504492144632573
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 711,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-iv.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+    "side": "left",
+    "node": 20,
+    "mesh": 20,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6/dorsal",
+    "lps": [
+     136.29439771175387,
+     -161.8890017271042,
+     -54.175300151109695
+    ],
+    "normal": [
+     -0.2925657672081411,
+     0.8444236842329121,
+     0.4487247634847299
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 244,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+    "side": "left",
+    "node": 21,
+    "mesh": 21,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3/dorsal",
+    "lps": [
+     142.86799728870392,
+     -171.34639620780942,
+     -57.86580070853233
+    ],
+    "normal": [
+     0.14778448328930102,
+     0.9310355186815307,
+     0.3336654154273821
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 202,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+    "side": "left",
+    "node": 22,
+    "mesh": 22,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb/dorsal",
+    "lps": [
+     157.57833421230313,
+     -194.1753327846527,
+     -63.992800811926514
+    ],
+    "normal": [
+     0.17466194161442888,
+     0.9355240403744296,
+     -0.30706347231961756
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 88,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+    "side": "left",
+    "node": 23,
+    "mesh": 23,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9/dorsal",
+    "lps": [
+     160.03519594669342,
+     -200.05940198898318,
+     -64.82612043619156
+    ],
+    "normal": [
+     0.5048870207480896,
+     0.7442260627978612,
+     0.4372832763009721
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 789,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-v.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+    "side": "left",
+    "node": 24,
+    "mesh": 24,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2/dorsal",
+    "lps": [
+     143.98579597473145,
+     -147.42259979248047,
+     -55.853960663080215
+    ],
+    "normal": [
+     -0.08234068364131154,
+     0.9771397576160105,
+     0.1960048619386923
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 77,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+    "side": "left",
+    "node": 25,
+    "mesh": 25,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966/dorsal",
+    "lps": [
+     151.10899806022644,
+     -156.8231999874115,
+     -60.37374064326286
+    ],
+    "normal": [
+     0.08115246693394733,
+     0.9745078904056916,
+     0.20916177625843332
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 72,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+    "side": "left",
+    "node": 26,
+    "mesh": 26,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8/dorsal",
+    "lps": [
+     161.85919642448425,
+     -175.54959654808044,
+     -64.03370201587677
+    ],
+    "normal": [
+     -0.1314768669350733,
+     0.9198311278776466,
+     0.3696275553151761
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 42,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "toes",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+    "side": "left",
+    "node": 27,
+    "mesh": 27,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287/dorsal",
+    "lps": [
+     165.36620259284973,
+     -179.88060414791107,
+     -65.70795774459839
+    ],
+    "normal": [
+     0.260968570586515,
+     0.9282793677813898,
+     0.26493927703799297
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "toes",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.mtp-i.left",
+     "other": "wsfive.anatomy.joint.mtp-i.right",
+     "label": "Metatarsophalangeal I",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-i.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+        "vertices": [
+         498,
+         499,
+         500,
+         497,
+         496
+        ],
+        "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+        "vertices": [
+         61,
+         62,
+         63,
+         272,
+         45
+        ],
+        "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.hallux-ip.left",
+     "other": "wsfive.anatomy.joint.hallux-ip.right",
+     "label": "Hallux interphalangeal",
+     "group": "Articulations",
+     "region": "The great toe has only two phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-i.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+        "vertices": [
+         239,
+         241,
+         311,
+         238,
+         309
+        ],
+        "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+        "vertices": [
+         49,
+         209,
+         50,
+         56,
+         212
+        ],
+        "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-ii.left",
+     "other": "wsfive.anatomy.joint.mtp-ii.right",
+     "label": "Metatarsophalangeal II",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-ii.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+        "vertices": [
+         340,
+         337,
+         335,
+         341,
+         338
+        ],
+        "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+        "vertices": [
+         22,
+         12,
+         195,
+         23,
+         10
+        ],
+        "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-ii.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-ii.right",
+     "label": "Toe II proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+        "vertices": [
+         157,
+         156,
+         154,
+         155,
+         158
+        ],
+        "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+        "vertices": [
+         29,
+         28,
+         34,
+         168,
+         31
+        ],
+        "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-ii.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-ii.right",
+     "label": "Toe II distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "plantar"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+        "vertices": [
+         141,
+         192,
+         157,
+         156,
+         154
+        ],
+        "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+        "vertices": [
+         136,
+         31,
+         43,
+         29,
+         135
+        ],
+        "topology": "f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-iii.left",
+     "other": "wsfive.anatomy.joint.mtp-iii.right",
+     "label": "Metatarsophalangeal III",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-iii.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+        "vertices": [
+         357,
+         356,
+         364,
+         372,
+         350
+        ],
+        "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+        "vertices": [
+         100,
+         102,
+         103,
+         105,
+         99
+        ],
+        "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-iii.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-iii.right",
+     "label": "Toe III proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+        "vertices": [
+         195,
+         191,
+         192,
+         190,
+         194
+        ],
+        "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+        "vertices": [
+         57,
+         170,
+         59,
+         167,
+         48
+        ],
+        "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-iii.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-iii.right",
+     "label": "Toe III distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "plantar"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+        "vertices": [
+         129,
+         130,
+         131,
+         134,
+         110
+        ],
+        "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+        "vertices": [
+         27,
+         174,
+         29,
+         3,
+         28
+        ],
+        "topology": "3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-iv.left",
+     "other": "wsfive.anatomy.joint.mtp-iv.right",
+     "label": "Metatarsophalangeal IV",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-iv.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+        "vertices": [
+         370,
+         436,
+         368,
+         369,
+         371
+        ],
+        "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+        "vertices": [
+         76,
+         75,
+         77,
+         227,
+         78
+        ],
+        "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-iv.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-iv.right",
+     "label": "Toe IV proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+        "vertices": [
+         219,
+         254,
+         220,
+         201,
+         191
+        ],
+        "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+        "vertices": [
+         31,
+         152,
+         46,
+         47,
+         159
+        ],
+        "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-iv.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-iv.right",
+     "label": "Toe IV distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "plantar"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+        "vertices": [
+         121,
+         122,
+         92,
+         123,
+         91
+        ],
+        "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+        "vertices": [
+         11,
+         25,
+         125,
+         126,
+         12
+        ],
+        "topology": "31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-v.left",
+     "other": "wsfive.anatomy.joint.mtp-v.right",
+     "label": "Metatarsophalangeal V",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-v.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+        "vertices": [
+         414,
+         415,
+         413,
+         416,
+         408
+        ],
+        "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+        "vertices": [
+         26,
+         25,
+         27,
+         28,
+         29
+        ],
+        "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-v.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-v.right",
+     "label": "Toe V proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-v.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-v.right",
+     "label": "Toe V distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "toes",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "toes",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I base",
+     "group": "Metatarsal I",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 203,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I shaft",
+     "group": "Metatarsal I",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 994,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I head",
+     "group": "Metatarsal I",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 1021,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-base.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-base.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx base",
+     "group": "Hallux proximal phalanx",
+     "region": "Broad proximal end facing the first metatarsal.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 251,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-shaft.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-shaft.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx shaft",
+     "group": "Hallux proximal phalanx",
+     "region": "Central part of the first hallux segment.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 346,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-head.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-head.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx head",
+     "group": "Hallux proximal phalanx",
+     "region": "Distal end at the hallux IP joint.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 377,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II base",
+     "group": "Metatarsal II",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-ii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 89,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II shaft",
+     "group": "Metatarsal II",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-ii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 567,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II head",
+     "group": "Metatarsal II",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-ii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 731,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III base",
+     "group": "Metatarsal III",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-iii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 220,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III shaft",
+     "group": "Metatarsal III",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-iii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 518,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III head",
+     "group": "Metatarsal III",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-iii",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 660,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV base",
+     "group": "Metatarsal IV",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-iv",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 250,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV shaft",
+     "group": "Metatarsal IV",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-iv",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 679,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV head",
+     "group": "Metatarsal IV",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-iv",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 736,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V base",
+     "group": "Metatarsal V",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-v",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 108,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V shaft",
+     "group": "Metatarsal V",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-v",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 468,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V head",
+     "group": "Metatarsal V",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-v",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 707,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fifth-metatarsal-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.fifth-metatarsal-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Fifth metatarsal tuberosity",
+     "group": "Metatarsal V",
+     "region": "Lateral prominence of the fifth base.",
+     "source": "metatarsal-v",
+     "scope": "toes",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 101,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    }
+   ]
+  }
+ },
+ "foot": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.talus.left",
+     "other": "wsfive.anatomy.bone.talus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+     "group": "Tarsals",
+     "label": "Talus",
+     "region": "Hindfoot bone between the tibia and heel.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.calcaneus.left",
+     "other": "wsfive.anatomy.bone.calcaneus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+     "group": "Tarsals",
+     "label": "Calcaneus",
+     "region": "Heel bone below the talus.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.navicular.left",
+     "other": "wsfive.anatomy.bone.navicular.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 2,
+     "mesh": 2,
+     "primitive": 0,
+     "topology": "b4e467724473047ca286dcc07270ed7637bd5143af22b7895ea16892dc8e8aa9",
+     "group": "Tarsals",
+     "label": "Navicular",
+     "region": "Medial tarsal between the talar head and cuneiforms.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.cuboid.left",
+     "other": "wsfive.anatomy.bone.cuboid.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 3,
+     "mesh": 3,
+     "primitive": 0,
+     "topology": "576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6",
+     "group": "Tarsals",
+     "label": "Cuboid",
+     "region": "Lateral tarsal between the heel and outer metatarsals.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.medial-cuneiform.left",
+     "other": "wsfive.anatomy.bone.medial-cuneiform.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 4,
+     "mesh": 4,
+     "primitive": 0,
+     "topology": "2778e662f8e0a5ff5929b1fc8c48164c1305f8f744c27e0df67b5690eda208e5",
+     "group": "Tarsals",
+     "label": "Medial-Cuneiform",
+     "region": "Tarsal at the base of metatarsal I.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.intermediate-cuneiform.left",
+     "other": "wsfive.anatomy.bone.intermediate-cuneiform.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 5,
+     "mesh": 5,
+     "primitive": 0,
+     "topology": "b7c346b75756c8b12182b56961f626ebcb6a5040afa73deed79a606ef412fed8",
+     "group": "Tarsals",
+     "label": "Intermediate-Cuneiform",
+     "region": "Small central wedge behind metatarsal II.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.lateral-cuneiform.left",
+     "other": "wsfive.anatomy.bone.lateral-cuneiform.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 6,
+     "mesh": 6,
+     "primitive": 0,
+     "topology": "d40bba8e8dd31a42a39c8f8ccbfdb5acef393b3fa53012d1721ccd0e356dea3d",
+     "group": "Tarsals",
+     "label": "Lateral-Cuneiform",
+     "region": "Wedge behind metatarsal III.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-i.left",
+     "other": "wsfive.anatomy.bone.metatarsal-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 9,
+     "mesh": 9,
+     "primitive": 0,
+     "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04",
+     "group": "Metatarsals",
+     "label": "Metatarsal I",
+     "region": "Long forefoot bone leading to digit I.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 10,
+     "mesh": 10,
+     "primitive": 0,
+     "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427",
+     "group": "Phalanges",
+     "label": "Hallux proximal phalanx",
+     "region": "Hallux \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-i.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 11,
+     "mesh": 11,
+     "primitive": 0,
+     "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045",
+     "group": "Phalanges",
+     "label": "Hallux distal phalanx",
+     "region": "Hallux \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "other": "wsfive.anatomy.bone.metatarsal-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 12,
+     "mesh": 12,
+     "primitive": 0,
+     "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504",
+     "group": "Metatarsals",
+     "label": "Metatarsal II",
+     "region": "Long forefoot bone leading to digit II.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 13,
+     "mesh": 13,
+     "primitive": 0,
+     "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451",
+     "group": "Phalanges",
+     "label": "Toe II proximal phalanx",
+     "region": "Toe II \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 14,
+     "mesh": 14,
+     "primitive": 0,
+     "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936",
+     "group": "Phalanges",
+     "label": "Toe II middle phalanx",
+     "region": "Toe II \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 15,
+     "mesh": 15,
+     "primitive": 0,
+     "topology": "f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28",
+     "group": "Phalanges",
+     "label": "Toe II distal phalanx",
+     "region": "Toe II \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "other": "wsfive.anatomy.bone.metatarsal-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 16,
+     "mesh": 16,
+     "primitive": 0,
+     "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23",
+     "group": "Metatarsals",
+     "label": "Metatarsal III",
+     "region": "Long forefoot bone leading to digit III.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 17,
+     "mesh": 17,
+     "primitive": 0,
+     "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538",
+     "group": "Phalanges",
+     "label": "Toe III proximal phalanx",
+     "region": "Toe III \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 18,
+     "mesh": 18,
+     "primitive": 0,
+     "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da",
+     "group": "Phalanges",
+     "label": "Toe III middle phalanx",
+     "region": "Toe III \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 19,
+     "mesh": 19,
+     "primitive": 0,
+     "topology": "3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347",
+     "group": "Phalanges",
+     "label": "Toe III distal phalanx",
+     "region": "Toe III \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "other": "wsfive.anatomy.bone.metatarsal-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 20,
+     "mesh": 20,
+     "primitive": 0,
+     "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6",
+     "group": "Metatarsals",
+     "label": "Metatarsal IV",
+     "region": "Long forefoot bone leading to digit IV.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 21,
+     "mesh": 21,
+     "primitive": 0,
+     "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3",
+     "group": "Phalanges",
+     "label": "Toe IV proximal phalanx",
+     "region": "Toe IV \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 22,
+     "mesh": 22,
+     "primitive": 0,
+     "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb",
+     "group": "Phalanges",
+     "label": "Toe IV middle phalanx",
+     "region": "Toe IV \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 23,
+     "mesh": 23,
+     "primitive": 0,
+     "topology": "31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9",
+     "group": "Phalanges",
+     "label": "Toe IV distal phalanx",
+     "region": "Toe IV \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.metatarsal-v.left",
+     "other": "wsfive.anatomy.bone.metatarsal-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 24,
+     "mesh": 24,
+     "primitive": 0,
+     "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2",
+     "group": "Metatarsals",
+     "label": "Metatarsal V",
+     "region": "Long forefoot bone leading to digit V.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 25,
+     "mesh": 25,
+     "primitive": 0,
+     "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966",
+     "group": "Phalanges",
+     "label": "Toe V proximal phalanx",
+     "region": "Toe V \u00b7 First segment after the metatarsal.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-middle-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 26,
+     "mesh": 26,
+     "primitive": 0,
+     "topology": "5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8",
+     "group": "Phalanges",
+     "label": "Toe V middle phalanx",
+     "region": "Toe V \u00b7 Between the proximal and terminal segments.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    },
+    {
+     "id": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+     "other": "wsfive.anatomy.bone.pedal-distal-phalanx-v.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 27,
+     "mesh": 27,
+     "primitive": 0,
+     "topology": "1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287",
+     "group": "Phalanges",
+     "label": "Toe V distal phalanx",
+     "region": "Toe V \u00b7 Terminal bone of this digit.",
+     "cropped": false,
+     "related": [],
+     "reference": "dorsal"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "foot",
+   "meshCount": 28,
+   "revision": "foot-ankle.1",
+   "views": [
+    "dorsal",
+    "plantar",
+    "lateral",
+    "medial"
+   ],
+   "focus": [
+    [
+     45.01,
+     -235.919,
+     -70.4799
+    ],
+    [
+     169.358,
+     -24.2068,
+     3.09811
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 806,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.talus.left",
+    "parent": "wsfive.anatomy.bone.talus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0/dorsal",
+    "lps": [
+     71.16360068321228,
+     -73.19355905056,
+     1.896447455510497
+    ],
+    "normal": [
+     0.012241730233642781,
+     0.9885250474855279,
+     0.15056018907606908
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 1245,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.calcaneus.left",
+    "parent": "wsfive.anatomy.bone.calcaneus.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3/dorsal",
+    "lps": [
+     94.63692158460617,
+     -80.39665818214417,
+     -24.317359924316406
+    ],
+    "normal": [
+     -0.07059970965752843,
+     0.8916247505090392,
+     -0.44723705713633144
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 574,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "b4e467724473047ca286dcc07270ed7637bd5143af22b7895ea16892dc8e8aa9",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.navicular.left",
+    "parent": "wsfive.anatomy.bone.navicular.left",
+    "side": "left",
+    "node": 2,
+    "mesh": 2,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/b4e467724473047ca286dcc07270ed7637bd5143af22b7895ea16892dc8e8aa9/dorsal",
+    "lps": [
+     74.2828980088234,
+     -112.93199807405472,
+     -11.260630004107952
+    ],
+    "normal": [
+     -0.329786057236762,
+     0.8507606356839554,
+     0.4092034912153893
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 634,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.cuboid.left",
+    "parent": "wsfive.anatomy.bone.cuboid.left",
+    "side": "left",
+    "node": 3,
+    "mesh": 3,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6/dorsal",
+    "lps": [
+     100.84491968154907,
+     -93.57141852378845,
+     -24.919660016894344
+    ],
+    "normal": [
+     0.5725505041047062,
+     0.7635962056698092,
+     -0.29850754586126815
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 796,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "2778e662f8e0a5ff5929b1fc8c48164c1305f8f744c27e0df67b5690eda208e5",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.medial-cuneiform.left",
+    "parent": "wsfive.anatomy.bone.medial-cuneiform.left",
+    "side": "left",
+    "node": 4,
+    "mesh": 4,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/2778e662f8e0a5ff5929b1fc8c48164c1305f8f744c27e0df67b5690eda208e5/dorsal",
+    "lps": [
+     81.32858127355576,
+     -131.85799717903137,
+     -18.936380371451374
+    ],
+    "normal": [
+     -0.7260906702820448,
+     0.6114055133967397,
+     0.3146039362713702
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 398,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "b7c346b75756c8b12182b56961f626ebcb6a5040afa73deed79a606ef412fed8",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.intermediate-cuneiform.left",
+    "parent": "wsfive.anatomy.bone.intermediate-cuneiform.left",
+    "side": "left",
+    "node": 5,
+    "mesh": 5,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/b7c346b75756c8b12182b56961f626ebcb6a5040afa73deed79a606ef412fed8/dorsal",
+    "lps": [
+     92.71525889635086,
+     -120.71220129728317,
+     -13.468900322914124
+    ],
+    "normal": [
+     0.3254992807053966,
+     0.9055381412862898,
+     0.2721229371736988
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 638,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "d40bba8e8dd31a42a39c8f8ccbfdb5acef393b3fa53012d1721ccd0e356dea3d",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.lateral-cuneiform.left",
+    "parent": "wsfive.anatomy.bone.lateral-cuneiform.left",
+    "side": "left",
+    "node": 6,
+    "mesh": 6,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/d40bba8e8dd31a42a39c8f8ccbfdb5acef393b3fa53012d1721ccd0e356dea3d/dorsal",
+    "lps": [
+     105.56000024080276,
+     -117.46760159730913,
+     -20.744579657912254
+    ],
+    "normal": [
+     0.6863931881565968,
+     0.7067800903467055,
+     -0.1712492193901205
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 1068,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-i.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+    "side": "left",
+    "node": 9,
+    "mesh": 9,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04/dorsal",
+    "lps": [
+     92.69755929708481,
+     -180.06420135498047,
+     -46.74830064177513
+    ],
+    "normal": [
+     0.1062706926433559,
+     0.8612640183638186,
+     0.4969213524863964
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 294,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+    "side": "left",
+    "node": 10,
+    "mesh": 10,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427/dorsal",
+    "lps": [
+     100.51206052303314,
+     -197.26900458335876,
+     -52.96878069639206
+    ],
+    "normal": [
+     0.282118140945095,
+     0.8749676149269995,
+     0.39349844647551224
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 191,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+    "side": "left",
+    "node": 11,
+    "mesh": 11,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045/dorsal",
+    "lps": [
+     112.52760142087936,
+     -221.00499868392944,
+     -60.1882204413414
+    ],
+    "normal": [
+     0.05991660801441831,
+     0.9225195675900072,
+     0.38127109449523255
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 330,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-ii.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+    "side": "left",
+    "node": 12,
+    "mesh": 12,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504/dorsal",
+    "lps": [
+     99.3960604071617,
+     -133.32760334014893,
+     -20.40720023214817
+    ],
+    "normal": [
+     0.3936567273782508,
+     0.8174050036152029,
+     0.4205751312841447
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 164,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+    "side": "left",
+    "node": 13,
+    "mesh": 13,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451/dorsal",
+    "lps": [
+     120.70440202951431,
+     -191.29440486431122,
+     -54.828739166259766
+    ],
+    "normal": [
+     -0.06825655640103052,
+     0.9591190368434734,
+     0.27464834911704983
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 277,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+    "side": "left",
+    "node": 14,
+    "mesh": 14,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/0fb836311a678a3b2fb06423306b5e333c099f165f72797533f388dec75ac936/dorsal",
+    "lps": [
+     134.4916671514511,
+     -219.9489971001943,
+     -63.279899458090455
+    ],
+    "normal": [
+     0.14986417745655375,
+     0.9842946277278851,
+     0.09329959346800416
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 236,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left",
+    "side": "left",
+    "node": 15,
+    "mesh": 15,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/f3e79540006d81958071e8f00776414cac30435f28b3aac00b3187ff8c2bfc28/dorsal",
+    "lps": [
+     139.5632028579712,
+     -230.31559586524963,
+     -65.44002145528793
+    ],
+    "normal": [
+     0.15327536650026252,
+     0.9804923224491486,
+     -0.12305067103630522
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 675,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-iii.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+    "side": "left",
+    "node": 16,
+    "mesh": 16,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23/dorsal",
+    "lps": [
+     126.33779942989348,
+     -172.42840230464935,
+     -50.65482035279274
+    ],
+    "normal": [
+     -0.04346869196479337,
+     0.9867476756393972,
+     0.1563313706174052
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 237,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+    "side": "left",
+    "node": 17,
+    "mesh": 17,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538/dorsal",
+    "lps": [
+     132.3306659857432,
+     -182.99233416716257,
+     -56.74303323030471
+    ],
+    "normal": [
+     0.24860550121555003,
+     0.9606846137530998,
+     0.12361382472613165
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 259,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+    "side": "left",
+    "node": 18,
+    "mesh": 18,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/759dbca5900efeb4be9a218e0a6b48e4c5711538675632c4c1951810142235da/dorsal",
+    "lps": [
+     147.4721997976303,
+     -210.94399988651276,
+     -64.18419778347015
+    ],
+    "normal": [
+     -0.14703614862435413,
+     0.981977274204061,
+     0.11874764816399214
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 96,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left",
+    "side": "left",
+    "node": 19,
+    "mesh": 19,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/3261561974d6bbaf82d39fb157e8e7381095b70ccf1f4c8cee068659de1e0347/dorsal",
+    "lps": [
+     150.2161979675293,
+     -216.97020232677457,
+     -65.4038205742836
+    ],
+    "normal": [
+     0.24968136966813353,
+     0.9341366611396227,
+     0.25504492144632573
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 711,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-iv.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+    "side": "left",
+    "node": 20,
+    "mesh": 20,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6/dorsal",
+    "lps": [
+     136.29439771175387,
+     -161.8890017271042,
+     -54.175300151109695
+    ],
+    "normal": [
+     -0.2925657672081411,
+     0.8444236842329121,
+     0.4487247634847299
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 244,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+    "side": "left",
+    "node": 21,
+    "mesh": 21,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3/dorsal",
+    "lps": [
+     142.86799728870392,
+     -171.34639620780942,
+     -57.86580070853233
+    ],
+    "normal": [
+     0.14778448328930102,
+     0.9310355186815307,
+     0.3336654154273821
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 202,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+    "side": "left",
+    "node": 22,
+    "mesh": 22,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/101b5b85568c34335240b566751cbdfb8f9553fe6c0771e5b4db49ece8f65dcb/dorsal",
+    "lps": [
+     157.57833421230313,
+     -194.1753327846527,
+     -63.992800811926514
+    ],
+    "normal": [
+     0.17466194161442888,
+     0.9355240403744296,
+     -0.30706347231961756
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 88,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left",
+    "side": "left",
+    "node": 23,
+    "mesh": 23,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/31c5deee7e4651c772869772b3ad27ae71cb1d0453355b4d84c9a732e6cd8ac9/dorsal",
+    "lps": [
+     160.17999748388925,
+     -199.64500268300372,
+     -64.68086689710617
+    ],
+    "normal": [
+     0.5048870207480896,
+     0.7442260627978612,
+     0.4372832763009721
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 789,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.metatarsal-v.left",
+    "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+    "side": "left",
+    "node": 24,
+    "mesh": 24,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2/dorsal",
+    "lps": [
+     144.64432994524637,
+     -147.62433369954425,
+     -55.838933835426964
+    ],
+    "normal": [
+     -0.08234068364131154,
+     0.9771397576160105,
+     0.1960048619386923
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 77,
+    "weights": [
+     0.3333333333333333,
+     0.3333333333333333,
+     0.3333333333333333
+    ],
+    "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+    "side": "left",
+    "node": 25,
+    "mesh": 25,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966/dorsal",
+    "lps": [
+     151.81366602579752,
+     -157.13199973106384,
+     -60.498700787623726
+    ],
+    "normal": [
+     0.08115246693394733,
+     0.9745078904056916,
+     0.20916177625843332
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 73,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+    "side": "left",
+    "node": 26,
+    "mesh": 26,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/5cd9837c57d23e4f3e886667e7d4f3f26967eb00985bd274c416040f368ddcc8/dorsal",
+    "lps": [
+     162.42819726467133,
+     -175.792595744133,
+     -64.19912278652191
+    ],
+    "normal": [
+     0.19830937641271434,
+     0.8944669403500292,
+     0.4007521476519594
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "dorsal",
+    "triangle": 42,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "foot",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+    "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-v.left",
+    "side": "left",
+    "node": 27,
+    "mesh": 27,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/1f73334d63b79c4c2def630adb63cc49df2b6770c809977e2e58b57aab475287/dorsal",
+    "lps": [
+     165.36620259284973,
+     -179.88060414791107,
+     -65.70795774459839
+    ],
+    "normal": [
+     0.260968570586515,
+     0.9282793677813898,
+     0.26493927703799297
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "foot",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.tarsometatarsal-i.left",
+     "other": "wsfive.anatomy.joint.tarsometatarsal-i.right",
+     "label": "Tarsometatarsal I",
+     "group": "Articulations",
+     "region": "Metatarsal base and adjacent distal tarsal.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.medial-cuneiform.left",
+      "wsfive.anatomy.bone.metatarsal-i.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-i.left",
+     "other": "wsfive.anatomy.joint.mtp-i.right",
+     "label": "Metatarsophalangeal I",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-i.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+        "vertices": [
+         498,
+         499,
+         500,
+         497,
+         496
+        ],
+        "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+        "vertices": [
+         61,
+         62,
+         63,
+         272,
+         45
+        ],
+        "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.hallux-ip.left",
+     "other": "wsfive.anatomy.joint.hallux-ip.right",
+     "label": "Hallux interphalangeal",
+     "group": "Articulations",
+     "region": "The great toe has only two phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-i.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+        "vertices": [
+         239,
+         241,
+         311,
+         238,
+         309
+        ],
+        "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-distal-phalanx-i.left",
+        "vertices": [
+         49,
+         209,
+         50,
+         56,
+         212
+        ],
+        "topology": "cb88313349a717e8dfb08f6bd2a430b52396edc98f43d586c2bdff1fc0a42045"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.tarsometatarsal-ii.left",
+     "other": "wsfive.anatomy.joint.tarsometatarsal-ii.right",
+     "label": "Tarsometatarsal II",
+     "group": "Articulations",
+     "region": "Metatarsal base and adjacent distal tarsal.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.intermediate-cuneiform.left",
+      "wsfive.anatomy.bone.metatarsal-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-ii.left",
+     "other": "wsfive.anatomy.joint.mtp-ii.right",
+     "label": "Metatarsophalangeal II",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-ii.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+        "vertices": [
+         350,
+         349,
+         351,
+         348,
+         482
+        ],
+        "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+        "vertices": [
+         26,
+         24,
+         198,
+         28,
+         199
+        ],
+        "topology": "45f245c8d0330ce7a8ff4c77dbe07d8ee58914cf3dd88d3d357e655abdde7451"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-ii.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-ii.right",
+     "label": "Toe II proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-ii.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-ii.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-ii.right",
+     "label": "Toe II distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-ii.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-ii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.tarsometatarsal-iii.left",
+     "other": "wsfive.anatomy.joint.tarsometatarsal-iii.right",
+     "label": "Tarsometatarsal III",
+     "group": "Articulations",
+     "region": "Metatarsal base and adjacent distal tarsal.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.lateral-cuneiform.left",
+      "wsfive.anatomy.bone.metatarsal-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-iii.left",
+     "other": "wsfive.anatomy.joint.mtp-iii.right",
+     "label": "Metatarsophalangeal III",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-iii.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+        "vertices": [
+         357,
+         356,
+         364,
+         372,
+         350
+        ],
+        "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+        "vertices": [
+         100,
+         102,
+         103,
+         105,
+         99
+        ],
+        "topology": "4973fd265e9856ccb908ab42e73dc7911701e3c8fac009c8d7d4c052b719c538"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-iii.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-iii.right",
+     "label": "Toe III proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iii.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-iii.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-iii.right",
+     "label": "Toe III distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iii.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-iii.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.tarsometatarsal-iv.left",
+     "other": "wsfive.anatomy.joint.tarsometatarsal-iv.right",
+     "label": "Tarsometatarsal IV",
+     "group": "Articulations",
+     "region": "Metatarsal base and adjacent distal tarsal.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.cuboid.left",
+      "wsfive.anatomy.bone.metatarsal-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-iv.left",
+     "other": "wsfive.anatomy.joint.mtp-iv.right",
+     "label": "Metatarsophalangeal IV",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-iv.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+        "vertices": [
+         370,
+         436,
+         368,
+         369,
+         371
+        ],
+        "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+        "vertices": [
+         76,
+         75,
+         77,
+         227,
+         78
+        ],
+        "topology": "03f3e69b13d9fa3f945c6e4cfab73a04b2206bf7620da2e67bbde8befca21eb3"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-iv.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-iv.right",
+     "label": "Toe IV proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-iv.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-iv.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-iv.right",
+     "label": "Toe IV distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-iv.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-iv.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.tarsometatarsal-v.left",
+     "other": "wsfive.anatomy.joint.tarsometatarsal-v.right",
+     "label": "Tarsometatarsal V",
+     "group": "Articulations",
+     "region": "Metatarsal base and adjacent distal tarsal.",
+     "classification": "Plane",
+     "participants": [
+      "wsfive.anatomy.bone.cuboid.left",
+      "wsfive.anatomy.bone.metatarsal-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.cuboid.left",
+        "vertices": [
+         316,
+         284,
+         285,
+         473,
+         283
+        ],
+        "topology": "576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+        "vertices": [
+         88,
+         84,
+         85,
+         113,
+         72
+        ],
+        "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.mtp-v.left",
+     "other": "wsfive.anatomy.joint.mtp-v.right",
+     "label": "Metatarsophalangeal V",
+     "group": "Articulations",
+     "region": "Metatarsal head and proximal phalanx base.",
+     "classification": "Condyloid",
+     "participants": [
+      "wsfive.anatomy.bone.metatarsal-v.left",
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+        "vertices": [
+         414,
+         415,
+         413,
+         416,
+         408
+        ],
+        "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+        "vertices": [
+         26,
+         25,
+         27,
+         28,
+         29
+        ],
+        "topology": "ffbf906d5407dd006607e091a79b8fd01985035c1f13d80d84af81857ea52966"
+       }
+      ]
+     },
+     "small": true
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-pip-v.left",
+     "other": "wsfive.anatomy.joint.pedal-pip-v.right",
+     "label": "Toe V proximal interphalangeal",
+     "group": "Articulations",
+     "region": "Proximal and middle phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-proximal-phalanx-v.left",
+      "wsfive.anatomy.bone.pedal-middle-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.pedal-dip-v.left",
+     "other": "wsfive.anatomy.joint.pedal-dip-v.right",
+     "label": "Toe V distal interphalangeal",
+     "group": "Articulations",
+     "region": "Middle and terminal phalanges.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.pedal-middle-phalanx-v.left",
+      "wsfive.anatomy.bone.pedal-distal-phalanx-v.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.talonavicular.left",
+     "other": "wsfive.anatomy.joint.talonavicular.right",
+     "label": "Talonavicular",
+     "group": "Articulations",
+     "region": "Talar head and navicular.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.talus.left",
+      "wsfive.anatomy.bone.navicular.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "dorsal"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.talus.left",
+        "vertices": [
+         589,
+         647,
+         646,
+         650,
+         648
+        ],
+        "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.navicular.left",
+        "vertices": [
+         205,
+         399,
+         206,
+         173,
+         429
+        ],
+        "topology": "b4e467724473047ca286dcc07270ed7637bd5143af22b7895ea16892dc8e8aa9"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.calcaneocuboid.left",
+     "other": "wsfive.anatomy.joint.calcaneocuboid.right",
+     "label": "Calcaneocuboid",
+     "group": "Articulations",
+     "region": "Anterior calcaneus and cuboid.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.calcaneus.left",
+      "wsfive.anatomy.bone.cuboid.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.subtalar.left",
+     "other": "wsfive.anatomy.joint.subtalar.right",
+     "label": "Subtalar",
+     "group": "Articulations",
+     "region": "Talus above the heel bone.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.talus.left",
+      "wsfive.anatomy.bone.calcaneus.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "foot",
+     "views": [
+      "lateral"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.talus.left",
+        "vertices": [
+         710,
+         211,
+         712,
+         213,
+         210
+        ],
+        "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.calcaneus.left",
+        "vertices": [
+         357,
+         358,
+         364,
+         391,
+         422
+        ],
+        "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "foot",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I base",
+     "group": "Metatarsal I",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-i",
+     "scope": "foot",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I shaft",
+     "group": "Metatarsal I",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-i",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 994,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-i-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-i-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-i.left",
+     "label": "Metatarsal I head",
+     "group": "Metatarsal I",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-i",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 1021,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "56893f4872d37daf458b0edd45e5c5006ad6d5365850b740a4f79fc9eff6de04"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-base.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-base.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx base",
+     "group": "Hallux proximal phalanx",
+     "region": "Broad proximal end facing the first metatarsal.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 251,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-shaft.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-shaft.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx shaft",
+     "group": "Hallux proximal phalanx",
+     "region": "Central part of the first hallux segment.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 346,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.hallux-proximal-head.left",
+     "other": "wsfive.anatomy.landmark.hallux-proximal-head.right",
+     "parent": "wsfive.anatomy.bone.pedal-proximal-phalanx-i.left",
+     "label": "Hallux proximal phalanx head",
+     "group": "Hallux proximal phalanx",
+     "region": "Distal end at the hallux IP joint.",
+     "source": "pedal-proximal-phalanx-i",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 378,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "007b5d88f7b876761fc66ed0f6e0ed1f142ca96868487b2c788c58908b847427"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II base",
+     "group": "Metatarsal II",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-ii",
+     "scope": "foot",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II shaft",
+     "group": "Metatarsal II",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-ii",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 567,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-ii-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-ii-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-ii.left",
+     "label": "Metatarsal II head",
+     "group": "Metatarsal II",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-ii",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 731,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "9582bc64ba257b47d961004d50f24ef30b733074cd51af14ef4cb2c30d944504"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III base",
+     "group": "Metatarsal III",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-iii",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 288,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III shaft",
+     "group": "Metatarsal III",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-iii",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 515,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iii-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iii-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iii.left",
+     "label": "Metatarsal III head",
+     "group": "Metatarsal III",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-iii",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 661,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "1f1df7a05306ac222299d78b6d57d39e97de3203e5fdf26ef0c544c7ff21fd23"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV base",
+     "group": "Metatarsal IV",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-iv",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 387,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV shaft",
+     "group": "Metatarsal IV",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-iv",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 679,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-iv-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-iv-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-iv.left",
+     "label": "Metatarsal IV head",
+     "group": "Metatarsal IV",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-iv",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 734,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "144594517b51194162a15ddaaf985b800c5a6db82945ef913c835549d91018e6"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-base.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-base.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V base",
+     "group": "Metatarsal V",
+     "region": "Proximal end nearest the tarsals.",
+     "source": "metatarsal-v",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 108,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-shaft.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-shaft.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V shaft",
+     "group": "Metatarsal V",
+     "region": "Body between the expanded ends.",
+     "source": "metatarsal-v",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 458,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.metatarsal-v-head.left",
+     "other": "wsfive.anatomy.landmark.metatarsal-v-head.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Metatarsal V head",
+     "group": "Metatarsal V",
+     "region": "Rounded distal end beside the first phalanx.",
+     "source": "metatarsal-v",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 707,
+      "weights": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fifth-metatarsal-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.fifth-metatarsal-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.metatarsal-v.left",
+     "label": "Fifth metatarsal tuberosity",
+     "group": "Metatarsal V",
+     "region": "Lateral prominence of the fifth base.",
+     "source": "metatarsal-v",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 231,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "f2282e8bc9d4215e10c499cec5ac03e0d3d65cf4392de0dd088bda2bac8c15a2"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.navicular-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.navicular-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.navicular.left",
+     "label": "Navicular tuberosity",
+     "group": "Navicular",
+     "region": "Medial projection of the navicular.",
+     "source": "navicular",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "medial"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "medial",
+      "triangle": 18,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "b4e467724473047ca286dcc07270ed7637bd5143af22b7895ea16892dc8e8aa9"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.talar-head.left",
+     "other": "wsfive.anatomy.landmark.talar-head.right",
+     "parent": "wsfive.anatomy.bone.talus.left",
+     "label": "Talar head",
+     "group": "Talus",
+     "region": "Rounded front end beside the navicular.",
+     "source": "talus",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 1058,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.talar-neck.left",
+     "other": "wsfive.anatomy.landmark.talar-neck.right",
+     "parent": "wsfive.anatomy.bone.talus.left",
+     "label": "Talar neck",
+     "group": "Talus",
+     "region": "Narrower bridge behind the head.",
+     "source": "talus",
+     "scope": "foot",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.talar-trochlea.left",
+     "other": "wsfive.anatomy.landmark.talar-trochlea.right",
+     "parent": "wsfive.anatomy.bone.talus.left",
+     "label": "Trochlea of talus",
+     "group": "Talus",
+     "region": "Superior dome facing the tibia.",
+     "source": "talus",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "dorsal"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "dorsal",
+      "triangle": 801,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.calcaneal-body.left",
+     "other": "wsfive.anatomy.landmark.calcaneal-body.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Body of calcaneus",
+     "group": "Calcaneus",
+     "region": "Central mass of the heel.",
+     "source": "calcaneus",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 729,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.calcaneal-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.calcaneal-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Calcaneal tuberosity",
+     "group": "Calcaneus",
+     "region": "Large posterior plantar prominence.",
+     "source": "calcaneus",
+     "scope": "foot",
+     "status": "technical-only",
+     "views": [
+      "plantar"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "plantar",
+      "triangle": 31,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.sustentaculum-tali.left",
+     "other": "wsfive.anatomy.landmark.sustentaculum-tali.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Sustentaculum tali",
+     "group": "Calcaneus",
+     "region": "Medial shelf beneath the talus.",
+     "source": "calcaneus",
+     "scope": "foot",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ },
+ "calcaneus": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.calcaneus.left",
+     "other": "wsfive.anatomy.bone.calcaneus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+     "group": "Tarsals",
+     "label": "Calcaneus",
+     "region": "Heel bone below the talus.",
+     "cropped": false,
+     "related": [],
+     "reference": "lateral"
+    },
+    {
+     "id": "wsfive.anatomy.bone.talus.left",
+     "other": "wsfive.anatomy.bone.talus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+     "group": "Tarsals",
+     "label": "Talus",
+     "region": "Hindfoot bone between the tibia and heel.",
+     "cropped": false,
+     "related": [],
+     "reference": "lateral"
+    },
+    {
+     "id": "wsfive.anatomy.bone.cuboid.left",
+     "other": "wsfive.anatomy.bone.cuboid.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 3,
+     "mesh": 3,
+     "primitive": 0,
+     "topology": "576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6",
+     "group": "Tarsals",
+     "label": "Cuboid",
+     "region": "Lateral tarsal between the heel and outer metatarsals.",
+     "cropped": false,
+     "related": [],
+     "reference": "lateral"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "calcaneus",
+   "meshCount": 28,
+   "revision": "foot-ankle.1",
+   "views": [
+    "lateral",
+    "medial",
+    "plantar",
+    "posterior"
+   ],
+   "focus": [
+    [
+     45.01,
+     -116.685,
+     -68.4172
+    ],
+    [
+     115.134,
+     -24.2068,
+     3.09811
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "lateral",
+    "triangle": 406,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "calcaneus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.calcaneus.left",
+    "parent": "wsfive.anatomy.bone.calcaneus.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3/lateral",
+    "lps": [
+     81.46436065435408,
+     -45.099378749728196,
+     -45.984598994255066
+    ],
+    "normal": [
+     0.8016898510815739,
+     -0.16628511664721796,
+     -0.5741451407566078
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "lateral",
+    "triangle": 1049,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "calcaneus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.talus.left",
+    "parent": "wsfive.anatomy.bone.talus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0/lateral",
+    "lps": [
+     87.65283823013304,
+     -68.1242808699608,
+     -9.927496314048767
+    ],
+    "normal": [
+     0.9186029848953983,
+     0.1996626594342983,
+     -0.341032811572271
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "lateral",
+    "triangle": 705,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "calcaneus",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.cuboid.left",
+    "parent": "wsfive.anatomy.bone.cuboid.left",
+    "side": "left",
+    "node": 3,
+    "mesh": 3,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/576e1650c688b65368c9a6c6e574452f62130e0fb89ca0fd7ff049fd385c01b6/lateral",
+    "lps": [
+     110.45200079679489,
+     -97.61728048324585,
+     -37.14196085929871
+    ],
+    "normal": [
+     0.7148291773357026,
+     0.5692753166522732,
+     -0.4061340432419041
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "calcaneus",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.calcaneocuboid.left",
+     "other": "wsfive.anatomy.joint.calcaneocuboid.right",
+     "label": "Calcaneocuboid",
+     "group": "Articulations",
+     "region": "Anterior calcaneus and cuboid.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.calcaneus.left",
+      "wsfive.anatomy.bone.cuboid.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "calcaneus",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.subtalar.left",
+     "other": "wsfive.anatomy.joint.subtalar.right",
+     "label": "Subtalar",
+     "group": "Articulations",
+     "region": "Talus above the heel bone.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.talus.left",
+      "wsfive.anatomy.bone.calcaneus.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "calcaneus",
+     "views": [
+      "lateral"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.talus.left",
+        "vertices": [
+         710,
+         211,
+         712,
+         213,
+         210
+        ],
+        "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.calcaneus.left",
+        "vertices": [
+         357,
+         358,
+         364,
+         391,
+         422
+        ],
+        "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "calcaneus",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.calcaneal-body.left",
+     "other": "wsfive.anatomy.landmark.calcaneal-body.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Body of calcaneus",
+     "group": "Calcaneus",
+     "region": "Central mass of the heel.",
+     "source": "calcaneus",
+     "scope": "calcaneus",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 729,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.calcaneal-tuberosity.left",
+     "other": "wsfive.anatomy.landmark.calcaneal-tuberosity.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Calcaneal tuberosity",
+     "group": "Calcaneus",
+     "region": "Large posterior plantar prominence.",
+     "source": "calcaneus",
+     "scope": "calcaneus",
+     "status": "technical-only",
+     "views": [
+      "plantar"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "plantar",
+      "triangle": 31,
+      "weights": [
+       0.2,
+       0.2,
+       0.6
+      ],
+      "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.sustentaculum-tali.left",
+     "other": "wsfive.anatomy.landmark.sustentaculum-tali.right",
+     "parent": "wsfive.anatomy.bone.calcaneus.left",
+     "label": "Sustentaculum tali",
+     "group": "Calcaneus",
+     "region": "Medial shelf beneath the talus.",
+     "source": "calcaneus",
+     "scope": "calcaneus",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ },
+ "ankle": {
+  "catalog": {
+   "version": 1,
+   "side": "left",
+   "axes": {
+    "distal": [
+     0,
+     0,
+     -1
+    ],
+    "palmar": [
+     0,
+     -1,
+     0
+    ],
+    "radial": [
+     1,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "id": "wsfive.anatomy.bone.tibia.left",
+     "other": "wsfive.anatomy.bone.tibia.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 7,
+     "mesh": 7,
+     "primitive": 0,
+     "topology": "e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8",
+     "group": "Leg",
+     "label": "Distal tibia",
+     "region": "Larger medial leg bone forming the ankle roof.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.fibula.left",
+     "other": "wsfive.anatomy.bone.fibula.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 8,
+     "mesh": 8,
+     "primitive": 0,
+     "topology": "68fb1a947b4c4c17a479c003d3b6e234ab4e22d386b63d63661dc23ea7791a02",
+     "group": "Leg",
+     "label": "Distal fibula",
+     "region": "Lateral leg bone extending down beside the talus.",
+     "cropped": true,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.talus.left",
+     "other": "wsfive.anatomy.bone.talus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 0,
+     "mesh": 0,
+     "primitive": 0,
+     "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+     "group": "Tarsals",
+     "label": "Talus",
+     "region": "Hindfoot bone between the tibia and heel.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    },
+    {
+     "id": "wsfive.anatomy.bone.calcaneus.left",
+     "other": "wsfive.anatomy.bone.calcaneus.right",
+     "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+     "revision": "foot-ankle.1",
+     "node": 1,
+     "mesh": 1,
+     "primitive": 0,
+     "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+     "group": "Tarsals",
+     "label": "Calcaneus",
+     "region": "Heel bone below the talus.",
+     "cropped": false,
+     "related": [],
+     "reference": "anterior"
+    }
+   ],
+   "credit": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "terms": "https://creativecommons.org/licenses/by/4.0/",
+   "notice": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "region": "ankle",
+   "meshCount": 28,
+   "revision": "foot-ankle.1",
+   "views": [
+    "anterior",
+    "posterior",
+    "medial",
+    "lateral"
+   ],
+   "focus": [
+    [
+     44.7218,
+     -105.677,
+     -68.4172
+    ],
+    [
+     104.516,
+     -24.2068,
+     103.90467000000001
+    ]
+   ]
+  },
+  "practice": [
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 321,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "ankle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.tibia.left",
+    "parent": "wsfive.anatomy.bone.tibia.left",
+    "side": "left",
+    "node": 7,
+    "mesh": 7,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8/anterior",
+    "lps": [
+     74.12501871585847,
+     -94.90057826042175,
+     19.896980561316013
+    ],
+    "normal": [
+     0.3719614745523453,
+     0.015165893359868218,
+     0.9281242681491753
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 466,
+    "weights": [
+     0.2,
+     0.6,
+     0.2
+    ],
+    "topology": "68fb1a947b4c4c17a479c003d3b6e234ab4e22d386b63d63661dc23ea7791a02",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "ankle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.fibula.left",
+    "parent": "wsfive.anatomy.bone.fibula.left",
+    "side": "left",
+    "node": 8,
+    "mesh": 8,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/68fb1a947b4c4c17a479c003d3b6e234ab4e22d386b63d63661dc23ea7791a02/anterior",
+    "lps": [
+     95.68364024162291,
+     -73.69961738586426,
+     -3.3766281092539425
+    ],
+    "normal": [
+     0.04027054303239727,
+     0.23217189814725522,
+     0.9718407755772426
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 917,
+    "weights": [
+     0.2,
+     0.2,
+     0.6
+    ],
+    "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "ankle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.talus.left",
+    "parent": "wsfive.anatomy.bone.talus.left",
+    "side": "left",
+    "node": 0,
+    "mesh": 0,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0/anterior",
+    "lps": [
+     68.94851922988892,
+     -104.67280149459839,
+     -12.801140174269676
+    ],
+    "normal": [
+     -0.221884864274709,
+     0.0069425990032663,
+     0.975048156413248
+    ]
+   },
+   {
+    "frame": "frame.gltf",
+    "pose": "retained.1",
+    "shape": "point",
+    "view": "anterior",
+    "triangle": 1090,
+    "weights": [
+     0.6,
+     0.2,
+     0.2
+    ],
+    "topology": "705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3",
+    "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+    "revision": "foot-ankle.1",
+    "region": "ankle",
+    "version": 1,
+    "kind": "bone",
+    "target": "wsfive.anatomy.bone.calcaneus.left",
+    "parent": "wsfive.anatomy.bone.calcaneus.left",
+    "side": "left",
+    "node": 1,
+    "mesh": 1,
+    "primitive": 0,
+    "rule": "opaque-interior.1",
+    "review": "technical-only",
+    "uncertainty": "Bone recognition only",
+    "evidence": "regional-depth.1/705d23f4ee70adec5f8e08abd5959a5794442832542e6239b97c4a94b51fd3f3/anterior",
+    "lps": [
+     87.09385842084885,
+     -88.96629959344865,
+     -36.41854040324688
+    ],
+    "normal": [
+     0.3371453353477017,
+     -0.2694440892062376,
+     0.9020714526272888
+    ]
+   }
+  ],
+  "joints": {
+   "version": 1,
+   "side": "left",
+   "region": "ankle",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.joint.subtalar.left",
+     "other": "wsfive.anatomy.joint.subtalar.right",
+     "label": "Subtalar",
+     "group": "Articulations",
+     "region": "Talus above the heel bone.",
+     "classification": "Intertarsal",
+     "participants": [
+      "wsfive.anatomy.bone.talus.left",
+      "wsfive.anatomy.bone.calcaneus.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "ankle",
+     "views": [],
+     "status": "context-only",
+     "limitation": "Use the participant bones for orientation."
+    },
+    {
+     "id": "wsfive.anatomy.joint.talocrural.left",
+     "other": "wsfive.anatomy.joint.talocrural.right",
+     "label": "Talocrural joint",
+     "group": "Articulations",
+     "region": "Tibial component at the talar dome. The fibula forms the lateral wall.",
+     "classification": "Hinge",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.talus.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "ankle",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         136,
+         137,
+         93,
+         94,
+         91
+        ],
+        "topology": "e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.talus.left",
+        "vertices": [
+         521,
+         573,
+         517,
+         404,
+         437
+        ],
+        "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+       }
+      ]
+     }
+    },
+    {
+     "id": "wsfive.anatomy.joint.distal-tibiofibular.left",
+     "other": "wsfive.anatomy.joint.distal-tibiofibular.right",
+     "label": "Distal tibiofibular joint",
+     "group": "Articulations",
+     "region": "Fibular notch and lower fibula.",
+     "classification": "Syndesmosis",
+     "participants": [
+      "wsfive.anatomy.bone.tibia.left",
+      "wsfive.anatomy.bone.fibula.left"
+     ],
+     "source": "foot-ankle",
+     "scope": "individual",
+     "membership": "ankle",
+     "views": [
+      "anterior"
+     ],
+     "status": "technical-only",
+     "limitation": "Approximate meeting of bone ends.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "rule": "opposed-ends.1",
+      "anchors": [
+       {
+        "parent": "wsfive.anatomy.bone.tibia.left",
+        "vertices": [
+         50,
+         51,
+         29,
+         30,
+         54
+        ],
+        "topology": "e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8"
+       },
+       {
+        "parent": "wsfive.anatomy.bone.fibula.left",
+        "vertices": [
+         202,
+         201,
+         204,
+         198,
+         200
+        ],
+        "topology": "68fb1a947b4c4c17a479c003d3b6e234ab4e22d386b63d63661dc23ea7791a02"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "landmarks": {
+   "version": 1,
+   "side": "left",
+   "region": "ankle",
+   "sha": "fadd3aff218bdee958ce9e402050747cd5e3d804a6ddc6c30ecbcb0dcf40eebe",
+   "revision": "foot-ankle.1",
+   "items": [
+    {
+     "id": "wsfive.anatomy.landmark.medial-malleolus.left",
+     "other": "wsfive.anatomy.landmark.medial-malleolus.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Medial malleolus",
+     "group": "Distal tibia",
+     "region": "Medial projection of the distal tibia.",
+     "source": "tibia",
+     "scope": "ankle",
+     "status": "technical-only",
+     "views": [
+      "medial"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "medial",
+      "triangle": 480,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "e0973bde2985a65d81b3595118d8e6ed8ca0b00fc4da8336d832078fe023ace8"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.lateral-malleolus.left",
+     "other": "wsfive.anatomy.landmark.lateral-malleolus.right",
+     "parent": "wsfive.anatomy.bone.fibula.left",
+     "label": "Lateral malleolus",
+     "group": "Distal fibula",
+     "region": "Distal fibular projection.",
+     "source": "fibula",
+     "scope": "ankle",
+     "status": "technical-only",
+     "views": [
+      "lateral"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "lateral",
+      "triangle": 41,
+      "weights": [
+       0.6,
+       0.2,
+       0.2
+      ],
+      "topology": "68fb1a947b4c4c17a479c003d3b6e234ab4e22d386b63d63661dc23ea7791a02"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.talar-body.left",
+     "other": "wsfive.anatomy.landmark.talar-body.right",
+     "parent": "wsfive.anatomy.bone.talus.left",
+     "label": "Body of talus",
+     "group": "Talus",
+     "region": "Main portion within the ankle mortise.",
+     "source": "talus",
+     "scope": "ankle",
+     "status": "technical-only",
+     "views": [
+      "anterior"
+     ],
+     "limitation": "Approximate teaching point only.",
+     "attachment": {
+      "frame": "frame.gltf",
+      "pose": "retained.1",
+      "shape": "point",
+      "view": "anterior",
+      "triangle": 1038,
+      "weights": [
+       0.2,
+       0.6,
+       0.2
+      ],
+      "topology": "af4c55fa8833b5a9653b621b6054e5c108414fb30e8de5333138f33a571cf5f0"
+     }
+    },
+    {
+     "id": "wsfive.anatomy.landmark.tibial-plafond.left",
+     "other": "wsfive.anatomy.landmark.tibial-plafond.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Distal tibial articular surface",
+     "group": "Distal tibia",
+     "region": "Roof of the ankle above the talar dome.",
+     "source": "tibia",
+     "scope": "ankle",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    },
+    {
+     "id": "wsfive.anatomy.landmark.fibular-notch.left",
+     "other": "wsfive.anatomy.landmark.fibular-notch.right",
+     "parent": "wsfive.anatomy.bone.tibia.left",
+     "label": "Fibular notch",
+     "group": "Distal tibia",
+     "region": "Distal tibial indentation facing the fibula.",
+     "source": "tibia",
+     "scope": "ankle",
+     "status": "held",
+     "views": [],
+     "limitation": "No distinct verified surface sample in this assembly."
+    }
+   ]
+  }
+ }
+}

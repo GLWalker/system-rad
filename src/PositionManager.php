@@ -22,6 +22,9 @@ final class PositionManager {
         });
     }
     static function page(): void {
+        if (!class_exists(\ZipArchive::class)) {
+            echo '<div class="notice notice-warning"><p>Enable the PHP zip extension (ZipArchive) on the web server for package imports, exports and default restoration backups. Editing and legacy JSON import remain available.</p></div>';
+        }
         echo '<div class="wrap" id="sr-manager" data-token="'.esc_attr(wp_create_nonce('sr_position')).'"><h1>Positioning Manager</h1><p role="status" id="sr-message">Loading projections…</p><div id="sr-editor"></div></div>';
     }
     static function preview(): void {

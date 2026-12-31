@@ -1,5 +1,18 @@
 # System Rad release notes
 
+## 0.3.0 — 2026-12-31
+
+### Maintenance
+
+- Defer Positioning catalog resolution until a block or its editor needs data. Preserve selected scopes, publication checks and preview isolation.
+- Add ZIP dependency guidance, isolated maintenance tests and private candidate verification. Retire desktop authoring and refresh commands from routine use.
+
+### Regional anatomy, Positioning and theme integration
+
+- M9–M11 added three bilateral model families and slider-based zoom. The shared anatomy block now supports 18 regional configurations.
+- Added the Positioning Laboratory and integrated Manager with immutable revisions, draft previews, independent media permissions, portable transfers and default restoration.
+- Adopted SystemStrap panel and theme variables with standalone fallbacks across laboratories.
+
 ## Regional Skeletal Anatomy Laboratory · M8 and M8-R1
 
 - The owner accepted all seven configurations together on one WordPress Page. Select the block and open **Block → Laboratory settings → Anatomical region** to choose Hand & Wrist, Fingers, Thumb, Hand, Wrist, Forearm or Elbow. Existing blocks default to Hand & Wrist.

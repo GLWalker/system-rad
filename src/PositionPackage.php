@@ -85,6 +85,7 @@ final class PositionPackage {
     }
     static function build(string $path,bool $private): void {
         global $wpdb;
+        Store::check(class_exists(\ZipArchive::class),'Enable the PHP zip extension (ZipArchive) on the web server to use ZIP packages.');
         $zip=new \ZipArchive();
         Store::check($zip->open($path,\ZipArchive::CREATE|\ZipArchive::OVERWRITE)===true,'ZIP unavailable');
         $ledger=['schema'=>1,'type'=>$private?'private':'portable','hashes'=>[],'excluded'=>['Private review files, comparison photographs and unassociated media remain external.']];
@@ -181,13 +182,14 @@ final class PositionPackage {
         $hash=hash_file('sha256',$path);
         $apply=isset($a['choices']);
         Store::check(!$apply||$a['hash']===$hash,'File changed since preview');
-        $zip=new \ZipArchive();
         $legacy=file_get_contents($path,false,null,0,1)==='{';
         if ($legacy) {
             $data=json_decode(file_get_contents($path),true,64,JSON_THROW_ON_ERROR);
             Store::check($data['version']===1,'Unsupported Desk export');
             $records=$data['projections'];
         } else {
+            Store::check(class_exists(\ZipArchive::class),'Enable the PHP zip extension (ZipArchive) on the web server to import ZIP packages.');
+            $zip=new \ZipArchive();
             Store::check($zip->open($path)===true && $zip->numFiles<5000,'Invalid ZIP');
             $size=0;$names=[];
             for ($i=0;$i<$zip->numFiles;$i++) {

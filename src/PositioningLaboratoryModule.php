@@ -13,28 +13,30 @@ final class PositioningLaboratoryModule implements Module {
 
 	public static function register(): void {
 		$dir = dirname( __DIR__ ) . '/blocks/positioning-laboratory';
-		$data = [ 'version' => 1, 'projections' => PositionStore::catalog() ];
 		PositionManager::register();
-		$options = [];
-		if ( 1 === ( $data['version'] ?? null ) && is_array( $data['projections'] ?? null ) ) {
-			foreach ( $data['projections'] as $id => $row ) {
-				if ( ! is_string( $id ) || ! preg_match( '/^[A-Z]+\d+$/D', $id ) || ! is_array( $row ) || ! self::text( $row['title'] ?? null ) || ! self::text( $row['region'] ?? null ) ) {
-					continue;
-				}
-				$views = [];
-				foreach ( is_array( $row['images'] ?? null ) ? $row['images'] : [] as $image ) {
-					if ( self::approved( $image ) ) {
-						$views[] = [ 'value' => $image['id'], 'label' => $image['caption'] ];
-					}
-				}
-				self::$catalog[ $id ] = $row;
-				$options[] = [ 'label' => self::group( $id, $row ) . ' · ' . $row['title'], 'value' => $id, 'views' => $views ];
-			}
-		}
 		$type = register_block_type( $dir, [ 'render_callback' => [ self::class, 'render' ] ] );
 		if ( ! empty( $type->editor_script_handles[0] ) ) {
-			wp_add_inline_script( $type->editor_script_handles[0], 'window.systemRadPositioningOptions=' . wp_json_encode( $options, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
+			add_action( 'enqueue_block_editor_assets', static function () use ( $type ): void {
+				self::editorOptions( $type->editor_script_handles[0] );
+			} );
 		}
+	}
+
+	private static function editorOptions( string $handle ): void {
+		$options = [];
+		foreach ( PositionStore::catalog() as $id => $row ) {
+			if ( ! is_string( $id ) || ! preg_match( '/^[A-Z]+\d+$/D', $id ) || ! is_array( $row ) || ! self::text( $row['title'] ?? null ) || ! self::text( $row['region'] ?? null ) ) {
+				continue;
+			}
+			$views = [];
+			foreach ( is_array( $row['images'] ?? null ) ? $row['images'] : [] as $image ) {
+				if ( self::approved( $image ) ) {
+					$views[] = [ 'value' => $image['id'], 'label' => $image['caption'] ];
+				}
+			}
+			$options[] = [ 'label' => self::group( $id, $row ) . ' · ' . $row['title'], 'value' => $id, 'views' => $views ];
+		}
+		wp_add_inline_script( $handle, 'window.systemRadPositioningOptions=' . wp_json_encode( $options, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
 	}
 
 	public static function text( $s ): bool {
@@ -186,7 +188,7 @@ final class PositioningLaboratoryModule implements Module {
 		} elseif ( $fixed ) {
 			return [];
 		} elseif ( 'all' === $raw['scope'] && ! $list ) {
-			return self::$catalog;
+			return self::$previewing ? self::$catalog : PositionStore::catalog();
 		} elseif ( 'selected' === $raw['scope'] && is_array( $raw['projections'] ?? null ) ) {
 			$ids = $raw['projections'];
 		} else {
@@ -194,12 +196,16 @@ final class PositioningLaboratoryModule implements Module {
 		}
 		$keys = [];
 		foreach ( $ids as $index => $id ) {
-			if ( $index !== count( $keys ) || ! is_string( $id ) || ! isset( self::$catalog[ $id ] ) || isset( $keys[ $id ] ) ) {
+			if ( $index !== count( $keys ) || ! is_string( $id ) || ! preg_match( '/^[A-Z]{1,20}[0-9]{1,24}$/D', $id ) || isset( $keys[ $id ] ) ) {
 				return [];
 			}
 			$keys[ $id ] = true;
 		}
-		return array_intersect_key( self::$catalog, $keys );
+		if ( ! $keys ) {
+			return [];
+		}
+		$rows = self::$previewing ? array_intersect_key( self::$catalog, $keys ) : PositionStore::catalog( array_keys( $keys ) );
+		return count( $rows ) === count( $keys ) ? $rows : [];
 	}
 
 	private const QUICK = [

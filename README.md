@@ -1,14 +1,30 @@
-# System Rad
+# System Rad 0.3.0
 
 System Rad is a Physics-led WordPress plugin for radiographic sciences education. The numbered Physics journals determine the development sequence, beginning with Journal 01 — Structure of Matter. Radiographic Positioning is the second major instructional area. Applied Mathematics supports the Physics and Positioning lessons that use it.
 
-System Rad provides the Matter Playground, Energy Laboratory, Interactive Periodic Table, Magnetic Field Laboratory, Electromagnetic Induction Laboratory, Skeletal Anatomy Laboratory, and Discovery of X-Rays film block. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
+System Rad registers nine blocks — Atomic Laboratory, Discovery of X-Rays, Electromagnetic Induction Laboratory, Energy Laboratory, Magnetic Field Laboratory, Matter Playground, Positioning Laboratory, Skeletal Anatomy Laboratory and System Rad Diagnostic. It requires WordPress 7.0 and PHP 8.0 or newer. See [installation and film setup](INSTALL.md) and [release notes](CHANGELOG.md).
 
 ## Development and distribution
 
 Develop and test in the live DevKinsta plugin directory. Use the separate Git checkout for all GitHub commits and pushes, following [the project workflow](agents.md). The GitHub repository includes public documentation and regression tests. The installable ZIP includes the plugin, installation guide, release notes, and required notices. Private development records stay local.
 
 Use the local `import/` directory for incoming code and task briefs. Run source tests with `node --test tests/*.test.mjs`. The private curriculum audit test runs when its local register is available.
+
+### Local release checks
+
+The plugin header controls WordPress updates. Each block version controls its own assets. Scientific manifests and the editorial schema have independent compatibility requirements. Never bump them in lockstep.
+
+From the live plugin root use Python 3.9+, Git and WP-CLI on an initialized site. Use the DevKinsta container option shown below or omit it with local WP-CLI. Supply `--checkout` for a different staging checkout. The tool compares local files without fetching or writing Git state.
+
+```sh
+python3 -B tests/maintenance.py --container devkinsta_fpm --dry-run
+python3 -B tests/maintenance.py --container devkinsta_fpm --candidate "$PRIVATE_STAGING/new-candidate"
+python3 -B tests/maintenance.py --container devkinsta_fpm --verify "$PRIVATE_STAGING/new-candidate/system-rad.zip"
+```
+
+Set PRIVATE_STAGING to a private directory outside WordPress and Git. Each build requires a new child directory. Review the reported changes, exclusions, origin, main branch, media authorizations and notices. The reviewed Git tree supplies the path list and media identity baseline. Review new paths or changed scientific media separately before updating that baseline. The tool never stages, publishes or replaces the accepted installer. Obtain release authorization before syncing the reviewed files to the separate checkout, verifying the staged diff, pushing and comparing local and remote hashes. Only then replace the established installer with the verified candidate.
+
+For the integration checks run `wp --skip-plugins --skip-themes --user=ADMIN eval-file tests/positioning-maintenance.php` from the plugin directory with the correct WordPress path and an administrator. Use a development site with temporary-table privileges. The suite uses bundled records in a connection-local temporary table. A published Page is needed for the anatomy render check. Run the Node tests and `python3 -B tests/maintenance_test.py` separately.
 
 ## Sources and credits
 
@@ -24,7 +40,7 @@ The read-only PHP catalog accepts an explicit metadata provider. The versioned c
 
 Insert **Skeletal Anatomy Laboratory** on a WordPress Page. Published pages support signed-out visitors. Explore includes 29 bones and segments per side. Locate and Name It provide unscored practice with all 58 bilateral bone and segment targets. Select once for feedback, retry a miss or choose Show answer for assistance. Next advances when you are ready. Static views and a text directory are available without WebGL. Independent anatomical qualification remains pending.
 
-The plugin includes both trial models, sided snapshots, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
+The Hand & Wrist family includes both sided models, practice recipes and eight reference views. No separate data installation or owner configuration is needed. See [attribution and adaptations](blocks/skeletal-anatomy-laboratory/hand-wrist/NOTICE.txt).
 
 - [BodyParts3D representation guide](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html) informed source identity, containment and member provenance. [Publisher terms](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) govern the evaluated source. BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 - [DICOM patient coordinates](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html) and [glTF 2.0 coordinate system and units](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units) informed the coordinate conventions. These standards are reference material only.
@@ -33,7 +49,7 @@ The plugin includes both trial models, sided snapshots, practice recipes and eig
 
 ### Regional anatomy block
 
-Block version 0.5.0 supports the optional string attribute `region`. Omitting it opens `hand-wrist`. The other values are `fingers`, `thumb`, `hand`, `wrist`, `forearm` and `elbow`. The four smaller hand configurations use the existing family, with region-specific directories and practice. Their static plates show the full hand for context. Wrist joints are Explore-only.
+Block version 0.8.1 supports the optional string attribute `region`. Omitting it opens `hand-wrist`. The other hand and forearm values are `fingers`, `thumb`, `hand`, `wrist`, `forearm` and `elbow`. The four smaller hand configurations use the existing family, with region-specific directories and practice. Their static plates show the full hand for context. Wrist joints are Explore-only.
 
 Forearm and Elbow share one model per side. Forearm frames both ends and Elbow opens on the proximal forearm and distal humerus. Anterior, posterior, lateral and medial are anatomical camera views. Joint rings denote approximate relationships. Practice is unscored. The wrist end shows the distal radioulnar relationship without carpals or cartilage.
 
@@ -134,13 +150,13 @@ System Rad is licensed under GPL-2.0-or-later. See [LICENSE](LICENSE) for the GP
 
 The film and archival reproduction have their own rights records. The GPL applies to the System Rad plugin code.
 
-## Regional anatomy 0.8.0
+## Regional anatomy 0.8.1
 
 Use Laboratory settings → Anatomical region for Humerus, Shoulder, Scapula, Clavicle, AC Joints, Toes, Foot, Calcaneus, Ankle, Tibia and Fibula, Knee. Fixed models support unscored recognition only. No simulated projection, loading or motion. Context records and text-only features are excluded from practice. BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. See [shoulder-girdle](blocks/skeletal-anatomy-laboratory/shoulder-girdle/NOTICE.txt), [foot-ankle](blocks/skeletal-anatomy-laboratory/foot-ankle/NOTICE.txt), [lower-leg](blocks/skeletal-anatomy-laboratory/lower-leg/NOTICE.txt).
 
 The private HQ-014-C-M9–M11 directive defines the recognition inventory. Douglas College [Pectoral Girdle](https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-1-the-pectoral-girdle/), [Upper Limb](https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-2-bones-of-the-upper-limb/) and [Lower Limb](https://pressbooks.bccampus.ca/dcbiol11031109/chapter/8-4-bones-of-the-lower-limb/) informed terminology and relationships. Original descriptions and surface samples. Source mesh IDs, adaptations, credit and license links appear in the family notices above.
 
-## Positioning Laboratory 0.4.0
+## Positioning Laboratory 0.4.2
 
 Use **System Rad → Positioning Manager** as an administrator. Edit a method, choose Images & Geometry, save a draft, preview the saved revision and publish changes. The original desktop export and refresh process is superseded. A Desk registry can be reviewed under Import & export. Imports create drafts only. Never refresh plugin files to make an editorial change.
 
@@ -157,7 +173,7 @@ Schema 1 stores one complete immutable snapshot per method and revision in the s
 On an empty site activation validates a portable seed.json if present, otherwise the original registry and reference files. Existing databases take precedence over either seed. For recovery only, enable the sr_positions_fallback option to display the installed seed read-only, then remove that option to resume the database. Restore individual records from Revisions. Keep all newer snapshots before any database recovery. Portable exports require independent rights review before redistribution.
 
 
-The R10 reference reconciles the WS04 R2 export with live lessons, the original positioning decks and the handbook evaluation sections cited below. The private positioning topics supply corroborating anatomy and safety context. The compact size tabs use only the recorded DR chart rows. All rows remain readable without JavaScript. SystemStrap’s flat panel surface and Tertiary Body BG preset supply the profile band and the preset supplies the technical cells. The block falls back to its existing secondary panel token when the theme lacks the tertiary preset.
+The R10 reference reconciles the WS04 R2 export with live lessons, the original positioning decks and the handbook evaluation sections cited below. The private positioning topics supply corroborating anatomy and safety context. The compact size tabs use only the recorded DR chart rows. All rows remain readable without JavaScript. SystemStrap’s flat panel surface and Tertiary Body BG preset supply the profile band and the preset supplies the technical cells. Theme-independent color and layout defaults apply when theme tokens are unavailable.
 
 UE02 includes the original [paired oblique finger radiograph](https://nccommons.org/wiki/File:Normal_finger_series_-_4,_5_(Radiopaedia_37513-39368_4,5_fingers_oblique_1).png). Case courtesy of Craig Hacking, Radiopaedia.org, [rID 37513](https://radiopaedia.org/cases/37513), via NC Commons, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Unmodified educational comparison only. Preserve attribution and the noncommercial and share-alike terms. The source does not establish the exact beam path or angle.
 

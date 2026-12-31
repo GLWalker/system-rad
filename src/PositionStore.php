@@ -172,20 +172,28 @@ final class PositionStore {
         try { self::migrate(false); }
         catch (\Throwable $e) { wp_die(esc_html($e->getMessage())); }
     }
-    static function latest(bool $public=false): array {
+    static function latest(bool $public=false,?array $ids=null): array {
         global $wpdb;
         $t=self::table();
         $where=$public?"WHERE stage!='draft'":'';
+        if ($ids!==null) {
+            if (!$ids) return [];
+            $where.=($public?' AND ':'WHERE ').$wpdb->prepare('projection IN ('.implode(',',array_fill(0,count($ids),'%s')).')',...array_values($ids));
+        }
         $out=[];
         foreach ($wpdb->get_results("SELECT a.* FROM $t a JOIN (SELECT projection,MAX(rev) rev FROM $t $where GROUP BY projection) b USING(projection,rev)",ARRAY_A) as $row) {
             if (!$public || $row['stage']==='published') $out[$row['projection']]=self::decode($row);
         }
         return $out;
     }
-    static function catalog(): array {
-        if (!get_option('sr_positions_v') || get_option('sr_positions_fallback')) return self::seed();
+    static function catalog(?array $ids=null): array {
+        if (!get_option('sr_positions_v') || get_option('sr_positions_fallback')) {
+            $seed=self::seed();
+            return $ids===null?$seed:array_intersect_key($seed,array_flip($ids));
+        }
         $rows=[];
-        foreach (self::latest(true) as $id=>$snapshot) {
+        foreach (self::latest(true,$ids) as $id=>$snapshot) {
+            if (!preg_match('/^[A-Z]+[0-9]+$/D',$id) || !PositioningLaboratoryModule::text($snapshot['record']['title']??null) || !PositioningLaboratoryModule::text($snapshot['record']['region']??null)) continue;
             $rows[$id]=PositionPublication::resolve($id,$snapshot['record']);
         }
         uasort($rows,static fn($a,$b)=>$a['sort']<=>$b['sort']);

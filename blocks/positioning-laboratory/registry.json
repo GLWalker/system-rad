@@ -1,0 +1,2239 @@
+{
+  "version": 1,
+  "projections": {
+    "UE01": {
+      "title": "PA finger",
+      "region": "Fingers",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE01/UE01-F13-6.jpeg",
+          "width": 1664,
+          "height": 2408,
+          "orientation": 1,
+          "sha256": "5b9e68a4dcacea70c166d28af7af509b7e0730670a7296ffe4157e39329fe7fd",
+          "id": "UE01-UE01-F13-6",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "5b9e68a4dcacea70c166d28af7af509b7e0730670a7296ffe4157e39329fe7fd",
+          "alt": "PA finger · Separated index positioning illustration",
+          "caption": "PA finger · Separated index",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.503,
+                0.585
+              ]
+            },
+            "field": [
+              [
+                0.4242558400455723,
+                0.4150336932330087
+              ],
+              [
+                0.5876947273464139,
+                0.4150336932330087
+              ],
+              [
+                0.6077597570831337,
+                0.7326384846131253
+              ],
+              [
+                0.40789438109568743,
+                0.7326384846131253
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5651,
+                0.6982
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "PA finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "thumbnail": "b2cb8fac230d73b1dd6384a112069eda5998635d62e20c282319512e278b9455"
+        },
+        {
+          "path": "01-upper-extremity/UE01/UE01-F13-7.jpeg",
+          "width": 1664,
+          "height": 2480,
+          "orientation": 1,
+          "sha256": "e51277139ff548b803d219666cb598a3af429045ab8853e3b36bcfc4e2035ba2",
+          "id": "UE01-UE01-F13-7",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "e51277139ff548b803d219666cb598a3af429045ab8853e3b36bcfc4e2035ba2",
+          "alt": "PA finger · Fourth digit positioning illustration",
+          "caption": "PA finger · Fourth digit",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.491,
+                0.573
+              ]
+            },
+            "field": [
+              [
+                0.408,
+                0.396
+              ],
+              [
+                0.564,
+                0.396
+              ],
+              [
+                0.5584041790218839,
+                0.7140291589229393
+              ],
+              [
+                0.3865493529172211,
+                0.7140291589229393
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.435,
+                0.686
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "PA finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "thumbnail": "3025bbd4cdb7e10e50aa0e99266ff3e840d0a197a6012c712b9baa5c53e3df76"
+        }
+      ]
+    },
+    "UE02": {
+      "title": "Oblique finger",
+      "region": "Fingers",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE02/UE02-F16-5.jpeg",
+          "width": 1650,
+          "height": 2432,
+          "orientation": 1,
+          "sha256": "d9e000fa45a13921fe6c65296d04715c144b37fa668a248c62a0331bdc9b74f3",
+          "id": "UE02-UE02-F16-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "d9e000fa45a13921fe6c65296d04715c144b37fa668a248c62a0331bdc9b74f3",
+          "alt": "Oblique finger · Supported hand positioning illustration",
+          "caption": "Oblique finger · Supported hand",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.43723537130138035,
+                0.5155431803290723
+              ]
+            },
+            "field": [
+              [
+                0.3952121181323495,
+                0.368465626717765
+              ],
+              [
+                0.5590857184639201,
+                0.3804504540083325
+              ],
+              [
+                0.48347146039394023,
+                0.6773652754661441
+              ],
+              [
+                0.30421998573892856,
+                0.6630143324158698
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3664,
+                0.6355
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "e7b5cef558351a6d3d8662cc80a05a89d672b678a2a58d68f680f3234b6075e1"
+        },
+        {
+          "path": "01-upper-extremity/UE02/UE02-F16-6.jpeg",
+          "width": 2486,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "06b8025ead6861a293f49a328bc8bc682cba30e4f57e79b6da24ba261abf221b",
+          "id": "UE02-UE02-F16-6",
+          "revision": 5,
+          "status": "approved",
+          "overlayHash": "06b8025ead6861a293f49a328bc8bc682cba30e4f57e79b6da24ba261abf221b",
+          "alt": "Oblique finger · Step support positioning illustration",
+          "caption": "Oblique finger · Step support",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.5019,
+                0
+              ],
+              "target": [
+                0.5362349970646662,
+                0.4566489006698731
+              ]
+            },
+            "field": [
+              [
+                0.29400638312630145,
+                1.0628303792614702e-13
+              ],
+              [
+                0.7784636110030307,
+                1.0628303792614702e-13
+              ],
+              [
+                0.7784636110030307,
+                0.91329780133964
+              ],
+              [
+                0.29400638312630145,
+                0.91329780133964
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.7186,
+                0.8132
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "9f19ea63e75b3de006377271c71b5e470b06ac62176feb35cda7fbc35f4bc51d"
+        },
+        {
+          "path": "01-upper-extremity/UE02/UE02-F16-7.jpeg",
+          "width": 1664,
+          "height": 2490,
+          "orientation": 1,
+          "sha256": "4c415deb9ede5b8ff5529911383ea3adb5f68315bd91e20720bceb0bcd9460de",
+          "id": "UE02-UE02-F16-7",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "4c415deb9ede5b8ff5529911383ea3adb5f68315bd91e20720bceb0bcd9460de",
+          "alt": "Oblique finger · Spread digits positioning illustration",
+          "caption": "Oblique finger · Spread digits",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.5513,
+                0.5431
+              ]
+            },
+            "field": [
+              [
+                0.3936982516621522,
+                0.36433970150650663
+              ],
+              [
+                0.7089017483378478,
+                0.36433970150650663
+              ],
+              [
+                0.7089017483378478,
+                0.7218602984934934
+              ],
+              [
+                0.3936982516621522,
+                0.7218602984934934
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.4864,
+                0.6931
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "6e134827172eb6fb5bf56dba6a771192d301a1d1b622b5292883dad5d39d0084"
+        },
+        {
+          "path": "01-upper-extremity/UE02/UE02-F16-8.jpeg",
+          "width": 1646,
+          "height": 2432,
+          "orientation": 1,
+          "sha256": "984a7173b8cc7e4da34b1785091f06ba97fd3895f62d4b4cb555d684d32b3798",
+          "id": "UE02-UE02-F16-8",
+          "revision": 5,
+          "status": "approved",
+          "overlayHash": "984a7173b8cc7e4da34b1785091f06ba97fd3895f62d4b4cb555d684d32b3798",
+          "alt": "Oblique finger · Isolated index positioning illustration",
+          "caption": "Oblique finger · Isolated index",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.47734415089988674,
+                0.6298581779246709
+              ]
+            },
+            "field": [
+              [
+                0.0735391999389555,
+                0.6076298681321105
+              ],
+              [
+                0.8051627787741739,
+                0.41373369815425265
+              ],
+              [
+                0.9230351007746833,
+                0.654392192383835
+              ],
+              [
+                0.18067439419509745,
+                0.8254468095018462
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3136,
+                0.7684
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "aead1c05b5c68b53a196a9894ab922e5e593fbf2d81a386c1fd8f00ef668196f"
+        }
+      ]
+    },
+    "UE03": {
+      "title": "Lateral finger",
+      "region": "Fingers",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE03/UE03-F19-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "654d8a846453586e120ce81f2524e991bdffd1125a8ba981421fb8964c47f0fa",
+          "id": "UE03-UE03-F19-5",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "654d8a846453586e120ce81f2524e991bdffd1125a8ba981421fb8964c47f0fa",
+          "alt": "Lateral finger · Lower support edge positioning illustration",
+          "caption": "Lateral finger · Lower support edge",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.5175,
+                0.0095
+              ],
+              "target": [
+                0.525,
+                0.584
+              ]
+            },
+            "field": [
+              [
+                0.3777496238589113,
+                0.212849064643449
+              ],
+              [
+                0.9999999999985039,
+                0.7046601941758031
+              ],
+              [
+                0.6748795146363626,
+                0.9319288829726398
+              ],
+              [
+                0.03842091348737836,
+                0.41802456393786425
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5196,
+                0.7566
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "thumbnail": "0d54186d9056b78fd2fc757bf86161026ae8d9ecefd8b151a8c5843cd5413e27"
+        },
+        {
+          "path": "01-upper-extremity/UE03/UE03-F19-6.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "56854f53087ec20b99e17d34d3d2cdbbd642a04521720e30617154204a25c7b5",
+          "id": "UE03-UE03-F19-6",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "56854f53087ec20b99e17d34d3d2cdbbd642a04521720e30617154204a25c7b5",
+          "alt": "Lateral finger · Horizontal extension positioning illustration",
+          "caption": "Lateral finger · Horizontal extension",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.5077864228235379,
+                0.6327154333640143
+              ]
+            },
+            "field": [
+              [
+                0.22498941031213737,
+                0.38845599515870366
+              ],
+              [
+                0.9715365711491322,
+                0.6119865872686365
+              ],
+              [
+                0.8200842208830318,
+                0.9024554989656348
+              ],
+              [
+                0.038125295133145914,
+                0.6537084902245385
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.6566,
+                0.818
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "8cfc3904a5ce64fba6d0ffa5933aa97ce639e7a70a1a76d27c7af76df1735aa1"
+        },
+        {
+          "path": "01-upper-extremity/UE03/UE03-F19-7.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "8df4051beb11071539ba36cd4c0b28f779f5fa2e5886012111c9f5ba911b715d",
+          "id": "UE03-UE03-F19-7",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "8df4051beb11071539ba36cd4c0b28f779f5fa2e5886012111c9f5ba911b715d",
+          "alt": "Lateral finger · Oblique support edge positioning illustration",
+          "caption": "Lateral finger · Oblique support edge",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.471,
+                0
+              ],
+              "target": [
+                0.492740803478228,
+                0.5949121761956617
+              ]
+            },
+            "field": [
+              [
+                0.4830156490924651,
+                0.2468143231285176
+              ],
+              [
+                0.9578081951024475,
+                0.7171841651140063
+              ],
+              [
+                0.5025636996303556,
+                0.9465085545999761
+              ],
+              [
+                1.1796119636642288e-13,
+                0.46536450386353423
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5104,
+                0.8253
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "17782f0943d4045d3cc4e687cc3dbe7530e52b8fa7f6e2a37fed0cc1106ab92f"
+        },
+        {
+          "path": "01-upper-extremity/UE03/UE03-F19-8.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "654c2a485b0f47f6e0df6cf1d0aea91006ea826d8e5c440ffd6b741259facc1f",
+          "id": "UE03-UE03-F19-8",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "654c2a485b0f47f6e0df6cf1d0aea91006ea826d8e5c440ffd6b741259facc1f",
+          "alt": "Lateral finger · Straight extension positioning illustration",
+          "caption": "Lateral finger · Straight extension",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.505,
+                0
+              ],
+              "target": [
+                0.4894308867834548,
+                0.5144436351565709
+              ]
+            },
+            "field": [
+              [
+                0.3557507332104254,
+                0.35428646130247377
+              ],
+              [
+                0.6234372470456799,
+                0.35428646130247377
+              ],
+              [
+                0.6462355500695419,
+                0.7023054160403248
+              ],
+              [
+                0.33224358831410494,
+                0.7023054160403248
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.39,
+                0.6321
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral finger",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "02373d58376ba8864bfb69474e276e00788147f09ba97d7ae23272c2c1b084a2"
+        }
+      ]
+    },
+    "UE04": {
+      "title": "AP thumb",
+      "region": "Thumb",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE04/UE04-TH08-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "32b3f9b0f5804f477b04bcd4a8d4cf4f8cbc5ded7828bfe3de7153cc8a3b068b",
+          "id": "UE04-UE04-TH08-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "32b3f9b0f5804f477b04bcd4a8d4cf4f8cbc5ded7828bfe3de7153cc8a3b068b",
+          "alt": "AP thumb · Palm visible positioning illustration",
+          "caption": "AP thumb · Palm visible",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.468,
+                0.548
+              ]
+            },
+            "field": [
+              [
+                0.3635628823142889,
+                0.3549697597837103
+              ],
+              [
+                0.6041516519775855,
+                0.3549697597837103
+              ],
+              [
+                0.5843002703932239,
+                0.7629568049051487
+              ],
+              [
+                0.3163826986959853,
+                0.7629568049051487
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3731,
+                0.6897
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "AP thumb",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "f7a7faca7b0a5ead35f93c9113568749961ab6850d8cd29087583f9d8c6ece33"
+        }
+      ]
+    },
+    "UE05": {
+      "title": "Oblique thumb",
+      "region": "Thumb",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE05/UE05-TH12-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "e772970591c0b33eadbd003f3607031600496598e9cca2288f0317b5aeefa891",
+          "id": "UE05-UE05-TH12-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "e772970591c0b33eadbd003f3607031600496598e9cca2288f0317b5aeefa891",
+          "alt": "Oblique thumb · Support on table positioning illustration",
+          "caption": "Oblique thumb · Support on table",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.47214118094449103,
+                0.5191858435431201
+              ]
+            },
+            "field": [
+              [
+                0.3400998574480007,
+                0.3625649214323021
+              ],
+              [
+                0.552309725237405,
+                0.3577925789547334
+              ],
+              [
+                0.614944084892219,
+                0.6885716229653495
+              ],
+              [
+                0.3834689920989813,
+                0.6976984280262055
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5216,
+                0.4016
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "Oblique thumb",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "6a6131525006e90a7918a3241a8ddef9aebccf709a227d35f6e3ec2c8129c529"
+        }
+      ]
+    },
+    "UE06": {
+      "title": "Lateral thumb",
+      "region": "Thumb",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE06/UE06-TH16-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "0f147c3e9824dc80de46d423386af0be745afaa6317c1079526692609397bf5b",
+          "id": "UE06-UE06-TH16-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "0f147c3e9824dc80de46d423386af0be745afaa6317c1079526692609397bf5b",
+          "alt": "Lateral thumb · Profile positioning illustration",
+          "caption": "Lateral thumb · Profile",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.5263666182058145,
+                0.5012565817312936
+              ]
+            },
+            "field": [
+              [
+                0.3823468241847741,
+                0.3216906977421331
+              ],
+              [
+                0.6026087626600545,
+                0.32782052780927723
+              ],
+              [
+                0.6810992930449893,
+                0.6941794346513899
+              ],
+              [
+                0.4437506701155466,
+                0.6891917995871104
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.4877,
+                0.6522
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral thumb",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "551a028bf31175ea71f6240c857af2e093b5afabc8531017710846f7ed648249"
+        }
+      ]
+    },
+    "UE07": {
+      "title": "PA hand",
+      "region": "Hand",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE07/UE07-TH19-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "89f2ce589ce65c2c636fff9b054c5c81e88f1123a5052f0835516e335c5a56b3",
+          "id": "UE07-UE07-TH19-5",
+          "revision": 6,
+          "status": "approved",
+          "overlayHash": "89f2ce589ce65c2c636fff9b054c5c81e88f1123a5052f0835516e335c5a56b3",
+          "alt": "PA hand · Third MCP positioning illustration",
+          "caption": "PA hand · Third MCP",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.47,
+                0.501
+              ]
+            },
+            "field": [
+              [
+                0.27075189760234586,
+                0.28350151299393284
+              ],
+              [
+                0.6714574419526371,
+                0.282006345252324
+              ],
+              [
+                0.707914393692735,
+                0.7607064666737066
+              ],
+              [
+                0.228158052241915,
+                0.7638934999745055
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3162,
+                0.3921
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "PA hand",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "fda87d25c0aef0815215dc12da0738331f87d303bbfc8b2b9cb50fe5678236ce"
+        }
+      ]
+    },
+    "UE08": {
+      "title": "Oblique hand",
+      "region": "Hand",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE08/UE08-TH24-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "990703059a9ad3454a9ec472479d0acc93badbdb953e9142cfe037d9efd0059a",
+          "id": "UE08-UE08-TH24-5",
+          "revision": 7,
+          "status": "approved",
+          "overlayHash": "990703059a9ad3454a9ec472479d0acc93badbdb953e9142cfe037d9efd0059a",
+          "alt": "Oblique hand · Raised digits positioning illustration",
+          "caption": "Oblique hand · Raised digits",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.4722,
+                0
+              ],
+              "target": [
+                0.4901602100728764,
+                0.4565493404946632
+              ]
+            },
+            "field": [
+              [
+                0.2836172796890708,
+                0.3096310307891012
+              ],
+              [
+                0.7115387536845464,
+                0.30258843423935167
+              ],
+              [
+                0.7938728483187141,
+                0.7481586514635264
+              ],
+              [
+                0.30528639002479074,
+                0.7581447574828608
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3113,
+                0.4448
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "Oblique hand",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "thumbnail": "fdc1bbdba3e5cd878a69319d3b1b253aa851ed6e97f19d4dcadd0b73d5d5847f"
+        },
+        {
+          "path": "01-upper-extremity/UE08/UE08-TH24-6.jpeg",
+          "width": 2304,
+          "height": 1728,
+          "orientation": 1,
+          "sha256": "8ab137b65b9ca5df7866390a1d4c24ec46fc8bcd2baa3208993f1f79f0daae8a",
+          "id": "UE08-UE08-TH24-6",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "8ab137b65b9ca5df7866390a1d4c24ec46fc8bcd2baa3208993f1f79f0daae8a",
+          "alt": "Oblique hand · Step support positioning illustration",
+          "caption": "Oblique hand · Step support",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.5260270254401516,
+                0.44735327445262907
+              ]
+            },
+            "field": [
+              [
+                0.2761625781082071,
+                0.26949882752775906
+              ],
+              [
+                0.7740458441522285,
+                0.28599578604951115
+              ],
+              [
+                0.8541707364423918,
+                0.6809271936530836
+              ],
+              [
+                0.20377978842965544,
+                0.6570027078257503
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.7297,
+                0.6402
+              ],
+              "rotation": 0,
+              "side": "L",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique hand",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "5b85f4d174bba0b40d0223cf9e0a8580e2a61d422e1ea8b54ac0fb7afa1b684b"
+        }
+      ]
+    },
+    "UE09": {
+      "title": "Lateral hand",
+      "region": "Hand",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE09/UE09-TH27-5.jpeg",
+          "width": 2048,
+          "height": 2048,
+          "orientation": 1,
+          "sha256": "5db1cb8e3b5395270b6510ae7bcdc57c19dfa48c8dac14d77e1e8a34a766bf90",
+          "id": "UE09-UE09-TH27-5",
+          "revision": 5,
+          "status": "approved",
+          "overlayHash": "5db1cb8e3b5395270b6510ae7bcdc57c19dfa48c8dac14d77e1e8a34a766bf90",
+          "alt": "Lateral hand · Fan support positioning illustration",
+          "caption": "Lateral hand · Fan support",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.4538,
+                0.3945
+              ]
+            },
+            "field": [
+              [
+                0.2312025009399315,
+                0.2954048917112943
+              ],
+              [
+                0.6715305884470599,
+                0.2954048917112943
+              ],
+              [
+                0.6715305884470599,
+                0.7631133745985184
+              ],
+              [
+                0.2312025009399315,
+                0.7631133745985184
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.6079,
+                0.6365
+              ],
+              "rotation": 0,
+              "side": "L",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral hand",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "separate",
+            "anchor": [
+              0.4513665446934957,
+              0.5292591331549064
+            ]
+          },
+          "thumbnail": "b7563d08eb4fbb12bb5e0d7ba106b9c2fceaf705f27a862fab4206355202d1c0"
+        }
+      ]
+    },
+    "UE10": {
+      "title": "PA wrist",
+      "region": "Wrist",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE10/UE10-W13-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "23ef839f661c0cb7badcf24607fbbeada109793cfe20cd3a128eb6234e6d5771",
+          "id": "UE10-UE10-W13-5",
+          "revision": 5,
+          "status": "approved",
+          "overlayHash": "23ef839f661c0cb7badcf24607fbbeada109793cfe20cd3a128eb6234e6d5771",
+          "alt": "PA wrist · Dorsal view positioning illustration",
+          "caption": "PA wrist · Dorsal view",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.5109952910244833,
+                0.39995659157259417
+              ]
+            },
+            "field": [
+              [
+                0.31943452517451915,
+                0.24206076226614476
+              ],
+              [
+                0.6875933767307577,
+                0.23701998834019422
+              ],
+              [
+                0.738135363052407,
+                0.5871790109570818
+              ],
+              [
+                0.29929489965309125,
+                0.5952800150121651
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3591,
+                0.4527
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.053
+            },
+            "shade": 45
+          },
+          "method": "PA wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "28e8ac92623f16c50b8648b43491be28356ae732781d211dd996af3e81e2040a"
+        }
+      ]
+    },
+    "UE11": {
+      "title": "Oblique wrist",
+      "region": "Wrist",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE11/UE11-W17-5.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "5909a91219d0132008b1ecadc5796d173fc0ead9e7874f971d5f211b248870a5",
+          "id": "UE11-UE11-W17-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "5909a91219d0132008b1ecadc5796d173fc0ead9e7874f971d5f211b248870a5",
+          "alt": "Oblique wrist · Wedge positioning illustration",
+          "caption": "Oblique wrist · Wedge",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.4232385701556364,
+                0.4976837519376328
+              ]
+            },
+            "field": [
+              [
+                0.1766994707475045,
+                0.35340378195887256
+              ],
+              [
+                0.5363529676890384,
+                0.16296117272014657
+              ],
+              [
+                0.7171262583437459,
+                0.669673131840061
+              ],
+              [
+                0.29016912551823426,
+                0.8914563281555885
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3848,
+                0.8039
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Oblique wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "27aab2c1e2786ffbcd47bb7c4025f717153e6879120a8c655076ac693aba074f"
+        }
+      ]
+    },
+    "UE12": {
+      "title": "Lateral wrist",
+      "region": "Wrist",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE12/UE12-W20-5.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "ed7391323005af92d273dce5b543819fbb3f53da10b370abb177f583b91a5441",
+          "id": "UE12-UE12-W20-5",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "ed7391323005af92d273dce5b543819fbb3f53da10b370abb177f583b91a5441",
+          "alt": "Lateral wrist · Arm support positioning illustration",
+          "caption": "Lateral wrist · Arm support",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.400291586851478,
+                0.42240734331891727
+              ]
+            },
+            "field": [
+              [
+                0.3393828417892818,
+                0.24096523078329693
+              ],
+              [
+                0.578278146566443,
+                0.3852713352961915
+              ],
+              [
+                0.45269399643253005,
+                0.7415259350517385
+              ],
+              [
+                0.20742793490386158,
+                0.5261260690749751
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.396,
+                0.6538
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "asymmetric"
+          },
+          "thumbnail": "89523fdb72fd6a475099a06b6a9424bb6d7b41b26c53d3b78ced551d9028adff"
+        },
+        {
+          "path": "01-upper-extremity/UE12/UE12-W20-6.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "7da473d5d0555af4772bd35fac7124bd83c27ca2796aa63172c615215ced9a04",
+          "id": "UE12-UE12-W20-6",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "7da473d5d0555af4772bd35fac7124bd83c27ca2796aa63172c615215ced9a04",
+          "alt": "Lateral wrist · Side detail positioning illustration",
+          "caption": "Lateral wrist · Side detail",
+          "layers": {
+            "cr": {
+              "mode": "point",
+              "target": [
+                0.5471232130181315,
+                0.3520629159291316
+              ]
+            },
+            "field": [
+              [
+                0.34657173083248155,
+                0.18292780561907793
+              ],
+              [
+                0.7481572460535049,
+                0.18216954118595777
+              ],
+              [
+                0.7689455705866987,
+                0.5391368208822025
+              ],
+              [
+                0.3227951069352944,
+                0.5416420554246411
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.7111,
+                0.4978
+              ],
+              "rotation": 0,
+              "side": "L",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "5f0b163c8955a21f35bcd894621980c5df5dc5010395085a8536955aa650c22a"
+        }
+      ]
+    },
+    "UE13": {
+      "title": "Stecher wrist",
+      "region": "Wrist",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE13/UE13-W24-5.jpeg",
+          "width": 2688,
+          "height": 1512,
+          "orientation": 1,
+          "sha256": "ca848760f73fa550b614ad3ea48f8a21c6632fa5199d58dc75fc66284d98050f",
+          "id": "UE13-UE13-W24-5",
+          "revision": 2,
+          "status": "approved",
+          "overlayHash": "ca848760f73fa550b614ad3ea48f8a21c6632fa5199d58dc75fc66284d98050f",
+          "alt": "Stecher wrist · Elevated receptor profile positioning illustration",
+          "caption": "Stecher wrist · Elevated receptor profile",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.6492419023401428,
+                0.45609987135162194
+              ]
+            },
+            "field": [
+              [
+                0.49203051429409994,
+                0.3487419049424418
+              ],
+              [
+                0.8064532903861856,
+                0.3487419049424418
+              ],
+              [
+                0.8064532903861856,
+                0.5634578377608022
+              ],
+              [
+                0.49203051429409994,
+                0.5634578377608022
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5384,
+                0.5377
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Stecher wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "f47648f41f5d30538a96ae37cbdad4958a897eda0ba798468f85e0b6e7e50b0e"
+        },
+        {
+          "path": "01-upper-extremity/UE13/UE13-W24-6.jpeg",
+          "width": 1728,
+          "height": 2304,
+          "orientation": 1,
+          "sha256": "5171a6f57517ae0e04eaa0e4f409ca94a7fe1871e80b202ec2ad6fa9597c74cd",
+          "id": "UE13-UE13-W24-6",
+          "revision": 5,
+          "status": "approved",
+          "overlayHash": "5171a6f57517ae0e04eaa0e4f409ca94a7fe1871e80b202ec2ad6fa9597c74cd",
+          "alt": "Stecher wrist · Table overview positioning illustration",
+          "caption": "Stecher wrist · Table overview",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.4415,
+                0.7223
+              ]
+            },
+            "field": [
+              [
+                0.4102436799257834,
+                0.6456962103627183
+              ],
+              [
+                0.548303869909234,
+                0.7212026269542151
+              ],
+              [
+                0.47275632007421686,
+                0.7989037896372818
+              ],
+              [
+                0.3346961300907658,
+                0.723397373045785
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5159,
+                0.7238
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Stecher wrist",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "280a518dce9eeb19169af36173d7969a3e8ff268be5042fb78565cf2926f4839"
+        }
+      ]
+    },
+    "UE14": {
+      "title": "Gaynor-Hart",
+      "region": "Wrist",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE14/UE14-W29-4.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "b195b11bc61e92201937d853dd47084f953bcdaba11c7900256059ce146e800d",
+          "id": "UE14-UE14-W29-4",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "b195b11bc61e92201937d853dd47084f953bcdaba11c7900256059ce146e800d",
+          "alt": "Gaynor-Hart · Wrist extension positioning illustration",
+          "caption": "Gaynor-Hart · Wrist extension",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.8926,
+                0
+              ],
+              "target": [
+                0.5177673532084253,
+                0.5922350254574341
+              ]
+            },
+            "field": [
+              [
+                0.29424872465935825,
+                0.2820700017521733
+              ],
+              [
+                0.7412859817574923,
+                0.2820700017521733
+              ],
+              [
+                0.7412859817574923,
+                0.9024000491626948
+              ],
+              [
+                0.29424872465935825,
+                0.9024000491626948
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3407,
+                0.8605
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Gaynor-Hart",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "a2411a3c44911e0a74b06491c7cd54551811f97d42ea17ef0797f483ccfcb20a"
+        }
+      ]
+    },
+    "UE15": {
+      "title": "AP forearm",
+      "region": "Forearm",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE15/UE15-FA03-5.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "ed0bc8523e758228141fb436b69002df4155c66ee51c5cb01a0ca84a9680c602",
+          "id": "UE15-UE15-FA03-5",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "ed0bc8523e758228141fb436b69002df4155c66ee51c5cb01a0ca84a9680c602",
+          "alt": "AP forearm · Supination positioning illustration",
+          "caption": "AP forearm · Supination",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.5538365701165961,
+                0.5538113687574776
+              ]
+            },
+            "field": [
+              [
+                0.2038365701165962,
+                0.3834330845031269
+              ],
+              [
+                0.9038365701165961,
+                0.3834330845031269
+              ],
+              [
+                0.9038365701165961,
+                0.7241896530118284
+              ],
+              [
+                0.2038365701165962,
+                0.7241896530118284
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.4235,
+                0.6722
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "AP forearm",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "e996fbeb96b8a511aa4a0d39d9c9430fdfe74b197c2144c81f9f6c855e68fcb3"
+        }
+      ]
+    },
+    "UE16": {
+      "title": "Lateral forearm",
+      "region": "Forearm",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE16/UE16-FA06-5.jpeg",
+          "width": 2688,
+          "height": 1512,
+          "orientation": 1,
+          "sha256": "6d4227db880b8479177277791d6270bcceba7e810825c1cf0f832f4147531151",
+          "id": "UE16-UE16-FA06-5",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "6d4227db880b8479177277791d6270bcceba7e810825c1cf0f832f4147531151",
+          "alt": "Lateral forearm · Flexed elbow positioning illustration",
+          "caption": "Lateral forearm · Flexed elbow",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.503,
+                0.501
+              ]
+            },
+            "field": [
+              [
+                0.4112749723028842,
+                0.06307836317295284
+              ],
+              [
+                0.7809850041929187,
+                0.7054390307389782
+              ],
+              [
+                0.594795832876667,
+                0.9392596810980965
+              ],
+              [
+                0.2330683983452985,
+                0.3024836981285164
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5286,
+                0.7394
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Lateral forearm",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "6caf05adfaf6db8bcfa1c1b9efc54a61c9d24dca36b3477176aeb137a2abd377"
+        }
+      ]
+    },
+    "UE17": {
+      "title": "AP elbow",
+      "region": "Elbow",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE17/UE17-E10-5.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "eb58aa212fc75b6bfcb447f2abfc05112c205a840f8a7f426f3a12594d15c182",
+          "id": "UE17-UE17-E10-5",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "eb58aa212fc75b6bfcb447f2abfc05112c205a840f8a7f426f3a12594d15c182",
+          "alt": "AP elbow · Extended arm positioning illustration",
+          "caption": "AP elbow · Extended arm",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.6679363780719259,
+                0.5816986100891386
+              ]
+            },
+            "field": [
+              [
+                0.4947645493762964,
+                0.38196251238036555
+              ],
+              [
+                0.8411082067675553,
+                0.38196251238036555
+              ],
+              [
+                0.8411082067675553,
+                0.7814347077979116
+              ],
+              [
+                0.4947645493762964,
+                0.7814347077979116
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.7698,
+                0.7431
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "AP elbow",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "a1219a8212a96053b1e226384e8fc181685960e8dd935e43ad24280056330f8c"
+        }
+      ]
+    },
+    "UE18": {
+      "title": "External oblique elbow",
+      "region": "Elbow",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE18/UE18-E14-3.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "0f090d8e6d3db2d23fc7c11268d9ede65004232dbc55e6822ede150faedc1500",
+          "id": "UE18-UE18-E14-3",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "0f090d8e6d3db2d23fc7c11268d9ede65004232dbc55e6822ede150faedc1500",
+          "alt": "External oblique elbow · Supported hand positioning illustration",
+          "caption": "External oblique elbow · Supported hand",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.492,
+                0.642
+              ]
+            },
+            "field": [
+              [
+                0.38524529263771645,
+                0.4961217154913952
+              ],
+              [
+                0.6560863541983417,
+                0.5042399272577949
+              ],
+              [
+                0.6155570568472435,
+                0.8108383766595014
+              ],
+              [
+                0.32517943632015117,
+                0.7820556012089388
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.5409,
+                0.7431
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "External oblique elbow",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "10288cd9de3d34e5086f31b1145d623108e955c0ed85a237f7b4e4c32531b6c5"
+        }
+      ]
+    },
+    "UE19": {
+      "title": "Internal oblique elbow",
+      "region": "Elbow",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE19/UE19-E20-4.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "494f87eb2cfe12fb30cfa2f2ac562efa39798e9209a11d48fd640aeb2c9d7dc0",
+          "id": "UE19-UE19-E20-4",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "494f87eb2cfe12fb30cfa2f2ac562efa39798e9209a11d48fd640aeb2c9d7dc0",
+          "alt": "Internal oblique elbow · Pronated hand positioning illustration",
+          "caption": "Internal oblique elbow · Pronated hand",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.7307,
+                0.4655
+              ]
+            },
+            "field": [
+              [
+                0.570450266588322,
+                0.38467593069348593
+              ],
+              [
+                0.8794473398870741,
+                0.37392296605603703
+              ],
+              [
+                0.9056405619210497,
+                0.6961002634175557
+              ],
+              [
+                0.5664069003074818,
+                0.7146400341793419
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.6037,
+                0.6736
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Internal oblique elbow",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "separate",
+            "anchor": [
+              0.7318191561160732,
+              0.5346032986494079
+            ]
+          },
+          "thumbnail": "2c866ccb7c6bb56bbbf3e8586d7359c8fe73008d146487eafa6ad09c2e4b1c99"
+        }
+      ]
+    },
+    "UE20": {
+      "title": "Lateral elbow",
+      "region": "Elbow",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE20/UE20-E17-5.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "f1b8966f3e7d5def1e224842f48c3a20bf7d9ce9fa9fdc93971fe2f430b5393c",
+          "id": "UE20-UE20-E17-5",
+          "revision": 4,
+          "status": "approved",
+          "overlayHash": "f1b8966f3e7d5def1e224842f48c3a20bf7d9ce9fa9fdc93971fe2f430b5393c",
+          "alt": "Lateral elbow · Flexion positioning illustration",
+          "caption": "Lateral elbow · Flexion",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.4664,
+                0.2396
+              ]
+            },
+            "field": [
+              [
+                0.23010163580927206,
+                0.10480059410343467
+              ],
+              [
+                0.6961683945380589,
+                0.10480059410343467
+              ],
+              [
+                0.6961683945380589,
+                0.4585479890931907
+              ],
+              [
+                0.23010163580927206,
+                0.4585479890931907
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.263,
+                0.3609
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 39
+          },
+          "method": "Lateral elbow",
+          "direction": "",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "separate",
+            "anchor": [
+              0.4631350151736655,
+              0.2816742915983127
+            ]
+          },
+          "thumbnail": "48437540e302944f8c62ecaf7360123120980e3c8d9e255b9f149c98684e7d3f"
+        }
+      ]
+    },
+    "UE21": {
+      "title": "Coyle (for radial head)",
+      "region": "Elbow",
+      "images": [
+        {
+          "path": "01-upper-extremity/UE21/UE21-E25-4.jpeg",
+          "width": 2688,
+          "height": 1512,
+          "orientation": 1,
+          "sha256": "240ace2e5271c2effb17e439e79e95e32dbf073880d2a3f2d1427d46ef23fb0b",
+          "id": "UE21-UE21-E25-4",
+          "revision": 3,
+          "status": "approved",
+          "overlayHash": "240ace2e5271c2effb17e439e79e95e32dbf073880d2a3f2d1427d46ef23fb0b",
+          "alt": "Coyle · Radial head direction positioning illustration",
+          "caption": "Coyle · Radial head direction",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.3778,
+                0.4254
+              ]
+            },
+            "field": [
+              [
+                0.22185839667119495,
+                0.18253149437525118
+              ],
+              [
+                0.533741603328805,
+                0.18253149437525118
+              ],
+              [
+                0.533741603328805,
+                0.6682685056247488
+              ],
+              [
+                0.22185839667119495,
+                0.6682685056247488
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.4898,
+                0.2186
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "Coyle (for radial head)",
+          "direction": "Toward shoulder (pending protocol check)",
+          "axis": "",
+          "angle": "",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "83406bb9e4d8eaa06cf6556c91b6776f2118fa2ab3fd714894212db78284a7ae"
+        }
+      ]
+    },
+    "HS01": {
+      "title": "AP humerus",
+      "region": "Humerus",
+      "images": [
+        {
+          "path": "02-humerus-shoulder/HS01/HS01-REF-Fig-5.25-supine.jpeg",
+          "width": 2496,
+          "height": 1664,
+          "orientation": 1,
+          "sha256": "6e7e4e5d605aabbbe67ff1b54927d64140f4c99905b5e06a6e876d9c7ef2308c",
+          "id": "HS01-HS01-REF-Fig-5-dot-25-supine",
+          "revision": 1,
+          "status": "approved",
+          "overlayHash": "6e7e4e5d605aabbbe67ff1b54927d64140f4c99905b5e06a6e876d9c7ef2308c",
+          "alt": "AP humerus · Supine positioning illustration",
+          "caption": "AP humerus · Supine",
+          "layers": {
+            "cr": {
+              "mode": "beam",
+              "start": [
+                0.3916,
+                0.0141
+              ],
+              "target": [
+                0.4015066453042731,
+                0.5614053081449493
+              ]
+            },
+            "field": [
+              [
+                0.2635953311838548,
+                0.42997867642822524
+              ],
+              [
+                0.6160109681162933,
+                0.5300396060259553
+              ],
+              [
+                0.5954900919804821,
+                0.7462675231710065
+              ],
+              [
+                0.17306832432923847,
+                0.5948084966417387
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.2364,
+                0.5963
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.054
+            },
+            "shade": 45
+          },
+          "method": "AP humerus",
+          "direction": "Perpendicular to receptor",
+          "axis": "IR normal",
+          "angle": "0",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "00eb68d90e82c6062eb1ee2e4ce83876313156ac1e2f930f9182109761cb7960"
+        },
+        {
+          "path": "02-humerus-shoulder/HS01/HS01-REF-Fig-5.26-erect.jpeg",
+          "width": 1664,
+          "height": 2496,
+          "orientation": 1,
+          "sha256": "c841a0d911a3d149252b9daf10e038a4a75e1508b0ce2763e871d81424f93faf",
+          "id": "HS01-HS01-REF-Fig-5-dot-26-erect",
+          "revision": 1,
+          "status": "approved",
+          "overlayHash": "c841a0d911a3d149252b9daf10e038a4a75e1508b0ce2763e871d81424f93faf",
+          "alt": "AP humerus · Erect positioning illustration",
+          "caption": "AP humerus · Erect",
+          "layers": {
+            "cr": {
+              "mode": "precision",
+              "target": [
+                0.456,
+                0.462
+              ]
+            },
+            "field": [
+              [
+                0.3727031747284197,
+                0.2840337413132842
+              ],
+              [
+                0.5580031048763519,
+                0.28473801432638857
+              ],
+              [
+                0.5392164070939279,
+                0.6397944427482267
+              ],
+              [
+                0.35272402161694955,
+                0.64147399760778
+              ]
+            ],
+            "marker": {
+              "at": [
+                0.3919,
+                0.3103
+              ],
+              "rotation": 0,
+              "side": "R",
+              "size": 0.05
+            },
+            "shade": 45
+          },
+          "method": "AP humerus",
+          "direction": "Perpendicular to receptor",
+          "axis": "IR normal",
+          "angle": "0",
+          "collimation": {
+            "mode": "symmetric"
+          },
+          "thumbnail": "e982d539f67f99d0ddf002026cd9ecfe64f8c8e381169057c32fe2886a9b424b"
+        }
+      ]
+    },
+    "HS02": {
+      "title": "Lateral humerus",
+      "region": "Humerus",
+      "images": []
+    },
+    "HS03": {
+      "title": "AP shoulder internal rotation",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS04": {
+      "title": "AP shoulder external rotation",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS05": {
+      "title": "AP shoulder neutral rotation",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS06": {
+      "title": "Transthoracic lateral shoulder (Lawrence)",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS07": {
+      "title": "Scap Y for dislocation (PA oblique)",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS08": {
+      "title": "Grashey",
+      "region": "Shoulder",
+      "images": []
+    },
+    "HS09": {
+      "title": "AP scapula",
+      "region": "Scapula",
+      "images": []
+    },
+    "HS10": {
+      "title": "Lateral scapula for scapular body",
+      "region": "Scapula",
+      "images": []
+    },
+    "HS11": {
+      "title": "Lateral scapula for acromion and coracoid",
+      "region": "Scapula",
+      "images": []
+    },
+    "HS12": {
+      "title": "AP clavicle",
+      "region": "Clavicle",
+      "images": []
+    },
+    "HS13": {
+      "title": "AP Axial clavicle",
+      "region": "Clavicle",
+      "images": []
+    },
+    "HS14": {
+      "title": "AC joints with weights",
+      "region": "AC Joints",
+      "images": []
+    },
+    "HS15": {
+      "title": "AC joints without weights",
+      "region": "AC Joints",
+      "images": []
+    },
+    "LE01": {
+      "title": "AP toe",
+      "region": "Toes",
+      "images": []
+    },
+    "LE02": {
+      "title": "Oblique toe",
+      "region": "Toes",
+      "images": []
+    },
+    "LE03": {
+      "title": "Lateral toe",
+      "region": "Toes",
+      "images": []
+    },
+    "LE04": {
+      "title": "AP foot",
+      "region": "Foot",
+      "images": []
+    },
+    "LE05": {
+      "title": "Oblique foot",
+      "region": "Foot",
+      "images": []
+    },
+    "LE06": {
+      "title": "Lateral foot",
+      "region": "Foot",
+      "images": []
+    },
+    "LE07": {
+      "title": "Axial calcaneus",
+      "region": "Calcaneus",
+      "images": []
+    },
+    "LE08": {
+      "title": "Lateral calcaneus",
+      "region": "Calcaneus",
+      "images": []
+    },
+    "LE09": {
+      "title": "AP ankle",
+      "region": "Ankle",
+      "images": []
+    },
+    "LE10": {
+      "title": "Mortise ankle",
+      "region": "Ankle",
+      "images": []
+    },
+    "LE11": {
+      "title": "Oblique ankle",
+      "region": "Ankle",
+      "images": []
+    },
+    "LE12": {
+      "title": "Lateral ankle",
+      "region": "Ankle",
+      "images": []
+    },
+    "LE13": {
+      "title": "AP tib/fib",
+      "region": "Tibia and Fibula",
+      "images": []
+    },
+    "LE14": {
+      "title": "Lateral tib/fib",
+      "region": "Tibia and Fibula",
+      "images": []
+    },
+    "LE15": {
+      "title": "AP knee",
+      "region": "Knee",
+      "images": []
+    },
+    "LE16": {
+      "title": "Medial oblique knee",
+      "region": "Knee",
+      "images": []
+    },
+    "LE17": {
+      "title": "Lateral oblique knee",
+      "region": "Knee",
+      "images": []
+    },
+    "LE18": {
+      "title": "Lateral knee",
+      "region": "Knee",
+      "images": []
+    }
+  }
+}

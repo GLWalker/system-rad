@@ -1,9 +1,10 @@
 .sr-energy {
+	--sr-energy-line-rule: var(--wp--custom--border-width, 1px) var(--wp--custom--border-style, solid) var(--sr-energy-line);
 	--sr-energy-base: var(--wp--preset--color--base, Canvas);
 	--sr-energy-ink: var(--wp--preset--color--contrast, CanvasText);
-	--sr-energy-panel: var(--wp--preset--color--secondary-bg, Canvas);
+	--sr-energy-panel: var(--wp--preset--color--secondary-bg, color-mix(in srgb, CanvasText 5%, Canvas));
 	--sr-energy-panel-ink: var(--wp--preset--color--secondary-color, CanvasText);
-	--sr-energy-control: var(--wp--preset--color--tertiary-bg, Canvas);
+	--sr-energy-control: var(--wp--preset--color--tertiary-bg, color-mix(in srgb, CanvasText 10%, Canvas));
 	--sr-energy-control-ink: var(--wp--preset--color--tertiary-color, CanvasText);
 	--sr-energy-line: var(--wp--preset--color--border-color, currentColor);
 	--sr-energy-gap: var(--wp--preset--spacing--20, .5rem);
@@ -13,9 +14,9 @@
 	container: sr-energy / inline-size;
 	background: var(--sr-energy-base);
 	color: var(--sr-energy-ink);
-	border: 1px solid var(--sr-energy-line);
+	border: var(--sr-energy-line-rule);
 	border-radius: var(--wp--custom--border-radius-xl, 1rem);
-	box-shadow: var(--wp--preset--shadow--md, none);
+	box-shadow: var(--wp--custom--shadow, var(--wp--preset--shadow--md, 0 2px 4px rgb(0 0 0 / 10%), 0 8px 20px rgb(0 0 0 / 7%)));
 	font-family: var(--wp--preset--font-family--body, inherit);
 }
 
@@ -56,8 +57,8 @@
 	align-items: center;
 	justify-content: center;
 	padding: .35em .8em;
-	border: 1px solid var(--sr-energy-line);
-	border-radius: var(--wp--custom--btn-border-radius, .375rem);
+	border: var(--sr-energy-line-rule);
+	border-radius: var(--wp--custom--btn-border-radius, var(--wp--custom--border-radius, .375rem));
 	background: var(--sr-energy-control);
 	color: var(--sr-energy-control-ink);
 	font-family: var(--wp--preset--font-family--button, inherit);
@@ -87,11 +88,11 @@
 	box-sizing: border-box;
 	inline-size: min(30rem, calc(100% - 2 * var(--sr-energy-gap)));
 	padding: var(--sr-energy-pad);
-	border: 1px solid var(--sr-energy-line);
+	border: var(--sr-energy-line-rule);
 	border-radius: var(--wp--custom--border-radius-lg, .5rem);
 	background: var(--sr-energy-control);
 	color: var(--sr-energy-control-ink);
-	box-shadow: var(--wp--preset--shadow--lg, none);
+	box-shadow: var(--wp--preset--shadow--lg, 0 4px 10px rgb(0 0 0 / 12%), 0 18px 40px rgb(0 0 0 / 10%));
 }
 
 .sr-energy .sr-disclosure p { margin: 0; }
@@ -126,9 +127,9 @@
 
 .sr-energy-stage {
 	padding: var(--sr-energy-gap) var(--sr-energy-pad);
-	border-block: 1px solid var(--sr-energy-line);
+	border-block: var(--sr-energy-line-rule);
 	background-image: var(--wp--preset--gradient--pattern-120, none);
-	box-shadow: var(--wp--preset--shadow--inset, none);
+	box-shadow: var(--wp--preset--shadow--inset, inset 0 2px 4px rgb(0 0 0 / 12%));
 }
 
 .sr-energy-instrument {
@@ -216,7 +217,7 @@
 }
 
 .sr-energy-measurements > div {
-	border: 1px solid var(--sr-energy-line);
+	border: var(--sr-energy-line-rule);
 	border-radius: var(--wp--custom--border-radius-lg, .5rem);
 	padding: var(--sr-energy-gap);
 	background: var(--sr-energy-panel);
@@ -252,17 +253,17 @@
 	flex-wrap: wrap;
 	gap: var(--wp--preset--spacing--10, .25rem);
 	padding: var(--wp--preset--spacing--10, .25rem);
-	border: 1px solid var(--sr-energy-line);
+	border: var(--sr-energy-line-rule);
 	border-radius: var(--wp--custom--border-radius-lg, .5rem);
 	background: var(--sr-energy-base);
-	box-shadow: var(--wp--preset--shadow--inset, none);
+	box-shadow: var(--wp--preset--shadow--inset, inset 0 2px 4px rgb(0 0 0 / 12%));
 }
 
 .sr-energy-tabs button {
 	min-block-size: 44px;
 	padding-inline: .65em;
-	border: 1px solid var(--sr-energy-line);
-	border-radius: var(--wp--custom--btn-border-radius, .375rem);
+	border: var(--sr-energy-line-rule);
+	border-radius: var(--wp--custom--btn-border-radius, var(--wp--custom--border-radius, .375rem));
 	background: var(--sr-energy-control);
 	color: var(--sr-energy-control-ink);
 	font-family: var(--wp--preset--font-family--button, inherit);

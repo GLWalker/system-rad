@@ -1,0 +1,23 @@
+{
+ "apiVersion": 3,
+ "name": "system-rad/positioning-laboratory",
+ "title": "Positioning Laboratory",
+ "version": "0.4.2",
+ "category": "widgets",
+ "icon": "image-crop",
+ "textdomain": "system-rad",
+ "description": "Study a positioning illustration with registered light field, central ray and side marker.",
+ "attributes": {
+  "scope": {"type":"string"},
+  "projections": {"type":"array","items":{"type":"string"}},
+  "start": {"type":"string"},
+  "projection": {"type":"string","default":"UE07"},
+  "review": {"type":"boolean","default":false},
+  "initial": {"type":"string","default":""}
+ },
+ "variations":[{"name":"all","title":"Positioning Laboratory","isDefault":true,"scope":["inserter"],"attributes":{"scope":"all"}}],
+ "supports":{"html":false,"align":["wide","full"]},
+ "editorScript":"file:./editor.js",
+ "viewScriptModule":"file:./view.js",
+ "viewStyle":"file:./view.css"
+}

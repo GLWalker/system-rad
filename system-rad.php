@@ -32,3 +32,4 @@ require_once plugin_dir_path( __FILE__ ) . 'src/Autoloader.php';
 \SystemRad\Autoloader::register();
 
 add_action( 'plugins_loaded', array( \SystemRad\Plugin::class, 'boot' ), 0 );
+register_activation_hook( __FILE__, [ \SystemRad\PositionStore::class, "activate" ] );

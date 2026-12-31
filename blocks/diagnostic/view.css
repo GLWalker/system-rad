@@ -1,8 +1,9 @@
 .sr-diagnostic {
-	border: 1px solid currentColor;
-	padding: 1rem;
+	border: var(--wp--custom--border-width, 1px) var(--wp--custom--border-style, solid) var(--wp--preset--color--border-color, currentColor);
+	border-radius: var(--wp--custom--border-radius, .375rem);
+	padding: var(--wp--preset--spacing--30, 1rem);
 }
 
 .sr-diagnostic > p {
-	margin-block: 0 0.5rem;
+	margin-block: 0 var(--wp--preset--spacing--20, .5rem);
 }

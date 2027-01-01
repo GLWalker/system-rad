@@ -94,6 +94,12 @@ echo json_encode($files,JSON_THROW_ON_ERROR);
 """
     assets = json.loads(subprocess.check_output(cmd + ['--skip-plugins','--skip-themes','eval',audit]))
     check(assets and all(k.startswith(('assets/media/anatomy/positioning/', 'assets/media/anatomy/radiographs/')) for k in assets), 'Unexpected seed media path')
+    # Decorative section defaults are independent of the positioning rights ledger.
+    assets.update({
+        'assets/media/scientific-headings/rad-atom.webp': '3715609b64ce4984821e84174a1ed6518e4c3625c106a2f7e19e3715af64b098',
+        'assets/media/scientific-headings/rad-study.webp': '2b78ae34a183523c748595fe565d5053ffc5d26bcbb93937c1814bbf38521aa9',
+        'assets/media/scientific-headings/rad-upper.webp': 'ae9e7f252eabf9170d0ca20b641eb2f705c489c6e84f9c6c417a40b565f62df2',
+    })
     names.update(assets)
     live = {}
     for k in sorted(names):

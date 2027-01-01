@@ -30,6 +30,10 @@ For the integration checks run `wp --skip-plugins --skip-themes --user=ADMIN eva
 
 When System Rad uses a source, record it here under the relevant module or asset. Include what it informed or supplied, a direct link when public, and applicable attribution or reuse terms. Identify private instructional references by title and role while keeping the source files private.
 
+### Scientific Heading Panel
+
+Rad Theme uses the transparent WebPs in `assets/media/scientific-headings/` as decorative Page defaults. WSFive supplied the original upper-extremity artwork and the visual reference for the redrawn atom. The atom and open textbook were drawn for WSFive from editable SVGs in Rad Theme. The owner authorized bundling these illustrations with System Rad.
+
 ### Anatomical Core
 
 The owner accepted [Hand & Wrist M6-R2](https://github.com/GLWalker/system-rad/commit/1f8584945b3868274f7e1393f39dcc140bea3752) as the canonical reference for subsequent anatomical regions. Preserve the Gutenberg block, SystemStrap controls, native WebGL2 renderer, stable bilateral identities, source records and static alternatives. Use the simplest representation that reliably teaches the correct structure and its relationships. Keep one-selection feedback, voluntary assistance and learner-controlled advancement. Educational recognition, higher-fidelity geometry and formal scoring require separate decisions.

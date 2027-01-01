@@ -1,33 +1,30 @@
-:is(.sr-energy,.sr-position) .sr-disclosure summary {
-	display: list-item;
-	align-content: center;
-	list-style-position: inside;
-	min-block-size: 44px;
+/* Standalone themes only. Keep native markers, keyboard activation and open state. */
+details.sr-disclosure {
 	box-sizing: border-box;
-	align-items: center;
-	justify-content: center;
+	min-inline-size: 0;
+	border: 1px solid var(--wp--preset--color--border-color, GrayText);
+	border-radius: var(--wp--custom--border-radius, .375rem);
+	background: var(--wp--preset--color--secondary-bg, Canvas);
+	color: var(--wp--preset--color--secondary-color, CanvasText);
+	overflow-wrap: anywhere;
+}
+
+details.sr-disclosure > summary {
+	display: list-item;
+	list-style-position: inside;
+	box-sizing: border-box;
+	min-block-size: 44px;
+	align-content: center;
 	padding: .35em .8em;
-	border: var(--sr-energy-line-rule, var(--pos-line));
-	border-radius: var(--wp--custom--btn-border-radius, var(--wp--custom--border-radius, .375rem));
-	background: var(--sr-energy-control, var(--pos-tertiary));
-	color: var(--sr-energy-control-ink, var(--wp--preset--color--tertiary-color, CanvasText));
-	font-family: var(--wp--preset--font-family--button, inherit);
-	font-size: .88em;
 	cursor: pointer;
 }
 
-.sr-energy .sr-disclosure[open] summary {
-	background: var(--wp--preset--color--primary, Canvas);
-	color: var(--wp--preset--color--primary-text, CanvasText);
-	border-color: currentColor;
+details.sr-disclosure > summary:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: -3px;
 }
 
-:is(.sr-energy,.sr-position) .sr-disclosure > div {
+details.sr-disclosure > :not(summary) {
 	box-sizing: border-box;
-	padding: var(--sr-energy-pad, var(--pos-pad));
-	border: var(--sr-energy-line-rule, var(--pos-line));
-	border-radius: var(--wp--custom--border-radius-lg, .5rem);
-	background: var(--sr-energy-control, var(--pos-tertiary));
-	color: var(--sr-energy-control-ink, var(--wp--preset--color--tertiary-color, CanvasText));
-	box-shadow: var(--wp--preset--shadow--lg, 0 4px 10px rgb(0 0 0 / 12%), 0 18px 40px rgb(0 0 0 / 10%));
+	padding: var(--wp--preset--spacing--20, .75rem);
 }

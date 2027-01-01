@@ -1,4 +1,4 @@
-# System Rad 0.5.0
+# System Rad 0.5.1
 
 System Rad is a Physics-led WordPress plugin for radiographic sciences education. The numbered Physics journals determine the development sequence, beginning with Journal 01 — Structure of Matter. Radiographic Positioning is the second major instructional area. Applied Mathematics supports the Physics and Positioning lessons that use it.
 

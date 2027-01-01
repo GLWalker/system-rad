@@ -18,6 +18,8 @@ $id = wp_unique_id( 'sr-energy-' );
 			<button type="button" data-energy-pause aria-pressed="false" aria-disabled="true"><?php esc_html_e( 'Pause motion', 'system-rad' ); ?></button>
 			<button type="button" data-energy-reset><?php esc_html_e( 'Reset', 'system-rad' ); ?></button>
 		</div>
+		<div class="sr-energy-explanations">
+			<div><?php ob_start(); ?>
 		<details class="sr-disclosure" name="<?php echo esc_attr( $id . '-explanations' ); ?>">
 			<summary><?php esc_html_e( 'Model info', 'system-rad' ); ?></summary>
 			<div>
@@ -26,6 +28,8 @@ $id = wp_unique_id( 'sr-energy-' );
 				<p><?php esc_html_e( 'This model treats the sphere as sliding without spinning or losing speed to ramp friction. The target catches the sphere and a constant resistance slows them to a stop. Motion is slowed for viewing.', 'system-rad' ); ?></p>
 			</div>
 		</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+			<div><?php ob_start(); ?>
 		<details class="sr-disclosure sr-energy-calculations" name="<?php echo esc_attr( $id . '-explanations' ); ?>" data-energy-calculations hidden>
 			<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 			<div tabindex="0" role="region" aria-labelledby="<?php echo esc_attr( $id . '-worked-title' ); ?>">
@@ -50,6 +54,8 @@ $id = wp_unique_id( 'sr-energy-' );
 				</ol>
 			</div>
 		</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+		</div>
 		</div>
 		<?php require __DIR__ . '/drop-tools.php'; ?>
 		<?php require __DIR__ . '/pendulum-tools.php'; ?>

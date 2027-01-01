@@ -124,10 +124,12 @@ defined( 'ABSPATH' ) || exit;
 			);
 			?>
 			<p data-progress role="status" aria-atomic="true" data-messages="<?php echo esc_attr( wp_json_encode( $messages ) ); ?>"></p>
+			<?php ob_start(); ?>
 			<details>
 				<summary><?php esc_html_e( 'Hint', 'system-rad' ); ?></summary>
 				<p><?php echo $wire ? esc_html__( 'At 2 cm right, inward current points the wire field down. After balancing it, try 3 cm right. A larger distance needs a larger current magnitude, and a smaller distance needs less.', 'system-rad' ) : esc_html__( 'About half means 47–53% of the center magnitude so you can reach it in 1 mm steps. Try a winding end. After reversing, explore the matching point on the other side.', 'system-rad' ); ?></p>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 			<button type="button" data-again><?php esc_html_e( 'Try Again', 'system-rad' ); ?></button>
 		</div>
 	</div>

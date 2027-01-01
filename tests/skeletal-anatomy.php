@@ -24,6 +24,14 @@ function esc_url( $url ) { return $url; }
 function esc_attr( $value ) { return $value; }
 function admin_url( $path ) { return $path; }
 
+// The isolated access test has no WordPress block renderer or HTML API.
+final class AccessTestDisclosure {
+	public static function render( string $html ): string {
+		return $html;
+	}
+}
+class_alias( AccessTestDisclosure::class, SystemRad\Disclosure::class );
+
 function renders_lab( string $status ): bool {
 	$GLOBALS['page_status'] = $status;
 	ob_start();

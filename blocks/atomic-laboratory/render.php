@@ -52,17 +52,7 @@ $initial  = array(
 	'kEdge'         => $selected['kEdge'] . ' keV',
 );
 $render_details = static function ( $label, $content ) {
-	$class = 'is-style-system-flat-panel';
-	$html  = '<details class="wp-block-details ' . $class . '"><summary>' . esc_html( $label ) . '</summary>' . $content . '</details>';
-	return render_block(
-		array(
-			'blockName'    => 'core/details',
-			'attrs'        => array( 'className' => $class ),
-			'innerHTML'    => $html,
-			'innerContent' => array( $html ),
-			'innerBlocks'  => array(),
-		)
-	);
+	return \SystemRad\Disclosure::render( '<details><summary>' . esc_html( $label ) . '</summary>' . $content . '</details>' );
 };
 ?>
 <section <?php echo get_block_wrapper_attributes( array( 'class' => 'sr-atomic' ) ); ?> data-sr-atomic aria-label="<?php esc_attr_e( 'Interactive Periodic Table', 'system-rad' ); ?>">

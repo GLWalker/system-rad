@@ -22,7 +22,7 @@ final class Plugin {
 		add_action(
 			'init',
 			static function (): void {
-				wp_register_style( 'system-rad-disclosure', plugins_url( 'blocks/disclosure.css', dirname( __DIR__ ) . '/system-rad.php' ), [], '1.0.1' );
+				wp_register_style( 'system-rad-disclosure', plugins_url( 'blocks/disclosure.css', dirname( __DIR__ ) . '/system-rad.php' ), [], '1.1.0' );
 				foreach ( self::MODULES as $module ) {
 					$module::register();
 				}

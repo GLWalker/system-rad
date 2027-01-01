@@ -48,6 +48,7 @@ $readouts = array(
 		<?php $range( 'separation', __( 'Coaxial center separation', 'system-rad' ), 13, 28, 17, ' cm' ); ?>
 	</div>
 	<?php foreach ( array( 'a' => __( 'Magnet A', 'system-rad' ), 'b' => __( 'Magnet B', 'system-rad' ) ) as $key => $label ) : ?>
+		<?php ob_start(); ?>
 		<details class="sr-magnetic-m2__adjust">
 			<summary><?php echo esc_html( $label ); ?></summary>
 			<div class="sr-magnetic__sliders">
@@ -59,7 +60,9 @@ $readouts = array(
 				?>
 			</div>
 		</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 	<?php endforeach; ?>
+	<?php ob_start(); ?>
 	<details class="sr-magnetic-m2__adjust">
 		<summary><?php esc_html_e( 'Position compass and probe', 'system-rad' ); ?></summary>
 		<div class="sr-magnetic__sliders">
@@ -71,6 +74,7 @@ $readouts = array(
 			?>
 		</div>
 	</details>
+	<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 	<fieldset class="sr-magnetic__toggles">
 		<legend><?php esc_html_e( 'Show on the bench', 'system-rad' ); ?></legend>
 		<?php

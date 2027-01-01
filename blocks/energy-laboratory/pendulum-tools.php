@@ -5,6 +5,8 @@
 		<button type="button" data-pendulum-pause aria-pressed="false" aria-disabled="true"><?php esc_html_e( 'Pause motion', 'system-rad' ); ?></button>
 		<button type="button" data-pendulum-reset><?php esc_html_e( 'Reset', 'system-rad' ); ?></button>
 	</div>
+	<div class="sr-energy-explanations">
+		<div><?php ob_start(); ?>
 	<details class="sr-disclosure" name="<?php echo esc_attr( $id . '-pendulum-explanations' ); ?>">
 		<summary><?php esc_html_e( 'Model info', 'system-rad' ); ?></summary>
 		<div>
@@ -13,6 +15,8 @@
 			<p><?php esc_html_e( 'An idealized coupling releases the sphere at impact and the rod stops upright. The catch loses some energy and a constant opposing force slows the carriage. The model omits pivot friction and air resistance. The track scale is enlarged for readability, and the motion is slowed. The apparatus represents a teaching model with no laboratory or clinical calibration.', 'system-rad' ); ?></p>
 		</div>
 	</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+		<div><?php ob_start(); ?>
 	<details class="sr-disclosure sr-energy-calculations" name="<?php echo esc_attr( $id . '-pendulum-explanations' ); ?>">
 		<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 		<div tabindex="0" role="region" aria-labelledby="<?php echo esc_attr( $id . '-pendulum-worked' ); ?>">
@@ -36,4 +40,6 @@
 			<p><?php esc_html_e( 'One joule equals one newton-metre. The model uses unrounded values and shows no travel at 0°.', 'system-rad' ); ?></p>
 		</div>
 	</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+	</div>
 </div>

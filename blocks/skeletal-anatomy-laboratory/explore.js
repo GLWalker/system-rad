@@ -37,14 +37,14 @@ const ui='<div class="bar"><h2 class="lab-title">Hand &amp; Wrist</h2><button da
 ['Left','Up','Down','Right'].map((x,i)=>'<button data-step="'+x+'" aria-label="Rotate '+x+'" title="Rotate '+x+'">'+'←↑↓→'[i]+'</button>').join('')+
 '<label class="zoom">Zoom<input type="range" min="55" max="800" value="100" aria-label="Zoom" aria-valuetext="100%" disabled><span aria-hidden="true">100%</span></label><button data-fit>Fit view</button></div>'+
 '<p class="guide quiet">Drag to rotate · Use the Zoom slider · Shift + drag to pan · Tap a bone to inspect</p></div>'+
-'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><p class="limit"></p><details hidden><summary>Related anatomy</summary><ul></ul></details></div>'+
+'<aside class="teaching"><div class="info"><h2 tabindex="-1"></h2><p class="meta quiet"></p><p class="limit"></p><template data-slot="related"></template></div>'+
 '<div class="directory"><label><strong>Bone directory</strong><input type="search" placeholder="Find a bone" autocomplete="off"></label><small class="count" aria-live="polite"></small><div class="bones"></div></div></aside>'+
 '<aside class="practice" hidden><div class="info"><p class="over scope"></p><div class="set"><button data-form="locate">Locate</button><button data-form="name">Name it</button></div>'+
 '<div class="task" hidden><h2 class="prompt" tabindex="-1"></h2><p class="method quiet"></p><div class="choices"></div></div>'+
 '<div class="result" hidden><h2 class="outcome" tabindex="-1"></h2><p class="explanation"></p><button class="action" data-next>Next bone</button> <button data-again>Try again</button></div>'+
 '<p class="note"></p><div class="commit"><button data-assist>Show answer</button><button data-skip>Skip item</button></div>'+
 '<button data-reading>Study by text</button></div></aside></div>'+
-'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><details class="source"><summary>Model Info &amp; Data Sources</summary><p>BodyParts3D 4.0 · PART-OF. The publisher reports 99% polygon reduction. Position data use float32 precision with display normals. Original materials are omitted. The distal radius and ulna show the uncapped distal 30% along native Z. Both sides are supplied. Specimen independence is unknown.</p><p>Fixed pose for exploration. Independent anatomical qualification is pending. View changes move the camera only. No clinical projections. Pins mark approximate teaching locations on a general model. The model does not support clinical measurement. Cyan marks a local teaching region. Its edges do not establish exact anatomical transitions. Wrist context excludes cartilage and the articular disc. No direct ulna–carpus articulation is implied. In Joints, cyan identifies participants. A ring marks an approximate region between bone ends in eligible views. It does not trace cartilage, a joint space or a surface.</p><p class="credit"></p></details>'
+'<p class="status" role="status" aria-live="polite" aria-atomic="true"></p><template data-slot="source"></template>'
 
 const regions={"humerus": ["shoulder-girdle.1", 5, 5, ["anterior", "posterior", "lateral", "medial"]],
  "shoulder": ["shoulder-girdle.1", 3, 5, ["anterior", "posterior", "lateral", "medial"]],
@@ -73,6 +73,10 @@ export function mount(root,records){
  const label=spec?root.dataset.label:region==='hand-wrist'?'Hand & Wrist':title(region)
  const initial=spec?spec[3][0]:arm?'anterior':'dorsal'
  root.innerHTML=ui
+ for(const slot of root.querySelectorAll('template[data-slot]')){
+  const template=root.parentElement.querySelector('template[data-disclosure="'+slot.dataset.slot+'"]')
+  slot.replaceWith(template.content.cloneNode(true))
+ }
  root.querySelector('.lab-title').textContent=label
  if(region!=='hand-wrist'&&!arm){
   root.querySelector('.fallback p').textContent='Static Hand & Wrist overview. Use the '+label+' directory below.'

@@ -135,6 +135,7 @@ $experiments = array(
 					<label><input type="checkbox" data-mf-input="showCompass" checked> <?php esc_html_e( 'Compass', 'system-rad' ); ?></label>
 					<label><input type="checkbox" data-mf-input="showProbe" checked> <?php esc_html_e( 'Probe', 'system-rad' ); ?></label>
 				</fieldset>
+				<?php ob_start(); ?>
 				<details class="sr-magnetic__position">
 					<summary><?php esc_html_e( 'Position instruments', 'system-rad' ); ?></summary>
 					<?php
@@ -155,6 +156,7 @@ $experiments = array(
 						</fieldset>
 					<?php endforeach; ?>
 				</details>
+				<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 				<p class="sr-magnetic__hint"><?php esc_html_e( 'Drag the instruments to move them. Turn the brass knob to rotate the magnet.', 'system-rad' ); ?></p>
 			</div>
 			<p data-mf-static><?php esc_html_e( 'Enable JavaScript to move the instruments and take readings.', 'system-rad' ); ?></p>
@@ -162,12 +164,15 @@ $experiments = array(
 		</div>
 	</div>
 	<div class="sr-magnetic__notes">
+		<?php ob_start(); ?>
 		<details>
 			<summary><?php esc_html_e( 'Model Info', 'system-rad' ); ?></summary>
 			<p><?php esc_html_e( 'A uniformly magnetized rectangular bar produces a three-dimensional field. This bench samples its midplane in air. The compass aligns with the local field, and the probe samples at the center of its crosshair. Their readings are unavailable inside or at the magnet surface.', 'system-rad' ); ?></p>
 			<p><?php esc_html_e( 'Magnetic field lines form loops. Only their external paths are drawn here, and their spacing is illustrative. The model omits Earth’s field and the influence of the compass and probe on the magnet. Strength is relative because no specific magnet has been calibrated.', 'system-rad' ); ?></p>
 			<p><a href="https://doi.org/10.1063/1.1883308"><?php esc_html_e( 'Finite bar magnet field reference', 'system-rad' ); ?></a></p>
 		</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
+		<?php ob_start(); ?>
 		<details>
 			<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 			<p><?php esc_html_e( 'The bar measures 12 × 3.6 × 3 cm. Its two end faces contribute with opposite signs. For each face we integrate (r − r′)/|r − r′|³ over face area dA and multiply by M/Mref. Here r is the sample, r′ is a point on a face, lengths are in metres, and M/Mref is the strength setting divided by 100.', 'system-rad' ); ?></p>
@@ -175,6 +180,7 @@ $experiments = array(
 			<p><?php esc_html_e( 'Current relative probe components (bx, by):', 'system-rad' ); ?> <span data-mf-value="components">—</span></p>
 			<p><?php esc_html_e( 'For calibrated flux density, 1 T equals 1,000 mT or 10,000 G. These conversions do not give absolute units to a relative reading.', 'system-rad' ); ?> <a href="https://www.nist.gov/system/files/documents/pml/electromagnetics/magnetics/magnetic_units.pdf"><?php esc_html_e( 'NIST unit reference', 'system-rad' ); ?></a></p>
 		</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 	</div>
 	</div>
 	<?php require __DIR__ . '/experiments.php'; ?>

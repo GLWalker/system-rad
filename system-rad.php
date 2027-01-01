@@ -2,7 +2,7 @@
 /**
  * Plugin Name: System Rad
  * Description: Radiographic Sciences — scientific learning engine.
- * Version: 0.5.0
+ * Version: 0.5.1
  * Requires at least: 7.0
  * Requires PHP: 8.0
  * Text Domain: system-rad

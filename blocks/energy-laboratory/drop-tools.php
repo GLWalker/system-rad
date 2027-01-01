@@ -5,6 +5,8 @@
 		<button type="button" data-drop-pause aria-pressed="false" aria-disabled="true"><?php esc_html_e( 'Pause motion', 'system-rad' ); ?></button>
 		<button type="button" data-drop-reset><?php esc_html_e( 'Reset', 'system-rad' ); ?></button>
 	</div>
+	<div class="sr-energy-explanations">
+		<div><?php ob_start(); ?>
 	<details class="sr-disclosure" name="<?php echo esc_attr( $id . '-drop-explanations' ); ?>">
 		<summary><?php esc_html_e( 'Model info', 'system-rad' ); ?></summary>
 		<div>
@@ -13,6 +15,8 @@
 			<p><?php esc_html_e( 'The model assumes ideal gears, no air resistance and no bounce. Playback is slowed, and the horizontal scale is expanded so the target’s travel is easier to see.', 'system-rad' ); ?></p>
 		</div>
 	</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+		<div><?php ob_start(); ?>
 	<details class="sr-disclosure sr-energy-calculations" name="<?php echo esc_attr( $id . '-drop-explanations' ); ?>">
 		<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 		<div tabindex="0" role="region" aria-labelledby="<?php echo esc_attr( $id . '-drop-worked' ); ?>">
@@ -35,4 +39,6 @@
 			<p><?php esc_html_e( 'One metre is 100 centimetres. One joule is one newton-metre. The result uses unrounded values.', 'system-rad' ); ?></p>
 		</div>
 	</details>
+		<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?></div>
+	</div>
 </div>

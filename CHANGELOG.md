@@ -1,5 +1,12 @@
 # System Rad release notes
 
+## 0.5.1 — 2027-01-01
+
+- Follow WordPress typography and contextual theme colors across laboratories. Use native Details with conditional SystemStrap styling and standalone fallbacks.
+- Align toolbar controls, active states and footer disclosures. Keep radiograph credits compact within captions.
+- Adapt measurement rows, periodic table controls, probe readings and positioning references to narrower screens. Leave room for the WordPress toolbar above mobile anatomy practice prompts.
+- Preserve the 0.5.0 scientific datasets, positioning defaults and editorial records.
+
 ## 0.5.0 — 2027-01-01
 
 - Publish the consolidated defaults for all 54 positioning projections. The 72 educational reference tables contain 312 rows, including measured thickness and clearly identified comparisons.

@@ -249,13 +249,13 @@ final class PositioningLaboratoryModule implements Module {
 		return self::text( $text ) ? esc_html( $text ) : '';
 	}
 
-	private static function credits( array $image, string $terms ): string {
+	private static function credits( array $image, string $terms, bool $in_caption = false ): string {
 		$credit = esc_html( $image['credit'] ?? '' );
 		if ( PositionStore::sourceUrl( $image['source'] ?? '' ) ) {
 			$credit = '<a href="' . esc_url( $image['source'] ) . '">' . ( $credit ?: 'Source' ) . '</a>';
 		}
-		return '<details class="sr-disclosure"><summary>Image Credits &amp; Sources</summary><div><small>' . ( $credit ? $credit . ' · ' : '' ) . $terms .
-			'</small><small>Original file displayed unchanged. Source terms apply.</small></div></details>';
+		return Disclosure::render( '<details><summary>Image Credits &amp; Sources</summary><div><small>' . ( $credit ? $credit . ' · ' : '' ) . $terms .
+			'</small><small>Original file displayed unchanged. Source terms apply.</small></div></details>', $in_caption );
 	}
 
 	public static function radiograph( string $id, $image ): string {
@@ -268,7 +268,7 @@ final class PositioningLaboratoryModule implements Module {
 		$license = ! empty( $image['licenseUrl'] ) ? $image['licenseUrl'] : $license;
 		$terms = esc_html( $image['license'] ?? '' );
 		if ( $license ) $terms = '<a href="' . esc_url( $license ) . '">' . $terms . '</a>';
-		$credits = $eligible ? self::credits( $image, $terms ) : '<small>Private preview · check media permissions</small>';
+		$credits = $eligible ? self::credits( $image, $terms, true ) : '<small>Private preview · check media permissions</small>';
 		return '<figure class="pos-film wp-block-image is-style-rounded" data-for="' . esc_attr( $image['variant'] ?? '' ) . '"><img loading="lazy" width="' . (int) $film['width'] . '" height="' . (int) $film['height'] .
 			'" alt="' . esc_attr( $film['alt'] ) . '" src="' . esc_url( $film['url'] ) . '"><figcaption class="wp-element-caption"><strong>' .
 			esc_html( $film['caption'] ) . '</strong> ' . esc_html( $image['limit'] ?? '' ) . $credits . '</figcaption></figure>';
@@ -327,7 +327,7 @@ final class PositioningLaboratoryModule implements Module {
 				( $cells ? '<dl class="pos-cells">' . $cells . '</dl>' : '' ) . ( $quick ? '<dl>' . $quick . '</dl>' : '' ) . '</aside>';
 		}
 		if ( $charts ) {
-			$html .= '<details class="sr-disclosure pos-techniques"><summary>Technical exposure references</summary><div><p>Educational examples only. Interpret each table using its own equipment context and local protocols.</p><div class="pos-charts">' . $charts . '</div></div></details>';
+			$html .= Disclosure::render( '<details class="sr-disclosure pos-techniques"><summary>Technical exposure references</summary><div><p>Educational examples only. Interpret each table using its own equipment context and local protocols.</p><div class="pos-charts">' . $charts . '</div></div></details>' );
 		}
 		$details = '';
 		foreach ( [ 'detail' => 'Other Important Details', 'profile' => 'In Profile' ] as $key => $label ) {
@@ -421,7 +421,7 @@ final class PositioningLaboratoryModule implements Module {
 			'projection' => $id,
 			'initial'    => $selected['id'] ?? '',
 		];
-		$html .= '<div class="strap-panel-surface is-style-system-panel" data-positioning="' . esc_attr( wp_json_encode( $data, JSON_HEX_TAG | JSON_HEX_AMP ) ) . '"><h2 class="wp-block-heading">' . esc_html( $catalog[ $id ]['heading'] ) . '</h2>';
+		$html .= '<div class="strap-panel-surface" data-positioning="' . esc_attr( wp_json_encode( $data, JSON_HEX_TAG | JSON_HEX_AMP ) ) . '"><h2 class="wp-block-heading">' . esc_html( $catalog[ $id ]['heading'] ) . '</h2>';
 		foreach ( $templates as $key => $variants ) {
 			foreach ( $variants as $image_id => $reference ) {
 				$html .= '<template data-method="' . esc_attr( $key ) . '" data-setup="' . esc_attr( $image_id ) . '">' . $reference . '</template>';

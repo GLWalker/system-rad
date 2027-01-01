@@ -8,9 +8,9 @@ defined( 'ABSPATH' ) || exit;
 	<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 	<title><?php echo esc_html( $label . ' · Static reference' ); ?></title>
 	<style>
-		body{background:#101d2b;color:#eef6fa;font:1rem/1.55 system-ui;max-width:55rem;margin:auto;padding:1rem}
+		body{color-scheme:light dark;background:Canvas;color:CanvasText;max-width:55rem;margin:auto;padding:1rem}
 		img{max-width:100%;max-height:66vh;display:block;margin:auto}
-		a{color:#9edbea}summary,button{min-height:44px;cursor:pointer}button{font:inherit}
+		summary,button{min-height:44px;cursor:pointer}button{font:inherit}
 	</style>
 </head>
 <body>

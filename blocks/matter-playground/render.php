@@ -28,6 +28,7 @@ $states      = array(
 				<button type="button" data-sr-motion aria-pressed="false"><?php esc_html_e( 'Pause motion', 'system-rad' ); ?></button>
 				<button type="button" data-sr-reset><?php esc_html_e( 'Reset', 'system-rad' ); ?></button>
 			</div>
+			<?php ob_start(); ?>
 			<details class="sr-matter-details">
 				<summary><?php esc_html_e( 'Model info', 'system-rad' ); ?></summary>
 				<div class="sr-matter-info">
@@ -38,6 +39,7 @@ $states      = array(
 					<p><?php esc_html_e( 'Choosing a state switches between representations. The model does not calculate forces, pressure, temperature, or phase changes.', 'system-rad' ); ?></p>
 				</div>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 		</div>
 	</header>
 

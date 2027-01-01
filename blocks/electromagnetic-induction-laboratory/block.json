@@ -1,7 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "system-rad/electromagnetic-induction-laboratory",
-	"version": "0.1.0",
+	"version": "0.1.5",
 	"title": "Electromagnetic Induction Laboratory",
 	"category": "widgets",
 	"icon": "performance",

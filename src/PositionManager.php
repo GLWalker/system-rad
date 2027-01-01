@@ -17,7 +17,7 @@ final class PositionManager {
         add_action('load-'.$hook,static function(){
             wp_enqueue_media();
             $base=plugins_url('blocks/positioning-laboratory/',dirname(__DIR__).'/system-rad.php');
-            wp_enqueue_style('sr-manager',$base.'manager.css',[],'1.2');
+            wp_enqueue_style('sr-manager',$base.'manager.css',[],'1.3');
             wp_enqueue_script_module('sr-manager',$base.'manager.js',[],'1.12');
         });
     }

@@ -237,7 +237,7 @@ function browse(root,{allowed,catalog,projection,initial}){
  }
  // Follow Energy's disclosure behavior across dynamically replaced setups.
  root.addEventListener('keydown',event=>{
-  const disclosure=event.target.closest('.sr-disclosure[open]')
+  const disclosure=event.target.closest('.sr-disclosure[open],.pos-film figcaption details[open]')
   if(disclosure&&event.key==='Escape'){
    disclosure.open=false
    disclosure.querySelector('summary').focus()
@@ -245,7 +245,7 @@ function browse(root,{allowed,catalog,projection,initial}){
  })
  // Closing an inline panel on pointer-down would move the target before click.
  root.addEventListener('focusin',event=>{
-  const disclosure=event.relatedTarget?.closest?.('.sr-disclosure[open]')
+  const disclosure=event.relatedTarget?.closest?.('.sr-disclosure[open],.pos-film figcaption details[open]')
   if(!disclosure||!root.contains(disclosure)||disclosure.contains(event.target))return
   if(!event.target.matches(':focus-visible'))return
   if(disclosure.classList.contains('pos-techniques')&&event.target.closest('.pos-nav'))return

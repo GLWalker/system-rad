@@ -29,6 +29,7 @@ $video_url    = \SystemRad\DiscoveryFilmModule::video_url( $attributes );
 		<?php endif; ?>
 		<figcaption class="wp-element-caption"><?php esc_html_e( 'A 105-second film tracing Röntgen’s 1895 discovery and its connection to modern radiography.', 'system-rad' ); ?></figcaption>
 	</figure>
+	<?php ob_start(); ?>
 	<details class="wp-block-details">
 		<summary><?php esc_html_e( 'About the archival image', 'system-rad' ); ?></summary>
 		<p>
@@ -50,4 +51,5 @@ $video_url    = \SystemRad\DiscoveryFilmModule::video_url( $attributes );
 			?>
 		</p>
 	</details>
+	<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 </div>

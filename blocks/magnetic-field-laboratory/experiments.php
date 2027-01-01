@@ -142,6 +142,7 @@ foreach ( $notes as $mode => list( $info, $calculation, $reference ) ) :
 			</div>
 		</div>
 		<div class="sr-magnetic__notes">
+			<?php ob_start(); ?>
 			<details>
 				<summary><?php esc_html_e( 'Model Info', 'system-rad' ); ?></summary>
 				<p><?php echo esc_html( $info ); ?></p>
@@ -150,10 +151,13 @@ foreach ( $notes as $mode => list( $info, $calculation, $reference ) ) :
 					<p><a href="<?php echo esc_url( $catalog['sources']['gsu'] ); ?>"><?php esc_html_e( 'Material classifications', 'system-rad' ); ?></a> · <a href="<?php echo esc_url( $catalog['sources']['crc'] ); ?>"><?php esc_html_e( 'Reference for elemental beryllium', 'system-rad' ); ?></a></p>
 				<?php endif; ?>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
+			<?php ob_start(); ?>
 			<details>
 				<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 				<p><?php echo esc_html( $calculation ); ?></p>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 		</div>
 	</div>
 <?php endforeach; ?>

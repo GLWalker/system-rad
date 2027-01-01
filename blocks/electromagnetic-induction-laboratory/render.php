@@ -93,6 +93,7 @@ $toggle = static function ( $key, $name ) {
 							$toggle( 'probe', __( 'Probe', 'system-rad' ) );
 							?>
 						</div>
+						<?php ob_start(); ?>
 						<details>
 							<summary><?php esc_html_e( 'Position instruments', 'system-rad' ); ?></summary>
 							<?php
@@ -102,6 +103,7 @@ $toggle = static function ( $key, $name ) {
 							$slider( 'py', __( 'Probe Y', 'system-rad' ), -3.5, 3.5, 0.1, 0 );
 							?>
 						</details>
+						<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 					<?php else : ?>
 						<?php
 						$slider( 'turns', __( 'Turns N', 'system-rad' ), 20, 600, 1, 200, '' );
@@ -120,6 +122,7 @@ $toggle = static function ( $key, $name ) {
 					<p class="sr-em__sr" role="status" data-status></p>
 				</div>
 			</div>
+			<?php ob_start(); ?>
 			<details class="sr-em__note">
 				<summary><?php esc_html_e( 'Model Info', 'system-rad' ); ?></summary>
 				<?php if ( $wire ) : ?>
@@ -130,6 +133,8 @@ $toggle = static function ( $key, $name ) {
 					<p><?php esc_html_e( 'We treat the winding as a thin, uniform sheet of circular turns. Only the on-axis field in air is calculated. A soft-iron core can strengthen the field, but its grade, shape and saturation matter. We neglect residual magnetization. In a relay, the energized coil can attract an iron armature to close a contact.', 'system-rad' ); ?></p>
 				<?php endif; ?>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
+			<?php ob_start(); ?>
 			<details class="sr-em__note">
 				<summary><?php esc_html_e( 'Calculations', 'system-rad' ); ?></summary>
 				<p><?php esc_html_e( 'Lengths are in metres in the equations. μ₀ ≈ 1.25663706 × 10⁻⁶ H/m.', 'system-rad' ); ?></p>
@@ -141,6 +146,7 @@ $toggle = static function ( $key, $name ) {
 				<?php endif; ?>
 				<p class="sr-em__math" data-math></p>
 			</details>
+			<?php echo \SystemRad\Disclosure::render( ob_get_clean() ); ?>
 		</div>
 	<?php endforeach; ?>
 </section>

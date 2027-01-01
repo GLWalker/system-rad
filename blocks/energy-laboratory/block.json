@@ -1,7 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "system-rad/energy-laboratory",
-	"version": "0.1.4",
+	"version": "0.1.10",
 	"title": "Energy Laboratory",
 	"category": "widgets",
 	"icon": "performance",
@@ -17,5 +17,5 @@
 	"editorScript": "file:./editor.js",
 	"render": "file:./render.php",
 	"viewScriptModule": "file:./view.js",
-	"viewStyle": [ "file:./view.css", "system-rad-disclosure" ]
+	"viewStyle": "file:./view.css"
 }

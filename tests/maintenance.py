@@ -67,7 +67,7 @@ def main():
     check(digest(ROOT / seed) == '4db5a9d690803586ea3deb33646276f34aa220eb332166ea8d35943700b90ea0', 'Review the changed default dataset before distribution')
     legacy = {'blocks/positioning-laboratory/' + x for x in ('registry.json','reference.json')}
     names = ({k for k in approved if not k.startswith('assets/')} - legacy) | TOOLS
-    names.update({seed,'blocks/disclosure.css','src/PositionTechnical.php','tests/positioning-instructions.php'})
+    names.update({seed,'blocks/disclosure.css','src/Disclosure.php','src/PositionTechnical.php','tests/positioning-instructions.php'})
     cmd = ['wp', '--path=' + str(SITE)] if not args.container else [
         'docker', 'exec', args.container, 'php8.3', '/usr/local/bin/wp', '--allow-root', '--path=/www/kinsta/public/' + SITE.name]
     audit = r"""

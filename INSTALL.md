@@ -1,4 +1,4 @@
-# Install System Rad 0.5.0
+# Install System Rad 0.5.1
 
 1. In WordPress 7.0 or later with PHP 8.0 or later, open **Plugins → Add New → Upload Plugin**.
 2. Upload `system-rad.zip`, install it, and activate System Rad.

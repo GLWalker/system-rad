@@ -63,6 +63,8 @@ async function list(){
  const bar=div(main,'bar')
  link(bar,'Add projection',base+'&method=new')
  button(bar,'Import & export',()=>packages(rows))
+ button(bar,'Import Instructions',()=>instructions())
+ button(bar,'Import Technical References',()=>instructions(true))
  const filters=div(main,'fields'),state={}
  input(filters,'Find method',state,'text','search',show)
  for(const k of ['division','region','stage']){
@@ -85,24 +87,113 @@ async function list(){
  }
  show()
 }
-async function restoreDefaults(control,bases,all=false){
+async function restoreDefaults(control,bases,all=false,publish=false){
  if(dirty)return message('Save your draft before restoring defaults.')
  const target=all?'all '+Object.keys(bases).length+' bundled projections':id
- if(!confirm('Restore '+target+' as drafts? A private backup will download first. Keep it offline. Published content, revision history and Media Library files will remain unchanged.'))return
+ if(!confirm(publish?'Restore and publish '+target+' now? A private backup downloads first. Current drafts and publications will be superseded. History and custom projections remain available.':'Restore '+target+' as drafts? A private backup will download first. Keep it offline. Published content, revision history and Media Library files will remain unchanged.'))return
  control.disabled=true
  main.inert=true
  try{
   message('Preparing private backup…')
   await api('export',{type:'Private',backup:true})
   message('Restoring defaults…')
-  const count=await api(all?'defaults-all':'defaults',{bases,confirmed:true})
+  const count=await api(publish?'defaults-publish':all?'defaults-all':'defaults',{bases,confirmed:true})
   if(!all){
    slot=film=0;scope='';receipt=[]
    await openRecord()
   }
-  message('Defaults restored for '+count+' projection'+(count===1?'':'s')+'. Review drafts before publishing.')
+  message(publish?'Restored and published '+count+' projections.':'Defaults restored for '+count+' projection'+(count===1?'':'s')+'. Review drafts before publishing.')
  }catch(e){control.disabled=false;message(e.message)}
  finally{main.inert=false}
+}
+function instructions(technical=false){
+ const op=technical?'technical-import':'instructions'
+ main.replaceChildren();link(main,'Methods',base)
+ node(main,'h2',technical?'Import Technical References':'Import Instructions')
+ message('Choose one or two version 1 files to preview.')
+ node(main,'p',technical?'Choose a wsfive.positioning.technical file. Missing items are selected by default. Select replacements individually.':'Only selected general instructions change. Technical factors and illustration overrides stay unchanged. Keep the source files with the receipt.')
+ const file=node(node(main,'label','Instruction JSON '),'input','',{type:'file',multiple:true,accept:'.json,application/json'})
+ const results=div(main)
+ file.onchange=async()=>{
+  results.replaceChildren()
+  const sources=[...file.files]
+  if(!sources.length)return
+  if(sources.length>2||sources.some(f=>f.size>131072))return message('Choose up to two JSON files of at most 128 KiB each.')
+  file.disabled=true
+  try{
+   const files=await Promise.all(sources.map(async f=>new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer())))
+   const {proof,records}=await api(op,{files})
+   const checks=[],bar=div(results,'bar'),count=node(bar,'span')
+   const all=button(bar,'Select all changes',()=>{
+    const select=checks.some(c=>!c.checked&&!c.replaceExisting)
+    for(const el of checks)el.checked=select&&!el.replaceExisting
+    refresh()
+   })
+   const apply=button(bar,'Create drafts',async()=>{
+    const selected={}
+    for(const el of checks)if(el.checked)(selected[el.dataset.projection]??=[]).push(el.value)
+    file.disabled=apply.disabled=all.disabled=true
+    for(const el of checks)el.disabled=true
+    try{
+     const saved=await api(op,{files,proof,selected})
+     results.replaceChildren()
+     message(Object.keys(saved.records).length+' drafts saved. Publications unchanged.')
+     const receipt=JSON.stringify(saved,null,2)
+     node(results,'a','Download import receipt',{href:'data:application/json;charset=utf-8,'+encodeURIComponent(receipt),download:op+'-receipt.json',className:'button'})
+     for(const [key,item] of Object.entries(saved.records)){
+      const row=div(results,'bar')
+      link(row,key+' · draft '+item.draft,base+'&method='+key)
+      node(row,'span',item.fields.join(', '))
+     }
+    }catch(e){results.replaceChildren();message(e.message)}
+    finally{file.disabled=false;file.value=''}
+   },true)
+   function refresh(){
+    const n=checks.filter(c=>c.checked).length
+    apply.disabled=!n;all.disabled=!checks.length
+    all.textContent=checks.some(c=>!c.checked&&!c.replaceExisting)?(technical?'Select missing':'Select all changes'):'Clear selection'
+    count.textContent=n+' of '+checks.length+' changes selected'
+   }
+   let total=0
+   for(const [key,entry] of Object.entries(records)){
+    const section=node(results,'details')
+    total+=entry.rows.length
+    node(section,'summary',key+' · '+entry.title+' · revision '+entry.base+' · '+entry.rows.length+' fields')
+    const table=node(section,'table','',{className:'widefat striped'})
+    const head=node(node(table,'thead'),'tr')
+    for(const name of ['Item','Current','Incoming','Decision'])node(head,'th',name)
+    const body=node(table,'tbody')
+    for(const {key:field,before,parts,status,overrides} of entry.rows){
+     const tr=node(body,'tr'),label=groups.Positioning[field]||groups.Technical[field]||groups.Evaluation[field]||parts.label
+     node(tr,'th',label,{scope:'row'})
+     for(const value of [before,parts]){
+      const td=node(tr,'td')
+      if(Array.isArray(value))td.textContent=text(value)||'—'
+      else{
+       node(td,'p',[value.label,value.source,value.variant,value.sid,value.ir,value.grid,value.context].filter(Boolean).join(' · '))
+       const range=(a,b)=>a===b?a:a+'–'+b
+       for(const r of value.rows){
+        const name=value.type==='category'?r[0]:r[0]+' · '+r[1]+' cm'
+        const kv=value.type==='category'?range(r[1],r[2]):r[2]
+        const mas=value.type==='category'?range(r[3],r[4]):r[3]
+        node(td,'div',name+' · '+kv+' '+(value.voltageUnit||'kVp')+' · '+mas+' mAs')
+       }
+      }
+     }
+     const cell=node(tr,'td')
+     if(status==='Changed'||status==='Replace'){
+      const el=node(node(cell,'label',(status==='Replace'?' Replace ':' Update ')+field),'input','',{type:'checkbox',value:field})
+      el.replaceExisting=status==='Replace';el.checked=technical&&!el.replaceExisting;el.dataset.projection=key;el.onchange=refresh;checks.push(el)
+      if(Array.isArray(parts)&&text(before)===text(parts))node(cell,'p','Same wording, different measurement or text structure.')
+     }else node(cell,'span',status)
+     if(overrides.length)node(cell,'p','Overrides retained · '+overrides.join(', '))
+    }
+   }
+   refresh()
+   message(Object.keys(records).length+' projections · '+total+' fields · '+(checks.length?'Review before creating drafts.':'No eligible changes. No draft created.'))
+  }catch(e){file.value='';message(e.message)}
+  finally{file.disabled=false}
+ }
 }
 function packages(rows){
  main.replaceChildren();link(main,'Methods',base)
@@ -113,7 +204,8 @@ function packages(rows){
  const bases=Object.fromEntries(rows.filter(r=>r.defaultBase).map(r=>[r.id,r.defaultBase]))
  if(Object.keys(bases).length){
   const reset=button(bar,'Restore All Defaults',()=>restoreDefaults(reset,bases,true))
-  node(main,'p','Restore bundled projections as drafts. Custom projections are left alone.')
+  const publish=button(bar,'Restore and publish all defaults',()=>restoreDefaults(publish,bases,true,true))
+  node(main,'p','Restore All Defaults creates drafts. Restore and publish replaces the active bundled projections immediately. Both preserve history and custom projections.')
  }
  node(main,'h2','Import into drafts')
  node(main,'p','Choose a portable ZIP or legacy Desk registry. Merge keeps current fields and adds missing content. Replace creates a new draft. Nothing publishes here.')
@@ -136,7 +228,7 @@ function packages(rows){
 }
 const groups={
  Positioning:{purpose:'Clinical purpose',safety:'Safety',patient:'Patient',part:'Part position',aid:'Support',rotation:'Rotation',target:'CR center',beam:'CR direction and angle',field:'Collimation',motion:'Breathing / motion',marker:'Marker',detail:'Other important details',cautions:'Cautions'},
- Technical:{sid:'SID',ir:'IR size and orientation',grid:'Grid',aec:'AEC / EI / DI',dependencies:'Dependencies',alternatives:'Alternatives',exceptions:'Exceptions'},
+ Technical:{sid:'SID',oid:'OID',ir:'IR size and orientation',grid:'Grid',aec:'AEC / EI / DI',dependencies:'Dependencies',alternatives:'Alternatives',exceptions:'Exceptions'},
  Evaluation:{profile:'In Profile',coverage:'Minimum anatomy',orientation:'Display convention',top:'Top',bottom:'Bottom',left:'Left',right:'Right',overlap:'Superimposed',clear:'Not superimposed',joints:'Joint spaces',anatomy:'Anatomy demonstrated',alignment:'Rotation and alignment',check:'Image evaluation',notes:'Other notes'}
 }
 function text(parts=[]){
@@ -219,20 +311,52 @@ async function validateChart(p){
  if(run!==validationRun||!p.isConnected)return
  for(const note of p.querySelectorAll('[data-warning]'))note.textContent=warnings.find(x=>x.row===note.dataset.warning)?.message||''
 }
+function protocols(p){
+ const ref=record.reference
+ const setups=[['','All illustrations'],...record.images.map(i=>[i.id,i.caption])]
+ node(p,'h3','Technical exposure references')
+ for(const [id,c] of Object.entries(ref.charts||{})){
+  if(scope&&c.variant!==scope)continue
+  const box=node(p,'details'),category=c.type==='category'
+  box.open=true
+  node(box,'summary',c.label||'New chart')
+  if(category)node(box,'p','For a single value, enter the same minimum and maximum.')
+  const fields=div(box,'fields')
+  for(const [key,label] of Object.entries({label:'Title',source:'Source',sid:'SID',ir:'IR',grid:'Grid',context:'Equipment and method notes'}))
+   input(fields,label,c,key,key==='context'?'area':'text')
+  select(fields,'Applies to',setups,c.variant||'',v=>{c.variant=v;changed()})
+  const unit=c.voltageUnit||'kVp'
+  select(fields,'Source voltage unit',['kVp','kV'],unit,v=>{c.voltageUnit=v;changed();render()})
+  const labels=category?['Patient category','Minimum '+unit,'Maximum '+unit,'Minimum mAs','Maximum mAs']:['Profile','Thickness (cm)',unit,'mAs']
+  c.rows.forEach((row,n)=>{
+   const line=div(box,'fields')
+   labels.forEach((label,j)=>input(line,label,row,j,j>=(category?1:2)?'number':'text'))
+   button(line,'Delete row',()=>{if(confirm('Remove this row?')){c.rows.splice(n,1);changed();render()}})
+  })
+  button(box,'Add row',()=>{c.rows.push(category?['',null,null,null,null]:['','',null,null]);changed();render()})
+  button(box,'Delete chart',()=>{if(confirm('Remove this chart and its rows?')){delete ref.charts[id];changed();render()}})
+ }
+ for(const type of ['category','measured'])button(p,type==='category'?'Add patient category chart':'Add measured thickness chart',()=>{
+  if(Array.isArray(ref.charts))ref.charts={}
+  const charts=ref.charts??={}
+  const rows=type==='category'?['Small Adult','Average Adult','Large Adult','Pediatric'].map(n=>[n,null,null,null,null]):[['','',null,null]]
+  charts['chart-'+crypto.getRandomValues(new Uint32Array(3)).join('-')]={type,label:'',variant:scope,rows}
+  changed();render()
+ })
+}
 function technique(p){
  const ref=record.reference
  if(!ref.chart){
-  if(!scope)button(p,'Add reference chart',()=>{ref.chart={label:'',rows:[],rowIds:[]};changed();render()})
-  else node(p,'p','Add a qualified chart in General projection instructions first.')
+  if(!scope)button(p,'Add shared thickness chart with row overrides',()=>{ref.chart={label:'',rows:[],rowIds:[]};changed();render()})
   return
  }
  const c=ref.chart,patch=currentVariant()?.rows||{}
  const ids=c.rowIds||c.rows.map((_,i)=>'r'+i)
  const keys=['profile','cm','kvp','mas']
- if(scope)node(p,'p','Shared chart · '+(c.label||'Qualification pending'))
+ if(scope)node(p,'p','Shared chart · '+(c.label||'Untitled'))
  else{
   const update=()=>{changed();validateChart(p)}
-  input(p,'Chart label / qualification',c,'label','text',update)
+  input(p,'Chart title / source',c,'label','text',update)
   input(p,'Adjacent grid note with unconfirmed scope',c,'adjacentGridNote','checkbox',update)
  }
  function modify(key,fn){
@@ -459,6 +583,7 @@ function media(p,isFilm){
  }
  function detach(x){
   if(isFilm)return
+  for(const [cid,c] of Object.entries(ref.charts||{}))if(c.variant===x.id)delete ref.charts[cid]
   delete record.desk?.[x.id];delete ref.variants?.[x.id]
   if(scope===x.id)scope=''
   if(record.initial===x.id)delete record.initial
@@ -512,7 +637,7 @@ function media(p,isFilm){
   items.splice(index+d,0,...items.splice(index,1));update(index+d)
  }).disabled=!items[index+d]
  button(bar,'Replace',()=>pick(true))
- button(bar,'Detach',()=>{if(confirm('Retire this association and its overrides? Original files and prior revisions remain.')){detach(current);items.splice(index,1);update(0)}})
+ button(bar,'Detach',()=>{if(confirm('Retire this association, its overrides and any setup-specific charts? Original files and prior revisions remain.')){detach(current);items.splice(index,1);update(0)}})
  const key=current.id
  node(p,'p',key+' · '+current.width+' × '+current.height)
  if(isFilm){
@@ -586,7 +711,7 @@ function render(){
   node(p,'p','Leave unknown fields blank. Record documented N/A explicitly. Reference techniques only.')
   facts(p,groups[active])
   if(active==='Positioning')clinical(p)
-  if(active==='Technical')technique(p)
+  if(active==='Technical'){technique(p);protocols(p)}
  }else if(active==='Images & Geometry'||active==='Radiographs')media(p,active==='Radiographs')
  else if(active==='Sources'){
   const e=record.evidence??={}

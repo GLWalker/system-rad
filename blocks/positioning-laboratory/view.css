@@ -110,13 +110,28 @@
 }
 .sr-position :is(.pos-info,.pos-assess) dt{font-weight:600;padding-right:var(--pos-gap)}
 .sr-position :is(.pos-info,.pos-assess) :is(dt,dd):nth-last-child(-n+2){border:0;padding-bottom:0}
-.sr-position :is(.pos-detail,.pos-profile,.pos-assess){margin-top:var(--pos-pad);font-size:.97rem}
-.sr-position :is(.pos-detail,.pos-assess){padding-top:var(--pos-pad);border-top:var(--pos-line)}
-.sr-position .pos-profile+.pos-assess{border:0;padding-top:0}
-.sr-position .pos-assess{display:grid;gap:var(--pos-pad);align-items:start;grid-template-columns:minmax(0,1fr)}
-.sr-position .pos-assess h3:not(:first-child){margin-top:var(--pos-pad)}
+.sr-position .pos-assess{
+ display:grid;grid-template-columns:minmax(0,1fr);gap:var(--wp--preset--spacing--40,var(--pos-pad));align-items:start;
+ margin-top:var(--pos-pad);padding-top:var(--pos-pad);border-top:var(--pos-line);font-size:.97rem
+}
+.sr-position .pos-criteria>:is(h3,section):not(:first-child){margin-top:var(--pos-pad)}
 .sr-position .pos-film{margin:0;text-align:center}
-.sr-position .pos-film img{display:block;width:100%;max-width:100%;height:auto;max-height:none;margin:auto}
+.sr-position .pos-film img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;margin:auto;object-fit:contain}
+.sr-position .pos-film .pos-enlarge{
+ display:block;width:100%;padding:0;border:0;background:transparent;box-shadow:none;
+ color:color-mix(in srgb,var(--wp--custom--link-color,var(--pos-accent)) 55%,var(--pos-ink));cursor:zoom-in
+}
+.sr-position .pos-enlarge img{margin-bottom:var(--pos-gap)}
+.sr-position .pos-enlarge:hover{color:color-mix(in srgb,var(--wp--custom--link-hover-color,var(--pos-accent)) 45%,var(--pos-ink));text-decoration:underline}
+.sr-position .pos-lightbox{
+ background:var(--wp--preset--color--base,Canvas);color:var(--pos-ink);border:var(--pos-line);
+ border-radius:var(--pos-radius);padding:var(--pos-gap);margin:auto;max-width:96vw;max-height:96dvh
+}
+.sr-position .pos-lightbox::backdrop{background:rgb(0 0 0 / 75%)}
+.sr-position .pos-lightbox .pos-actions{justify-content:flex-end;margin-bottom:var(--pos-gap)}
+.sr-position .pos-screen{overflow:auto;max-height:calc(96dvh - 5rem);overscroll-behavior:contain}
+.sr-position .pos-screen img{display:block;margin:auto;width:auto;height:auto;max-width:100%;max-height:inherit;object-fit:contain}
+.sr-position .pos-screen.pos-actual img{max-width:none;max-height:none}
 .sr-position .pos-film figcaption{margin:var(--pos-gap) auto 0;max-width:60ch;color:inherit;font-size:.9rem}
 .sr-position .pos-film :is(strong,small){display:block}
 .sr-position .pos-film small{margin-top:var(--pos-tight);font-size:.84rem}
@@ -126,7 +141,7 @@
 .sr-position .pos-guidance{font-size:.83rem;margin:var(--pos-pad) 0 0;text-align:center;opacity:.86}
 .sr-position .pos-layout:has(.pos-info) .pos-visual:has(>.pos-caption:only-child){align-self:center}
 @container positioning (min-width:1024px){
- .sr-position .pos-assess:has(>section + :is(.pos-film,.pos-films)){grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--wp--preset--spacing--40,var(--pos-pad))}
+ .sr-position .pos-assess:has(>.pos-criteria + :is(.pos-film,.pos-films)){grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
  .sr-position .pos-layout:has(.pos-visual>.pos-caption:only-child){grid-template-columns:1fr;gap:var(--pos-gap)}
  .sr-position .pos-layout:has(.pos-visual>.pos-caption:only-child) dl:not(.pos-cells){grid-template-columns:7rem 1fr 7rem 1fr;column-gap:var(--pos-gap)}
  .sr-position .pos-visual{align-self:start}
@@ -148,18 +163,24 @@
 .sr-position .pos-info dl.pos-cells{grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:var(--pos-gap)}
 .sr-position .pos-info dl.pos-cells div{padding:var(--pos-gap);background:var(--pos-tertiary);border-radius:var(--wp--custom--border-radius-sm,var(--pos-radius))}
 .sr-position .pos-layout .pos-info dl.pos-cells :is(dt,dd){border:0;padding:0}
-.sr-position .pos-chart{margin-top:var(--pos-pad);font-size:.89rem}
+.sr-position .pos-chart{font-size:.89rem}
 .sr-position .pos-chart p,.sr-position .pos-assess p.pos-orientation{margin:var(--pos-gap) 0;font-size:.88rem}
 .sr-position .pos-info dl.pos-cells dt{font-size:.84rem;font-weight:500}
 .sr-position .pos-info dl.pos-cells dd{font-weight:600;line-height:1.4}
-.sr-position .pos-chart [role=tablist]{display:flex;gap:var(--pos-gap);flex-wrap:wrap;margin-top:var(--pos-gap)}
-.sr-position .pos-chart [role=tab]{flex:1 1 4.8rem}
-.sr-position .pos-chart table{width:100%;table-layout:fixed;margin:var(--pos-tight) 0;border-collapse:collapse;font:inherit;font-variant-numeric:tabular-nums}
-.sr-position .pos-chart :is(th,td){padding:calc(var(--wp--preset--font-size--medium,1rem) * .5);text-align:center;line-height:1.4}
+.sr-position .sr-disclosure{margin-top:var(--pos-gap);text-align:start}
+.sr-position .sr-disclosure>div{margin-top:var(--pos-tight)}
+.sr-position .pos-techniques{margin-top:var(--pos-pad)}
+.sr-position .pos-techniques>div>p{margin:0 0 var(--pos-pad)}
+.sr-position .pos-charts{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--pos-pad)}
+@container positioning (min-width:50rem){
+ .sr-position .pos-charts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sr-position .pos-chart:last-child:nth-child(odd){grid-column:1/-1}
+}
+.sr-position .pos-chart h4{margin:0;font-size:1rem}
+.sr-position .pos-chart .wp-block-table{margin:0;overflow-x:auto}
+.sr-position .pos-chart table{width:100%;table-layout:auto;margin:var(--pos-tight) 0;border-collapse:collapse;font:inherit;font-variant-numeric:tabular-nums}
+.sr-position .pos-chart :is(th,td){padding:var(--pos-gap) clamp(.15rem,1cqi,var(--pos-gap));text-align:center;line-height:1.4}
 .sr-position .pos-chart :is(table,th,td){border:var(--pos-line)}
 .sr-position .pos-chart th{font-weight:500;font-size:.83rem}
-.sr-position .pos-chart td{font-size:.97rem;font-weight:600}
-.sr-position .pos-film details{margin-top:var(--pos-gap);border-top:var(--pos-line);text-align:left}
-.sr-position .pos-film summary{cursor:pointer;padding:var(--pos-gap) 0;min-height:44px;font-weight:600}
-
+.sr-position .pos-chart td{white-space:nowrap;font-size:.97rem;font-weight:600}
 .sr-position .pos-films{display:grid;gap:var(--pos-pad)}

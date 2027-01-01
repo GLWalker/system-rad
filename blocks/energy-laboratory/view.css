@@ -49,8 +49,7 @@
 	color: inherit;
 }
 
-.sr-energy-actions button,
-.sr-energy .sr-disclosure summary {
+.sr-energy-actions button {
 	display: flex;
 	min-block-size: 44px;
 	box-sizing: border-box;
@@ -72,27 +71,17 @@
 }
 
 .sr-energy [data-energy-release]:not([aria-disabled="true"]),
-.sr-energy [aria-pressed="true"],
-.sr-energy .sr-disclosure[open] summary {
+.sr-energy [aria-pressed="true"] {
 	background: var(--wp--preset--color--primary, Canvas);
 	color: var(--wp--preset--color--primary-text, CanvasText);
 	border-color: currentColor;
 }
 
-.sr-energy .sr-disclosure summary { display: list-item; align-content: center; list-style-position: inside; }
-
 .sr-energy .sr-disclosure > div {
 	position: absolute;
 	inset-block-start: 100%;
 	inset-inline-end: var(--sr-energy-gap);
-	box-sizing: border-box;
 	inline-size: min(30rem, calc(100% - 2 * var(--sr-energy-gap)));
-	padding: var(--sr-energy-pad);
-	border: var(--sr-energy-line-rule);
-	border-radius: var(--wp--custom--border-radius-lg, .5rem);
-	background: var(--sr-energy-control);
-	color: var(--sr-energy-control-ink);
-	box-shadow: var(--wp--preset--shadow--lg, 0 4px 10px rgb(0 0 0 / 12%), 0 18px 40px rgb(0 0 0 / 10%));
 }
 
 .sr-energy .sr-disclosure p { margin: 0; }

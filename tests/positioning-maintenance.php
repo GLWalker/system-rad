@@ -90,6 +90,9 @@ try {
         $out=Package::load(['hash'=>$plan['hash'],'choices'=>['UE01'=>['mode'=>'merge','base'=>5]]],$file);
         S::check($out['count']===1 && S::latest(true)['UE01']['rev']===3,'Legacy draft import');
     } finally { wp_delete_file($file); }
+    $versions=array_map(static fn($item)=>$item['rev'],S::latest());
+    S::check(Manager::dispatch(['op'=>'defaults-publish','confirmed'=>true,'bases'=>$versions])===54,'Published restore');
+    foreach(S::latest(true) as $id=>$item) S::check($item['record']==$seed[$id],'Published default mismatch');
     echo "Positioning maintenance checks passed\n";
 } finally {
     $wpdb->prefix=$prefix;

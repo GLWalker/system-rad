@@ -63,7 +63,7 @@ final class PositionPackage {
     }
     private static function clean(array $r): array {
         $r=array_intersect_key($r,array_flip(['title','division','region','sort','method','initial','images','reference']));
-        $r['reference']=array_intersect_key($r['reference'],array_flip(['facts','variants','chart','films','radiograph']));
+        $r['reference']=array_intersect_key($r['reference'],array_flip(['facts','variants','chart','charts','films','radiograph']));
         return $r;
     }
     private static function map(array &$r,callable $fn): void {
@@ -173,6 +173,7 @@ final class PositionPackage {
                 $old['reference']['films']=$list;
             }
         }
+        foreach ($new['reference']['charts']??[] as $key=>$chart) $old['reference']['charts'][$key]??=$chart;
         if (isset($new['reference']['chart'])) $old['reference']['chart']??=$new['reference']['chart'];
         foreach ($new['reference']['variants']??[] as $key=>$v) $old['reference']['variants'][$key]??=$v;
         return $old;

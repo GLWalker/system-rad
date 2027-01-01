@@ -114,65 +114,46 @@ export function mount(root,{images,initial,onVariant}){
  $('[data-reset]').onclick=()=>{prefs={...current.defaults};settings();paint()}
  show(index)
 }
-// Enhance the full server-rendered table. With scripting disabled every chart row remains readable.
-let chartSequence=0
-function sizeTabs(table){
- if(!table)return
- const groups=new Map()
- for(const row of Array.from(table.tBodies[0].rows)){
-  const name=row.cells[0].textContent
-  if(!groups.has(name))groups.set(name,[])
-  groups.get(name).push(row)
+
+function prepareFilm(film){
+ const img=film.querySelector('img')
+ if(!img)return
+ img.onerror=()=>{
+  const group=film.closest('.pos-films')
+  film.remove()
+  if(group&&!group.childElementCount)group.remove()
  }
- if(groups.size<2)return
- const prefix='sr-position-size-'+(++chartSequence)+'-'
- const list=document.createElement('div')
- list.setAttribute('role','tablist')
- list.setAttribute('aria-label','Reference technique size')
- const tabs=[],panels=[]
- function select(i){
-  tabs.forEach((tab,j)=>{
-   tab.tabIndex=i===j?0:-1
-   tab.setAttribute('aria-selected',String(i===j))
-   panels[j].hidden=i!==j
-  })
- }
- for(const [name,rows] of groups){
-  const i=tabs.length,tab=document.createElement('button'),panel=document.createElement('div')
-  tab.type='button'
-  tab.textContent=name
-  tab.id=prefix+i
-  panel.id=tab.id+'-panel'
-  tab.setAttribute('role','tab')
-  tab.setAttribute('aria-controls',panel.id)
-  panel.setAttribute('role','tabpanel')
-  panel.setAttribute('aria-labelledby',tab.id)
-  panel.tabIndex=0
-  const grid=table.cloneNode(false)
-  const head=table.tHead.cloneNode(true)
-  head.rows[0].deleteCell(0)
-  grid.append(head)
-  const body=grid.createTBody()
-  for(const row of rows){
-   row.deleteCell(0)
-   body.append(row)
+ if(!window.HTMLDialogElement?.prototype.showModal)return
+ const trigger=document.createElement('button')
+ trigger.type='button'
+ trigger.className='pos-enlarge'
+ trigger.setAttribute('aria-haspopup','dialog')
+ img.replaceWith(trigger)
+ trigger.append(img,'Enlarge radiograph')
+ trigger.onclick=()=>{
+  const dialog=document.createElement('dialog')
+  dialog.className='pos-lightbox'
+  dialog.setAttribute('aria-label',img.alt||'Radiograph')
+  dialog.innerHTML=`
+   <div class="pos-actions"><button type="button" data-size>Actual size</button>
+   <button type="button" autofocus data-close>Close</button></div>
+   <div class="pos-screen"></div>`
+  const screen=dialog.querySelector('.pos-screen'),size=dialog.querySelector('[data-size]')
+  const full=img.cloneNode()
+  full.loading='eager'
+  screen.append(full)
+  dialog.querySelector('[data-close]').onclick=()=>dialog.close()
+  dialog.onclose=()=>{dialog.remove();trigger.focus({preventScroll:true})}
+  size.onclick=()=>{
+   const actual=screen.classList.toggle('pos-actual')
+   size.textContent=actual?'Fit to screen':'Actual size'
+   screen.tabIndex=actual?0:-1
+   if(actual)screen.focus()
   }
-  panel.append(grid)
-  tab.onclick=()=>select(i)
-  tab.onkeydown=e=>{
-   const n=tabs.length
-   const next={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key]
-   if(!Number.isInteger(next))return
-   e.preventDefault()
-   select(next)
-   tabs[next].focus()
-  }
-  list.append(tab)
-  tabs.push(tab)
-  panels.push(panel)
+  film.closest('.sr-position').append(dialog)
+  dialog.showModal()
+  size.hidden=img.naturalWidth>0&&full.clientWidth>=img.naturalWidth
  }
- select(Math.max(0,Array.from(groups.keys()).indexOf('Medium')))
- table.replaceWith(list,...panels)
 }
 
 // The server sends only permitted rows in curriculum order, including pending methods.
@@ -213,16 +194,22 @@ function browse(root,{allowed,catalog,projection,initial}){
   const instance=document.createElement('div')
   instance.className='pos-visual'
   layout.replaceChildren(instance)
+  let techniques
   function onVariant(index){
    const key=row.id+'/'+(row.images[index]?.id||'')
    const content=templates.get(key)?.content.cloneNode(true)
    const info=content?.querySelector('.pos-info')
+   const expanded=techniques?.open
+   techniques=content?.querySelector('.pos-techniques')
+   if(techniques&&expanded)techniques.open=true
+   instance.querySelector('.pos-view-credit')?.remove()
+   const credit=content?.querySelector('.pos-view-credit')
+   if(credit)instance.append(credit)
    layout.querySelector('.pos-info')?.remove()
    while(layout.nextElementSibling)layout.nextElementSibling.remove()
    if(info)layout.append(info)
    if(content)root.append(content)
-   for(const film of root.querySelectorAll('.pos-film'))film.querySelector('img').onerror=()=>film.remove()
-   sizeTabs(info?.querySelector('.pos-chart table'))
+   root.querySelectorAll('.pos-film').forEach(prepareFilm)
   }
   if(row.images.length){
    mount(instance,{images:row.images,initial:i===start?initial:row.first,onVariant})
@@ -248,6 +235,22 @@ function browse(root,{allowed,catalog,projection,initial}){
   prev.onclick=()=>choose(index-1)
   next.onclick=()=>choose(index+1)
  }
+ // Follow Energy's disclosure behavior across dynamically replaced setups.
+ root.addEventListener('keydown',event=>{
+  const disclosure=event.target.closest('.sr-disclosure[open]')
+  if(disclosure&&event.key==='Escape'){
+   disclosure.open=false
+   disclosure.querySelector('summary').focus()
+  }
+ })
+ // Closing an inline panel on pointer-down would move the target before click.
+ root.addEventListener('focusin',event=>{
+  const disclosure=event.relatedTarget?.closest?.('.sr-disclosure[open]')
+  if(!disclosure||!root.contains(disclosure)||disclosure.contains(event.target))return
+  if(!event.target.matches(':focus-visible'))return
+  if(disclosure.classList.contains('pos-techniques')&&event.target.closest('.pos-nav'))return
+  disclosure.open=false
+ })
  root.replaceChildren(header,layout)
  choose(start)
 }

@@ -260,7 +260,7 @@ final class PositionStore {
         self::check(is_int($r['sort']) && is_array($r['images']) && is_array($r['reference']['facts']),"$id invalid structure");
         self::keys($r,'title region division sort method initial images reference audit desk evidence');
         $ref=$r['reference'];
-        self::keys($ref,'facts variants chart radiograph films');
+        self::keys($ref,'facts variants chart charts radiograph films');
         self::check(!isset($ref['films'],$ref['radiograph']),'Conflicting radiograph formats');
         if (isset($ref['chart'])) self::keys($ref['chart'],'label rows adjacentGridNote rowIds');
         if (!empty($r['method'])) self::check($lab::text($r['method']),'Use plain text for method');
@@ -328,9 +328,18 @@ final class PositionStore {
                 }
             }
         }
+        if (array_key_exists('charts',$ref)) {
+            self::check(is_array($ref['charts']),'Invalid reference charts');
+            PositionTechnical::validate($ref['charts'],$r['images']);
+        }
         if (isset($ref['chart'])) {
             $chart=$ref['chart'];
             self::check(is_string($chart['label']??'') && is_array($chart['rows']) && (!isset($chart['rowIds'])||count($chart['rowIds'])===count($chart['rows'])),'Invalid technique table structure');
+            if ($publish) {
+                $warnings=[];
+                foreach (array_merge([''],array_keys($ref['variants']??[])) as $scope) PositionPublication::qualified($id,$r,$scope,$warnings);
+                self::check(!$warnings,'Check chart label, thickness, kVp and mAs before publishing.');
+            }
             PositionPublication::rows($chart);
             foreach ($ref['variants']??[] as $variant) PositionPublication::rows($chart,$variant['rows']??[]);
         }
@@ -345,7 +354,7 @@ final class PositionStore {
             $sets[]=$v['facts'];
         }
         foreach ($sets as $facts) {
-            self::keys($facts,'purpose safety rotation aec dependencies alternatives exceptions cautions patient part aid target beam sid ir grid field motion marker detail profile coverage orientation top bottom left right overlap clear check joints anatomy alignment notes');
+            self::keys($facts,'purpose safety rotation aec dependencies alternatives exceptions cautions patient part aid target beam sid oid ir grid field motion marker detail profile coverage orientation top bottom left right overlap clear check joints anatomy alignment notes');
             foreach ($facts as $k=>$v) {
                 self::check($lab::fact($v),"$id invalid $k. Use up to 500 bytes of plain text.");
                 foreach ($v as $run) if (is_array($run)) self::keys($run,'unit value width2 max axis');

@@ -1,4 +1,4 @@
-# Install System Rad 0.3.0
+# Install System Rad 0.5.0
 
 1. In WordPress 7.0 or later with PHP 8.0 or later, open **Plugins → Add New → Upload Plugin**.
 2. Upload `system-rad.zip`, install it, and activate System Rad.
@@ -6,15 +6,15 @@
 
 System Rad registers nine blocks — Atomic Laboratory, Discovery of X-Rays, Electromagnetic Induction Laboratory, Energy Laboratory, Magnetic Field Laboratory, Matter Playground, Positioning Laboratory, Skeletal Anatomy Laboratory and System Rad Diagnostic.
 
-Allow room for the archive, extraction and a backup. This build is about 98 MiB compressed. Check the WordPress upload limit, PHP upload and POST limits and any web-server request limit. If uploads are limited, extract the verified archive privately and install the single system-rad folder under wp-content/plugins using your normal deployment tools. Back up the site first and activate through Plugins. Enable PHP zip (ZipArchive) for package transfers and automatic restore backups.
+Allow room for the archive, extraction and a backup. Check the WordPress upload limit, PHP upload and POST limits and any web-server request limit. If uploads are limited, extract the verified archive privately and install the single system-rad folder under wp-content/plugins using your normal deployment tools. Back up the site first and activate through Plugins. Enable PHP zip (ZipArchive) for package transfers and automatic restore backups.
 
 ## Positioning
 
-Activation seeds 54 methods on a fresh site. Existing databases take precedence. Use **System Rad → Positioning Manager** for all routine authoring. The desktop Desk and manual refresh commands are retired. Import & export accepts legacy Desk JSON for review as drafts. In Gutenberg choose all projections or a restricted set. Existing unconfigured blocks retain UE07.
+Fresh activation publishes 54 methods with 72 reference tables, 312 exposure rows, 48 illustrations and 25 radiographs. Related-view comparisons retain their source and limitations. Existing databases take precedence. Use **System Rad → Positioning Manager** for all routine authoring. The desktop Desk and manual refresh commands are retired. Import & export accepts legacy Desk JSON for review as drafts. In Gutenberg choose all projections or a restricted set. Existing unconfigured blocks retain UE07.
 
 Save Draft, preview and Publish Changes separately. New attachments default to website use subject to license, attribution and technical checks. Previously withheld files require review. Include in portable distribution is independent. Website publication alone grants no redistribution permission.
 
-Use Revisions to restore a snapshot as a draft. General → Restore Projection Defaults or Import & export → Restore All Defaults requests a private download first and creates drafts without changing published records. Confirm that the download completed and retain it offline. Bulk restoration leaves custom methods alone.
+Use Revisions to restore a snapshot as a draft. General → Restore Projection Defaults or Import & export → Restore All Defaults requests a private download first and creates drafts without changing published records. Confirm that the download completed and retain it offline. To activate the bundled dataset in one step on an existing site, choose **Restore and publish all defaults**. This supersedes current drafts and publications for bundled methods. Both bulk actions preserve revision history and leave custom methods alone. Reactivation preserves an existing database.
 
 Portable ZIPs contain eligible published content for draft import. Private exports contain editorial revisions and evidence and can reference original files outside the archive. They are not portable imports. Back up the complete database separately for Pages, settings and revision tables. Full site recovery also requires matching plugin files, uploads, other site files and separately protected sources. Never publish private exports.
 

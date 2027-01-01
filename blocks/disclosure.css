@@ -1,0 +1,33 @@
+:is(.sr-energy,.sr-position) .sr-disclosure summary {
+	display: list-item;
+	align-content: center;
+	list-style-position: inside;
+	min-block-size: 44px;
+	box-sizing: border-box;
+	align-items: center;
+	justify-content: center;
+	padding: .35em .8em;
+	border: var(--sr-energy-line-rule, var(--pos-line));
+	border-radius: var(--wp--custom--btn-border-radius, var(--wp--custom--border-radius, .375rem));
+	background: var(--sr-energy-control, var(--pos-tertiary));
+	color: var(--sr-energy-control-ink, var(--wp--preset--color--tertiary-color, CanvasText));
+	font-family: var(--wp--preset--font-family--button, inherit);
+	font-size: .88em;
+	cursor: pointer;
+}
+
+.sr-energy .sr-disclosure[open] summary {
+	background: var(--wp--preset--color--primary, Canvas);
+	color: var(--wp--preset--color--primary-text, CanvasText);
+	border-color: currentColor;
+}
+
+:is(.sr-energy,.sr-position) .sr-disclosure > div {
+	box-sizing: border-box;
+	padding: var(--sr-energy-pad, var(--pos-pad));
+	border: var(--sr-energy-line-rule, var(--pos-line));
+	border-radius: var(--wp--custom--border-radius-lg, .5rem);
+	background: var(--sr-energy-control, var(--pos-tertiary));
+	color: var(--sr-energy-control-ink, var(--wp--preset--color--tertiary-color, CanvasText));
+	box-shadow: var(--wp--preset--shadow--lg, 0 4px 10px rgb(0 0 0 / 12%), 0 18px 40px rgb(0 0 0 / 10%));
+}

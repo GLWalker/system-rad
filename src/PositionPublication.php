@@ -5,7 +5,7 @@ use SystemRad\PositionStore as Store;
 use SystemRad\PositioningLaboratoryModule as Lab;
 defined('ABSPATH') || exit;
 
-// Keep the editorial snapshot intact. Only resolved, qualified rows cross into a viewer or dataset.
+// Keep the editorial snapshot intact. Only resolved, structurally valid rows cross into a viewer or dataset.
 final class PositionPublication {
     const CELLS=['profile','cm','kvp','mas'];
 
@@ -31,66 +31,15 @@ final class PositionPublication {
         return $rows;
     }
 
-    private static function problem(array $row,array $chart,array $source,bool $context): string {
-        foreach (['Profile','Thickness (cm)'] as $n=>$label) if (!Lab::text($row[$n]) && !($n===1 && is_string($row[1])&&preg_match('/^<\d+$/D',$row[1]))) return "$label required";
-        foreach ([2=>'kVp',3=>'mAs'] as $n=>$name) {
-            $value=$row[$n];
-            if (!(is_int($value)||is_float($value))||$value<=0||$value>150) return "$name must be above 0 and at most 150";
-        }
-        if (!Lab::text($chart['label']??null)) return 'Chart qualification required';
-        if (!Lab::chart(array_replace($chart,['rows'=>[$row]]))) return 'Check thickness range or chart format';
-        if (!$context || ($chart['label']??'')!==($source['label']??null) ||
-            ($chart['adjacentGridNote']??false)!==($source['adjacentGridNote']??false)) return 'Chart context differs from verified reference';
-        foreach ($source['rows']??[] as $known) {
-            if ($known[0]===$row[0] && $known[1]===$row[1] && $known[2]==$row[2] && $known[3]==$row[3]) return '';
-        }
-        return 'Profile, thickness, kVp and mAs combination lacks matching evidence';
-    }
-
     static function qualified(string $id,array $r,string $key,array &$warnings): array {
         $ref=$r['reference'];
         $chart=$ref['chart']??[];
-        $variant=$ref['variants'][$key]??[];
-        if (!$chart && empty($variant['rows'])) return [];
-        // The bundled transcription is an evidence allowlist, never a runtime record fallback.
-        static $evidence;
-        if ($evidence===null) {
-            $path=dirname(__DIR__).Store::DIR.'reference.json';
-            $evidence=is_readable($path)&&!is_link($path)?(json_decode(file_get_contents($path),true)['projections']??[]):[];
-        }
-        $source=$evidence[$id]??[];
-        $facts=($variant['facts']??[])+$ref['facts'];
-        $context=true;
-        foreach (['sid','grid','ir','dependencies','aec','alternatives','exceptions'] as $factor) {
-            if (($facts[$factor]??null)!=($source['facts'][$factor]??null)) $context=false;
-        }
         $result=[];
-        $index=0;
-        foreach (self::rows($chart,$variant['rows']??[]) as $rowId=>$row) {
-            $index++;
-            $reason=self::problem($row,$chart,$source['chart']??[],$context);
-            if (!$reason) { $result[$rowId]=$row; continue; }
-            $prior=$r['evidence']['verifiedRows'][$key?:'base'][$rowId]??null;
-            $held=is_array($prior) && !self::problem($prior,$chart,$source['chart']??[],$context);
-            if ($held) $result[$rowId]=$prior;
-            if ($held || trim((string)$row[0].(string)$row[1])!=='' || $row[2]!==null || $row[3]!==null) {
-                $warnings[]=['scope'=>$key,'row'=>$rowId,'message'=>'Row '.$index.' · '.$reason.($held?' · previous verified row retained':' · withheld')];
-            }
+        foreach (self::rows($chart,$ref['variants'][$key]['rows']??[]) as $rid=>$row) {
+            if (Lab::chart(array_replace($chart,['rows'=>[$row]]))!=='') $result[$rid]=$row;
+            else $warnings[]=['scope'=>$key,'row'=>$rid,'message'=>'Check chart title, profile, thickness and numeric values.'];
         }
         return $result;
-    }
-
-    static function retain(string $id,array &$r,?array $previous): void {
-        unset($r['evidence']['verifiedRows']);
-        if (!$previous || empty($r['reference']['chart'])) return;
-        $discard=[];
-        $base=self::qualified($id,$previous,'',$discard);
-        $r['evidence']['verifiedRows']['base']=$base;
-        foreach ($r['reference']['variants']??[] as $key=>$variant) {
-            $prior=$previous['reference']['variants'][$key]??null;
-            $r['evidence']['verifiedRows'][$key]=$prior && $prior['sha256']===$variant['sha256'] ?
-                self::qualified($id,$previous,$key,$discard):$base;
-        }
     }
 
     static function resolve(string $id,array $r,bool $preview=false,array &$warnings=[],bool $distribution=false): array {
@@ -107,6 +56,9 @@ final class PositionPublication {
             $kept[]=$image;
         }
         $r['images']=$kept;
+        foreach ($ref['charts']??[] as $cid=>$chart) {
+            if (!empty($chart['variant'])&&!in_array($chart['variant'],array_column($kept,'id'),true)) unset($ref['charts'][$cid]);
+        }
         $films=[];
         foreach (Store::films($ref) as $film) {
             [, $reason]=Store::mediaDecision($film,true,$distribution);
@@ -149,8 +101,7 @@ final class PositionPublication {
         Store::check(get_option('sr_positions_v') && !get_option('sr_positions_fallback'),'Published database is not active');
         Store::check($wpdb->query('START TRANSACTION')!==false,'Cannot begin publication');
         try {
-            $previous=Store::latest(true)[$id]['record']??null;
-            self::retain($id,$r,$previous);
+            unset($r['evidence']['verifiedRows']);
             $rev=Store::append($id,$base,'published',$r);
             $active=Store::latest(true)[$id]??null;
             Store::check($active && $active['rev']===$rev && $active['record']==$r,'Publication readback mismatch');

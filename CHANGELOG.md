@@ -1,5 +1,15 @@
 # System Rad release notes
 
+## 0.5.0 — 2027-01-01
+
+- Publish the consolidated defaults for all 54 positioning projections. The 72 educational reference tables contain 312 rows, including measured thickness and clearly identified comparisons.
+- Retain the five-band layout, responsive technical tables, setup-specific disclosures and accessible radiograph enlargement. Energy and Positioning share conditionally loaded disclosure styles.
+- Preserve existing installations and editorial history. Use Positioning Manager for updates. Back up owner changes before explicitly restoring bundled defaults.
+
+## 0.4.0 — 2027-01-01
+
+Consolidated 54 positioning methods with owner-reviewed content, WS04 curriculum, WS07 illustrations and independent measured and category references. Added selective draft imports and an explicit one-step restore and publish option. Calibration reminders remain editable.
+
 ## 0.3.0 — 2026-12-31
 
 ### Maintenance

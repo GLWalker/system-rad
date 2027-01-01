@@ -17,5 +17,5 @@
 	"editorScript": "file:./editor.js",
 	"render": "file:./render.php",
 	"viewScriptModule": "file:./view.js",
-	"viewStyle": "file:./view.css"
+	"viewStyle": [ "file:./view.css", "system-rad-disclosure" ]
 }

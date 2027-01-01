@@ -212,7 +212,7 @@ final class PositioningLaboratoryModule implements Module {
 		'purpose' => 'Clinical purpose', 'safety' => 'Safety', 'rotation' => 'Rotation', 'aec' => 'AEC / EI / DI',
 		'dependencies' => 'Dependencies', 'alternatives' => 'Alternatives', 'exceptions' => 'Exceptions', 'cautions' => 'Cautions',
 		'patient' => 'Patient', 'part' => 'Part', 'aid' => 'Support', 'target' => 'CR center',
-		'beam' => 'CR direction', 'sid' => 'SID', 'ir' => 'IR', 'grid' => 'Grid',
+		'beam' => 'CR direction', 'sid' => 'SID', 'oid' => 'OID', 'ir' => 'IR', 'grid' => 'Grid',
 		'field' => 'Collimation', 'motion' => 'Motion', 'marker' => 'Marker',
 	];
 
@@ -254,8 +254,8 @@ final class PositioningLaboratoryModule implements Module {
 		if ( PositionStore::sourceUrl( $image['source'] ?? '' ) ) {
 			$credit = '<a href="' . esc_url( $image['source'] ) . '">' . ( $credit ?: 'Source' ) . '</a>';
 		}
-		return '<details class="wp-block-details"><summary>Image Credits &amp; Sources</summary><small>' . ( $credit ? $credit . ' · ' : '' ) . $terms .
-			'</small><small>Original file displayed unchanged. Source terms apply.</small></details>';
+		return '<details class="sr-disclosure"><summary>Image Credits &amp; Sources</summary><div><small>' . ( $credit ? $credit . ' · ' : '' ) . $terms .
+			'</small><small>Original file displayed unchanged. Source terms apply.</small></div></details>';
 	}
 
 	public static function radiograph( string $id, $image ): string {
@@ -274,7 +274,7 @@ final class PositioningLaboratoryModule implements Module {
 			esc_html( $film['caption'] ) . '</strong> ' . esc_html( $image['limit'] ?? '' ) . $credits . '</figcaption></figure>';
 	}
 
-	public static function chart( $chart ): string {
+	public static function chart( $chart, string $info = '' ): string {
 		if ( ! is_array( $chart ) || ! self::text( $chart['label'] ?? null ) || empty( $chart['rows'] ) || ! is_array( $chart['rows'] ) ) {
 			return '';
 		}
@@ -292,13 +292,10 @@ final class PositioningLaboratoryModule implements Module {
 			}
 			$body .= '<tr><th scope="row">' . esc_html( $row[0] ) . '</th><td>' . esc_html( $row[1] ) . '</td><td>' . $row[2] . '</td><td>' . $row[3] . '</td></tr>';
 		}
-		return '<section class="pos-chart"><h3 class="wp-block-heading">Reference techniques</h3><p>DR panel chart · ' . esc_html( $chart['label'] ) .
-			'</p><p>For study only. Use the local equipment protocol for exposures.</p>' .
-			'<table aria-label="Chart transcription"><thead><tr><th scope="col">Size</th><th scope="col">Thickness (cm)</th><th scope="col">kVp</th><th scope="col">mAs</th></tr></thead><tbody>' . $body .
-			'</tbody></table><p>' .
-			( true === ( $chart['adjacentGridNote'] ?? false ) ? 'Adjacent chart notation “Y / 44 in” has unconfirmed scope. ' : 'Grid and SID are unspecified in this chart row. ' ) .
-			( str_contains( $body, '*' ) ? '* The chart does not explain this symbol. ' : '' ) .
-			'Measurement method and equipment calibration are unspecified.</p></section>';
+		$label = isset( $chart['type'] ) ? $chart['label'] : 'Measured thickness · ' . $chart['label'];
+		if ( ! empty( $chart['adjacentGridNote'] ) ) $info .= '<p>Adjacent chart notation “Y / 44 in” has unconfirmed scope.</p>';
+		if ( str_contains( $body, '*' ) ) $info .= '<p>The source does not explain the asterisk.</p>';
+		return PositionTechnical::table( $label, $info, [ 'Profile', 'Thickness (cm)', $chart['voltageUnit'] ?? 'kVp', 'mAs' ], $body );
 	}
 
 	private static function reference( string $id, ?array $view, array $record ): string {
@@ -319,14 +316,25 @@ final class PositioningLaboratoryModule implements Module {
 			}
 			if ( $value ) $quick .= '<dt>' . esc_html( $label ) . '</dt><dd>' . $value . '</dd>';
 		}
-		$html = ( $quick || $cells || ! empty( $record['chart'] ) ) ? '<aside class="pos-info strap-panel-surface is-style-system-flat-panel"><h3 class="wp-block-heading">Quick Information</h3>' .
-			( $cells ? '<dl class="pos-cells">' . $cells . '</dl>' : '' ) . '<dl>' . $quick . '</dl>' .
-			self::chart( $record['chart'] ?? null ) . '</aside>' : '';
+		$charts = self::chart( $record['chart'] ?? null ) . PositionTechnical::render( $record['charts'] ?? [], $view['id'] ?? '' );
+		$html = '';
+		if ( $view && str_starts_with( $view['license'] ?? '', 'CC BY' ) ) {
+			$license = $view['license'];
+			$html .= '<div class="pos-view-credit">' . self::credits( $view, '<a href="' . esc_url( PositionStore::licenses()[ $license ] ?? '' ) . '">' . esc_html( $license ) . '</a>' ) . '</div>';
+		}
+		if ( $quick || $cells ) {
+			$html .= '<aside class="pos-info strap-panel-surface is-style-system-flat-panel"><h3 class="wp-block-heading">Quick Information</h3>' .
+				( $cells ? '<dl class="pos-cells">' . $cells . '</dl>' : '' ) . ( $quick ? '<dl>' . $quick . '</dl>' : '' ) . '</aside>';
+		}
+		if ( $charts ) {
+			$html .= '<details class="sr-disclosure pos-techniques"><summary>Technical exposure references</summary><div><p>Educational examples only. Interpret each table using its own equipment context and local protocols.</p><div class="pos-charts">' . $charts . '</div></div></details>';
+		}
+		$details = '';
 		foreach ( [ 'detail' => 'Other Important Details', 'profile' => 'In Profile' ] as $key => $label ) {
 			$value = self::fact( $facts[ $key ] ?? [] );
 			if ( $value ) {
 				$class = 'profile' === $key ? 'pos-profile strap-panel-surface is-style-system-flat-panel' : 'pos-detail';
-				$html .= '<section class="' . $class . '"><h3 class="wp-block-heading">' . $label . '</h3><p>' . $value . '</p></section>';
+				$details .= '<section class="' . $class . '"><h3 class="wp-block-heading">' . $label . '</h3><p>' . $value . '</p></section>';
 			}
 		}
 		$coverage = self::fact( $facts['coverage'] ?? [] );
@@ -351,18 +359,15 @@ final class PositioningLaboratoryModule implements Module {
 		if ( ! empty( $facts['check'] ) && $evaluation ) {
 			$evaluation .= '<p class="pos-orientation">Verify the side marker, soft-tissue margins and sharp cortical and trabecular detail. Check for motion blur.</p>';
 		}
-		if ( $view && str_starts_with( $view['license'] ?? '', 'CC BY' ) ) {
-			$license = $view['license'];
-			$html .= self::credits( $view, '<a href="' . esc_url( PositionStore::licenses()[ $license ] ?? '' ) . '">' . esc_html( $license ) . '</a>' );
-		}
 		$films = array_filter( PositionStore::films( $record ), static fn( $film ) => empty( $film['variant'] ) || $film['variant'] === ( $view['id'] ?? '' ) );
 		$film = implode( '', array_map( static fn( $item ) => self::radiograph( $id, $item ), $films ) );
-		if ( count( $films ) > 1 ) $film = '<div class="pos-films">' . $film . '</div>';
+		if ( $film && count( $films ) > 1 ) $film = '<div class="pos-films">' . $film . '</div>';
 		if ( $evaluation && ! $film && ! $films && current_user_can( 'manage_options' ) ) {
 			$film = apply_filters( 'system_rad_positioning_review_figure', '', $id );
 		}
-		if ( $evaluation || $film ) {
-			$html .= '<div class="pos-assess">' . ( $evaluation ? '<section>' . $evaluation . '</section>' : '' ) . $film . '</div>';
+		$criteria = $details . $evaluation;
+		if ( $criteria || $film ) {
+			$html .= '<div class="pos-assess">' . ( $criteria ? '<div class="pos-criteria">' . $criteria . '</div>' : '' ) . $film . '</div>';
 		}
 		return $html ? $html . '<p class="pos-guidance">Confirm the side and support the limb. Never force painful motion. Follow the supervised local trauma protocol when needed. Use equipment-specific exposure and AEC protocols. Compare EI and DI with detector and exam targets. EI does not measure patient dose.</p>' : '';
 	}

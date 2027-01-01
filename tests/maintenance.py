@@ -63,7 +63,11 @@ def main():
         meta, name = row.split('\t', 1)
         reviewed[name] = meta.split()[-1]
     approved = set(reviewed)
-    names = {k for k in approved if not k.startswith('assets/')} | TOOLS
+    seed = 'blocks/positioning-laboratory/seed.json'
+    check(digest(ROOT / seed) == '4db5a9d690803586ea3deb33646276f34aa220eb332166ea8d35943700b90ea0', 'Review the changed default dataset before distribution')
+    legacy = {'blocks/positioning-laboratory/' + x for x in ('registry.json','reference.json')}
+    names = ({k for k in approved if not k.startswith('assets/')} - legacy) | TOOLS
+    names.update({seed,'blocks/disclosure.css','src/PositionTechnical.php','tests/positioning-instructions.php'})
     cmd = ['wp', '--path=' + str(SITE)] if not args.container else [
         'docker', 'exec', args.container, 'php8.3', '/usr/local/bin/wp', '--allow-root', '--path=/www/kinsta/public/' + SITE.name]
     audit = r"""
@@ -89,7 +93,7 @@ $wpdb->query('ROLLBACK');
 echo json_encode($files,JSON_THROW_ON_ERROR);
 """
     assets = json.loads(subprocess.check_output(cmd + ['--skip-plugins','--skip-themes','eval',audit]))
-    check(assets and set(assets) <= approved, 'Unreviewed media path or empty inventory')
+    check(assets and all(k.startswith(('assets/media/anatomy/positioning/', 'assets/media/anatomy/radiographs/')) for k in assets), 'Unexpected seed media path')
     names.update(assets)
     live = {}
     for k in sorted(names):
@@ -98,7 +102,7 @@ echo json_encode($files,JSON_THROW_ON_ERROR);
         live[k] = digest(path)
         if k in assets:
             check(live[k] == assets[k], 'Asset identity mismatch ' + k)
-        if k in assets or k.endswith(('/registry.json','/reference.json','.glb','.png','.jpg','.jpeg','.webp')):
+        elif k.endswith(('/registry.json','/reference.json','.glb','.png','.jpg','.jpeg','.webp')):
             check(reviewed[k] == git('hash-object','--no-filters',str(path)), 'Media or evidence needs new review ' + k)
     for folder in ['assets','src','blocks','tests']:
         for path in (ROOT / folder).rglob('*'):

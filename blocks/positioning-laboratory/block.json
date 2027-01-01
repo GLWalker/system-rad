@@ -2,7 +2,7 @@
  "apiVersion": 3,
  "name": "system-rad/positioning-laboratory",
  "title": "Positioning Laboratory",
- "version": "0.4.2",
+ "version": "0.4.6",
  "category": "widgets",
  "icon": "image-crop",
  "textdomain": "system-rad",
@@ -19,5 +19,5 @@
  "supports":{"html":false,"align":["wide","full"]},
  "editorScript":"file:./editor.js",
  "viewScriptModule":"file:./view.js",
- "viewStyle":"file:./view.css"
+ "viewStyle":["file:./view.css","system-rad-disclosure"]
 }

@@ -28,12 +28,16 @@ test( 'Independent layer limits and explicit marker side', () => {
  for ( const d of [ { side: '?' }, { rotation: 200 }, { size: 2 }, { at: [] } ] ) assert.equal( layers( { marker: { ...marker, ...d } } ).marker, null );
  assert.equal( layers( { shade: -1 } ).shade, 45 );
 } );
-test( 'Native defaults and portable, public-only registry', () => {
- const block = JSON.parse( read( 'block.json' ) ),registry = JSON.parse( read( 'registry.json' ) );
+test( 'Native defaults and portable, public-only seed', () => {
+ const block = JSON.parse( read( 'block.json' ) ), seed = JSON.parse( read( 'seed.json' ) );
  assert.equal( block.name, 'system-rad/positioning-laboratory' );
- assert.equal( registry.version, 1 );
- assert( registry.projections[block.attributes.projection.default] );
- for ( const [ id, p ] of Object.entries( registry.projections ) ) {
+ assert.equal( seed.schema, 1 );
+ assert.equal( Object.keys( seed.records ).length, 54 );
+ const charts = Object.values( seed.records ).flatMap( r => Object.values( r.reference.charts ) );
+ assert.equal( charts.length, 72 );
+ assert.equal( charts.flatMap( chart => chart.rows ).length, 312 );
+ assert( seed.records[block.attributes.projection.default] );
+ for ( const [ id, p ] of Object.entries( seed.records ) ) {
   assert.match( id, /^[A-Z]+[0-9]+$/ );
   assert.equal( new Set( p.images.map( i => i.id ) ).size, p.images.length );
   for ( const i of p.images ) {
